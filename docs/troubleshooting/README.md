@@ -22,7 +22,7 @@ Choose the problem you can see. You do not need to know whether it belongs to th
 
 ## Installation
 
-Check the [installation requirements and setup notes](../getting-started/installation.md), including WebView2 and SmartScreen. For the current public alpha activation details, use [Alpha Trial License](../getting-started/trial-license.md).
+Check the [installation requirements and setup notes](../getting-started/installation.md), including WebView2 and SmartScreen. For the public alpha activation details and the beta end date, use [Alpha Trial License](../getting-started/trial-license.md).
 
 If Nova does not start after setup, follow [Diagnostics](diagnostics.md). Do not reinstall or delete your browser profile as the first troubleshooting step.
 

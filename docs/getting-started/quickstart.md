@@ -6,7 +6,7 @@ Connect your AI program, give it a short research task, and watch the work happe
 
 [Install Nova](installation.md) if you have not done so, then open it from the Start menu. You also need an installed AI program such as Claude Code, Claude Desktop, Codex or Antigravity.
 
-During the public alpha, the activation window is prefilled with shared trial details. If it appears, choose **Sign in**. No Nova registration is needed. If you entered your own license during setup, use that instead.
+During the public alpha, the activation window is prefilled with shared trial details. If it appears, choose **Sign in**. No Nova registration is needed. If you entered your own license during setup, use that instead. From version 1.0.0-alpha.21 (upcoming, not published yet) there is no activation window: the setup brings a beta license, see [Alpha Trial License](trial-license.md).
 
 ## 2. Connect your AI program
 

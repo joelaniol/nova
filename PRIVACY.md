@@ -1,6 +1,6 @@
 # Privacy Policy / Datenschutzerklärung
 
-*Last updated: November 26, 2026*
+*Last updated: November 29, 2026*
 
 ---
 
@@ -26,9 +26,9 @@ Where the GDPR applies, the following bases are used for the specified purposes;
 
 | Processing | Purpose and legal basis |
 | --- | --- |
-| License activation, renewal, device allocation and contract-related support | Providing and administering the license agreement: Article 6(1)(b) GDPR. Required fields are necessary to activate and administer the licensed service; without them activation cannot be completed. |
+| License activation, renewal, device allocation and contract-related support (versions up to 1.0.0-alpha.20, and records of earlier activations) | Providing and administering the license agreement: Article 6(1)(b) GDPR. Required fields are necessary to activate and administer the licensed service; without them activation cannot be completed. |
 | License API security and event records | Preventing unauthorized activation, investigating errors, and defending the license service: Article 6(1)(f) GDPR, subject to the balancing of those legitimate interests and your rights. Records include event time, success/failure, license/activation identifiers, entered email where applicable, a hash of the IP address, request user agent, and the technical fields listed under License Activation. This is service-security logging, not browsing analytics. |
-| Nova version (up to version 1.0.0-alpha.20 also the profile-layout state) used to plan compatibility updates | Maintaining supported installations and avoiding data loss when retiring compatibility code: Article 6(1)(f) GDPR, subject to balancing your rights. |
+| Nova version, sent with license activation up to version 1.0.0-alpha.20 (there also the profile-layout state), used to plan compatibility updates | Maintaining supported installations and avoiding data loss when retiring compatibility code: Article 6(1)(f) GDPR, subject to balancing your rights. |
 | Optional crash reports | Your specific, voluntary consent to send the displayed report: Article 6(1)(a) GDPR. Declining does not prevent normal use of Nova. You may withdraw consent for further processing by contacting us; withdrawal does not invalidate earlier lawful processing. |
 | Requests, objections, and privacy correspondence | Responding to a contract-related request: Article 6(1)(b); handling applicable legal duties or data-subject rights: Article 6(1)(c); other necessary correspondence: Article 6(1)(f), subject to balancing your rights. |
 
@@ -52,7 +52,7 @@ License-status decisions are technical checks against the issued license. They d
 
 ### Overview
 
-Nova AI Workspace is designed to keep your data local. It does not collect usage analytics, does not track your browsing behavior, and does not build a behavioral profile of you. Nova only contacts its own server (`nova-cognitive.com`) for two purposes: **license activation and renewal** (required for the licensed app to run), and **optional, user-consented crash reports** after an unclean shutdown. A few features also connect directly to other services; they are listed under "Connections to Other Services". Nova keeps its browser profiles and stored workspace data locally. Data you send to websites, connected agents, or an optional crash report can leave your machine as described below.
+Nova AI Workspace is designed to keep your data local. It does not collect usage analytics, does not track your browsing behavior, and does not build a behavioral profile of you. Nova contacts its own server (`nova-cognitive.com`) only for **optional, user-consented crash reports** after an unclean shutdown. From version 1.0.0-alpha.21 (not published yet) it checks its license offline against a signed license file and sends no license data; versions up to 1.0.0-alpha.20 also contact the server for **license activation and renewal** (see "License" below). A few features also connect directly to other services; they are listed under "Connections to Other Services". Nova keeps its browser profiles and stored workspace data locally. Data you send to websites, connected agents, or an optional crash report can leave your machine as described below.
 
 ### What Nova Does NOT Collect
 
@@ -62,11 +62,17 @@ Nova AI Workspace is designed to keep your data local. It does not collect usage
 - No automatic collection of your files, content, or activity
 - No advertising identifiers
 
-Note: license activation sends a small, defined set of data (including a hashed device identifier and your device name) so your license can be validated. This is described in full under "License Activation" below.
+Note: in versions up to 1.0.0-alpha.20, license activation sends a small, defined set of data (including a hashed device identifier and your device name) so your license can be validated. This is described in full under "License" below.
 
-### License Activation
+### License
 
-Nova is a licensed application. To activate your license and keep it valid, Nova contacts its own server at `nova-cognitive.com` over HTTPS. This happens when you activate a license and, afterwards, as an automatic background renewal while you use Nova (so your license lease stays current).
+**From version 1.0.0-alpha.21 (not published yet): license file, no transmission.** Nova checks its license on your computer against a license file signed by Joel Aniol. For this check Nova sends nothing and needs no internet connection; there is no email address, license key, device identifier or device name to transmit. Every setup brings a beta license file for exactly that version (it contains the license type, a certificate ID, the version's build ID, issue and expiry dates, and no personal data). A purchased license file, once purchases are offered, additionally contains the licensee name you gave at purchase, a license ID, the number of seats and the end of the update period; it contains no email address. Nova stores it in your local profile (`license\license.novalicense`), shows the licensee and license type under **Settings → About Nova**, and includes it in Nova backups so a restore brings the license back. Nova's log records only the outcome of the check, never the licensee.
+
+Older license-activation files of earlier versions stay in the profile unread, so a return to an earlier version keeps working; uninstalling with "delete personal data" removes them.
+
+#### Online activation (versions up to 1.0.0-alpha.20)
+
+Versions up to 1.0.0-alpha.20 activate the license online. To activate your license and keep it valid, these versions contact the server at `nova-cognitive.com` over HTTPS. This happens when you activate a license and, afterwards, as an automatic background renewal while you use Nova (so your license lease stays current).
 
 **What is sent during activation and renewal:**
 - The **email address** and **license key** you entered
@@ -344,9 +350,9 @@ Soweit die DSGVO gilt, werden für die angegebenen Zwecke folgende Grundlagen ve
 
 | Verarbeitung | Zweck und Rechtsgrundlage |
 | --- | --- |
-| Lizenzaktivierung, Verlängerung, Gerätezuordnung und vertragsbezogener Support | Bereitstellung und Verwaltung der Lizenzvereinbarung: Art. 6 Abs. 1 lit. b DSGVO. Erforderliche Angaben sind für Aktivierung und Verwaltung des lizenzierten Dienstes notwendig; ohne sie ist die Aktivierung nicht möglich. |
+| Lizenzaktivierung, Verlängerung, Gerätezuordnung und vertragsbezogener Support (Versionen bis 1.0.0-alpha.20 und Datensätze früherer Aktivierungen) | Bereitstellung und Verwaltung der Lizenzvereinbarung: Art. 6 Abs. 1 lit. b DSGVO. Erforderliche Angaben sind für Aktivierung und Verwaltung des lizenzierten Dienstes notwendig; ohne sie ist die Aktivierung nicht möglich. |
 | Sicherheit und Ereignisprotokolle der Lizenz-API | Verhinderung unbefugter Aktivierung, Fehlerklärung und Schutz des Lizenzdienstes: Art. 6 Abs. 1 lit. f DSGVO unter Abwägung dieser berechtigten Interessen und deiner Rechte. Protokolle enthalten Ereigniszeit, Erfolg/Fehler, Lizenz-/Aktivierungskennungen, gegebenenfalls eingegebene E-Mail, einen Hash der IP-Adresse, den User-Agent der Anfrage und die unter Lizenzaktivierung genannten technischen Angaben. Das ist Protokollierung zur Dienstsicherheit, keine Surfverhaltensanalyse. |
-| Nova-Version (bis Version 1.0.0-alpha.20 auch der Profilpfadstatus) für Kompatibilitätsplanung | Erhalt unterstützter Installationen und Vermeidung von Datenverlust beim Abbau von Kompatibilitätscode: Art. 6 Abs. 1 lit. f DSGVO unter Abwägung deiner Rechte. |
+| Nova-Version, bis Version 1.0.0-alpha.20 mit der Lizenzaktivierung gesendet (dort auch der Profilpfadstatus), für Kompatibilitätsplanung | Erhalt unterstützter Installationen und Vermeidung von Datenverlust beim Abbau von Kompatibilitätscode: Art. 6 Abs. 1 lit. f DSGVO unter Abwägung deiner Rechte. |
 | Optionale Crashberichte | Deine konkrete, freiwillige Einwilligung in die Übermittlung des angezeigten Berichts: Art. 6 Abs. 1 lit. a DSGVO. Ablehnung verhindert nicht die normale Nutzung. Du kannst die Einwilligung für weitere Verarbeitung durch Kontaktaufnahme widerrufen; die Rechtmäßigkeit vorheriger Verarbeitung bleibt unberührt. |
 | Anfragen, Einwände und Datenschutzkorrespondenz | Vertragsbezogene Anfragen: Art. 6 Abs. 1 lit. b; geltende Rechtspflichten oder Betroffenenrechte: Art. 6 Abs. 1 lit. c; sonstige erforderliche Korrespondenz: Art. 6 Abs. 1 lit. f jeweils unter Abwägung deiner Rechte. |
 
@@ -370,7 +376,7 @@ Lizenzstatusentscheidungen sind technische Prüfungen gegen die erteilte Lizenz.
 
 ### Überblick
 
-Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden keine Nutzungsanalysen gesammelt, dein Browserverhalten wird nicht getrackt und es wird kein Verhaltensprofil von dir erstellt. Nova kontaktiert seinen eigenen Server (`nova-cognitive.com`) nur für zwei Zwecke: **Lizenzaktivierung und -verlängerung** (erforderlich, damit die lizenzierte App läuft) und **optionale, von dir bestätigte Absturzberichte** nach einem unsauberen Beenden. Einige Funktionen verbinden sich außerdem direkt mit anderen Diensten; sie stehen unter „Verbindungen zu anderen Diensten“. Nova hält Browserprofile und gespeicherte Workspace-Daten lokal. Daten, die du an Websites, verbundene Agenten oder über einen optionalen Crashbericht sendest, können deinen Rechner wie unten beschrieben verlassen.
+Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden keine Nutzungsanalysen gesammelt, dein Browserverhalten wird nicht getrackt und es wird kein Verhaltensprofil von dir erstellt. Nova kontaktiert seinen eigenen Server (`nova-cognitive.com`) nur für **optionale, von dir bestätigte Absturzberichte** nach einem unsauberen Beenden. Ab Version 1.0.0-alpha.21 (noch nicht veröffentlicht) prüft Nova seine Lizenz offline an einer signierten Lizenzdatei und sendet dafür keine Daten; Versionen bis 1.0.0-alpha.20 kontaktieren den Server außerdem für **Lizenzaktivierung und -verlängerung** (siehe „Lizenz“ unten). Einige Funktionen verbinden sich außerdem direkt mit anderen Diensten; sie stehen unter „Verbindungen zu anderen Diensten“. Nova hält Browserprofile und gespeicherte Workspace-Daten lokal. Daten, die du an Websites, verbundene Agenten oder über einen optionalen Crashbericht sendest, können deinen Rechner wie unten beschrieben verlassen.
 
 ### Was Nova NICHT sammelt
 
@@ -380,11 +386,17 @@ Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden k
 - Keine automatische Erfassung deiner Dateien, Inhalte oder Aktivitäten
 - Keine Werbe-Identifikatoren
 
-Hinweis: Die Lizenzaktivierung sendet einen kleinen, klar definierten Datensatz (u.a. einen gehashten Geräte-Identifikator und deinen Gerätenamen), damit deine Lizenz validiert werden kann. Das ist unten unter „Lizenzaktivierung" vollständig beschrieben.
+Hinweis: In Versionen bis 1.0.0-alpha.20 sendet die Lizenzaktivierung einen kleinen, klar definierten Datensatz (u.a. einen gehashten Geräte-Identifikator und deinen Gerätenamen), damit deine Lizenz validiert werden kann. Das ist unten unter „Lizenz“ vollständig beschrieben.
 
-### Lizenzaktivierung
+### Lizenz
 
-Nova ist eine lizenzierte Anwendung. Um deine Lizenz zu aktivieren und gültig zu halten, kontaktiert Nova seinen eigenen Server unter `nova-cognitive.com` über HTTPS. Das passiert bei der Aktivierung einer Lizenz und danach als automatische Hintergrund-Verlängerung, während du Nova nutzt (damit deine Lizenz-Lease aktuell bleibt).
+**Ab Version 1.0.0-alpha.21 (noch nicht veröffentlicht): Lizenzdatei, keine Übertragung.** Nova prüft seine Lizenz auf deinem Rechner an einer von Joel Aniol signierten Lizenzdatei. Für diese Prüfung sendet Nova nichts und braucht keine Internetverbindung; es gibt keine E-Mail-Adresse, keinen Lizenzschlüssel, keine Gerätekennung und keinen Gerätenamen zu übertragen. Jedes Setup bringt eine Beta-Lizenzdatei für genau diese Version mit (sie enthält Lizenzart, eine Zertifikats-ID, die Build-ID der Version, Ausstellungs- und Ablaufdatum und keine personenbezogenen Daten). Eine gekaufte Lizenzdatei enthält, sobald Käufe angeboten werden, zusätzlich den beim Kauf angegebenen Namen des Lizenznehmers, eine Lizenz-ID, die Zahl der Plätze und das Ende des Updatezeitraums; eine E-Mail-Adresse enthält sie nicht. Nova speichert sie im lokalen Profil (`license\license.novalicense`), zeigt Lizenznehmer und Lizenzart unter **Einstellungen → Über Nova** an und nimmt sie in die Nova-Sicherung auf, damit eine Wiederherstellung die Lizenz zurückbringt. Novas Log hält nur das Ergebnis der Prüfung fest, nie den Lizenznehmer.
+
+Ältere Aktivierungsdateien früherer Versionen bleiben ungelesen im Profil liegen, damit eine Rückkehr zu einer früheren Version weiter funktioniert; die Deinstallation mit „persönliche Daten löschen“ entfernt sie.
+
+#### Online-Aktivierung (Versionen bis 1.0.0-alpha.20)
+
+Versionen bis 1.0.0-alpha.20 aktivieren die Lizenz online. Um deine Lizenz zu aktivieren und gültig zu halten, kontaktieren diese Versionen den Server unter `nova-cognitive.com` über HTTPS. Das passiert bei der Aktivierung einer Lizenz und danach als automatische Hintergrund-Verlängerung, während du Nova nutzt (damit deine Lizenz-Lease aktuell bleibt).
 
 **Was bei Aktivierung und Verlängerung gesendet wird:**
 - Die von dir eingegebene **E-Mail-Adresse** und der **Lizenzschlüssel**

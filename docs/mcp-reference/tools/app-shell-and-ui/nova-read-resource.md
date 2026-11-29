@@ -18,6 +18,7 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
+| `savePath` | `string` | No | — | — | Absolute path to write the WHOLE resource to as the page loaded it (text as UTF-8, binary as bytes), regardless of maxChars - for a later comparison with another version. Its SHA-256 equals contentHash. Only the browser's cached copy is written, never a fresh download: without it the call answers resource.save_not_observed and writes nothing. Needs the user's 'Allow local files' setting; overwrites an existing path. |
 | `url` | `string` | Yes | — | — | Full http/https URL of the page resource to read (as returned by nova.list_resources). For nova://screenshot/... URIs use nova.read_screenshot_resource or MCP resources/read. |
 | `frameId` | `string` | No | — | — | Optional frame ID for resources loaded in iframes (as returned by nova.list_resources). Omit for main frame. |
 | `passiveOnly` | `boolean` | No | `false` | — | Read existing browser resource data only. CDP failure stops with resource_not_available; never fetch, execute page code, reload or activate capture. Original capture time/document generation/worker coverage may be unknown. |

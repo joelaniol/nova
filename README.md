@@ -40,15 +40,15 @@ Nova AI Workspace gives your AI agent a real browser workspace on Windows, with 
 You need **Windows 10 / 11 (x64)** and an installed AI program such as Claude Code, Claude Desktop, Codex or Antigravity. Your conversation stays in that program; Nova provides the browser workspace. Your AI program may require its own account or subscription.
 
 1. **[Download Nova](https://github.com/joelaniol/nova/releases):** under **Assets**, choose the Windows x64 installer `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation.
-2. **Activate.** On first launch the public alpha trial details are prefilled in the activation window; choose **Sign in**. No Nova registration is needed.
+2. **Activate.** On first launch the public alpha trial details are prefilled in the activation window; choose **Sign in**. No Nova registration is needed. From version 1.0.0-alpha.21 (upcoming, not published yet) this step disappears: every setup brings a free beta license that Nova checks offline.
 3. **[Connect your AI program](docs/getting-started/quickstart.md).** Nova detects supported AI programs. Follow **Easy setup**, click **Connect** if offered, and restart your AI program. The quickstart has a short test task; then try [your first verified task](#-your-first-verified-task).
 
 > [!NOTE]
 > **Windows SmartScreen:** early alpha builds may show **"Windows protected your PC"**. Before you continue, make sure you downloaded the installer from this repository's release page; you can compare its SHA-256 checksum with the matching `.sha256` file ([how](docs/getting-started/installation.md#2-download-and-install)). Then choose **"More info" → "Run anyway"**.
 
-**Privacy at a glance:** Nova stores your browser profiles, cookies and workspace data locally. License activation and renewal contact Nova's server. Optional crash reports, which you review before sending, may include open-tab URLs (without query parameters) and sandbox names. Online search suggestions send typed text to your selected search provider unless you turn them off. Update checks and some optional features contact third-party services. Content your AI agent reads through Nova may reach its AI provider. [Full privacy details](PRIVACY.md#connections-to-other-services)
+**Privacy at a glance:** Nova stores your browser profiles, cookies and workspace data locally. License activation and renewal contact Nova's server (up to version 1.0.0-alpha.20; from version 1.0.0-alpha.21 (upcoming, not published yet) the license is checked offline and nothing is sent for it). Optional crash reports, which you review before sending, may include open-tab URLs (without query parameters) and sandbox names. Online search suggestions send typed text to your selected search provider unless you turn them off. Update checks and some optional features contact third-party services. Content your AI agent reads through Nova may reach its AI provider. [Full privacy details](PRIVACY.md#connections-to-other-services)
 
-Installation details: [requirements and setup](docs/getting-started/installation.md). Looking for the trial key? → **[Alpha Trial License](docs/getting-started/trial-license.md)**
+Installation details: [requirements and setup](docs/getting-started/installation.md). Looking for the trial key or the beta end date? → **[Alpha Trial License](docs/getting-started/trial-license.md)**
 
 > [!WARNING]
 > **ALPHA SOFTWARE — REVIEW THE TECHNICAL RISKS.** Nova is in active alpha development. Bugs, crashes, data loss and breaking changes may occur. Read the [technical risk notice](DISCLAIMER.md), [Acceptable Use Policy](ACCEPTABLE-USE.md), [Privacy Policy](PRIVACY.md), and [license documents](EULA.md). The applicable agreed contract and mandatory statutory rights govern; reading this page or installing an update does not by itself accept new contractual terms. · [Alpha status & known issues →](ALPHA.md)
@@ -152,7 +152,7 @@ Explore the comprehensive documentation for operators, developers, and AI agents
 
 ## 🔒 Privacy, Security & Data Sovereignty
 
-* **Local Execution:** Nova AI Workspace runs on your Windows machine and keeps its data in your profile folder. It collects no usage analytics. Which connections it makes (license server, optional crash reports, search suggestions, update checks, optional features) and what your AI provider receives is listed under [Privacy at a glance](#-get-started--no-nova-account-needed) and in the [Privacy Policy](PRIVACY.md#connections-to-other-services).
+* **Local Execution:** Nova AI Workspace runs on your Windows machine and keeps its data in your profile folder. It collects no usage analytics. Which connections it makes (license server up to version 1.0.0-alpha.20, optional crash reports, search suggestions, update checks, optional features) and what your AI provider receives is listed under [Privacy at a glance](#-get-started--no-nova-account-needed) and in the [Privacy Policy](PRIVACY.md#connections-to-other-services).
 * **Encrypted Storage:** Vault passwords, stored secrets and the MCP access token are encrypted with the Windows Data Protection API (DPAPI) for your user account; session recordings are encrypted with AES-GCM under a DPAPI-protected key.
 * **Supervised Outrider Process:** Native hardware access and audio parsing are quarantined in a dedicated child process with hard timeouts and watchdog supervision.
 
@@ -173,12 +173,12 @@ Windows 10 / 11 · Für Claude Code, Codex und andere MCP-Programme · [480+ MCP
 Du brauchst **Windows 10 / 11 (x64)** und ein installiertes KI-Programm wie Claude Code, Claude Desktop, Codex oder Antigravity. Dein Gespräch bleibt dort; Nova stellt den Browser-Arbeitsplatz bereit. Das KI-Programm kann ein eigenes Konto oder Abo benötigen.
 
 1. **[Nova herunterladen](https://github.com/joelaniol/nova/releases):** Unter **Assets** den Windows-x64-Installer `NovaAIWorkspace-x64-Setup-<version>.exe` wählen. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation.
-2. **Aktivieren:** Beim ersten Start ist das Aktivierungsfenster mit dem öffentlichen Alpha-Testzugang vorausgefüllt; **Anmelden** wählen. Eine Nova-Registrierung ist nicht nötig.
+2. **Aktivieren:** Beim ersten Start ist das Aktivierungsfenster mit dem öffentlichen Alpha-Testzugang vorausgefüllt; **Anmelden** wählen. Eine Nova-Registrierung ist nicht nötig. Ab Version 1.0.0-alpha.21 (kommend, noch nicht veröffentlicht) entfällt dieser Schritt: Jedes Setup bringt eine kostenlose Beta-Lizenz mit, die Nova offline prüft.
 3. **[KI-Programm verbinden](docs/getting-started/quickstart.md):** Nova erkennt unterstützte KI-Programme. Folge der einfachen Einrichtung, klicke bei Bedarf **Verbinden** und starte dein KI-Programm neu.
 
 **Windows SmartScreen:** Frühe Alpha-Versionen können **„Der Computer wurde durch Windows geschützt“** zeigen. Prüfe vorher, dass du den Installer von der Release-Seite dieses Repositorys geladen hast; seine SHA-256-Prüfsumme kannst du mit der passenden `.sha256`-Datei vergleichen ([so geht's](docs/getting-started/installation.md#installation)). Dann **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
-**Datenschutz auf einen Blick:** Nova speichert Browserprofile, Cookies und Arbeitsdaten lokal. Lizenzaktivierung und Verlängerung kontaktieren Novas Server. Optionale Absturzberichte, die du vor dem Senden ansiehst, können URLs offener Tabs (ohne Query-Parameter) und Sandbox-Namen enthalten. Online-Suchvorschläge schicken getippten Text an deine gewählte Suchmaschine, solange du sie nicht abschaltest. Update-Prüfung und einige optionale Funktionen kontaktieren Dienste Dritter. Was dein KI-Agent über Nova liest, kann bei dessen KI-Anbieter landen. [Alle Details](PRIVACY.md#verbindungen-zu-anderen-diensten)
+**Datenschutz auf einen Blick:** Nova speichert Browserprofile, Cookies und Arbeitsdaten lokal. Lizenzaktivierung und Verlängerung kontaktieren Novas Server (bis Version 1.0.0-alpha.20; ab Version 1.0.0-alpha.21 (kommend, noch nicht veröffentlicht) wird die Lizenz offline geprüft und dafür nichts gesendet). Optionale Absturzberichte, die du vor dem Senden ansiehst, können URLs offener Tabs (ohne Query-Parameter) und Sandbox-Namen enthalten. Online-Suchvorschläge schicken getippten Text an deine gewählte Suchmaschine, solange du sie nicht abschaltest. Update-Prüfung und einige optionale Funktionen kontaktieren Dienste Dritter. Was dein KI-Agent über Nova liest, kann bei dessen KI-Anbieter landen. [Alle Details](PRIVACY.md#verbindungen-zu-anderen-diensten)
 
 ### Deine erste geprüfte Aufgabe
 Ein Agent, der auf **Speichern** klickt, hat noch nichts gespeichert. Diese erste Übung zeigt Browserbedienung, Übergabe an dich und Ergebnisprüfung: [Demo-Dateien herunterladen](https://github.com/joelaniol/nova/archive/refs/heads/main.zip), entpacken und `demos/lab.html` in Nova öffnen. Im Abschnitt **Experience loop** **First visit** wählen und deinem Agenten sagen:
@@ -189,7 +189,7 @@ Erwartetes Ergebnis der Demo: Der erste Speicherversuch lässt **Saved drafts** 
 
 **Fehler gefunden oder eine Idee?** Sag deinem Agenten einfach **„Nova Feedback“**. Er wählt die passende Meldung, sammelt Version und Belege, entfernt Geheimnisse und persönliche Daten und zeigt dir den Entwurf. Erst nach deinem OK legt er das GitHub-Issue an oder gibt dir den Text fürs Formular. Eine Bug-Vorlage musst du nie selbst ausfüllen.
 
-Testschlüssel gesucht? → **[Alpha-Testlizenz](docs/getting-started/trial-license.md#alpha-testlizenz)**
+Testschlüssel oder Ende der Beta gesucht? → **[Alpha-Testlizenz](docs/getting-started/trial-license.md#alpha-testlizenz)**
 
 Weiter: **[Installation auf Deutsch](docs/getting-started/installation.md#nova-ai-workspace-installieren)** · [Erste Schritte (Englisch)](docs/getting-started/quickstart.md) · [Hilfe (Englisch)](docs/troubleshooting/README.md).
 
@@ -227,7 +227,7 @@ When Nova becomes available to buy, everyone will have the option to tick a box 
 > **Your privacy comes first.**<br>
 > We will not spy on you. We will never sell your personal data. We avoid collecting personal data wherever possible and keep any necessary collection to a minimum.
 
-Nova does not collect usage analytics or track your browsing behavior. License activation and renewal require limited data; crash reports are sent only if you choose to send them. Connected AI providers and websites have their own data practices. See our [Privacy Policy](PRIVACY.md) for the details.
+Nova does not collect usage analytics or track your browsing behavior. License activation and renewal require limited data (up to version 1.0.0-alpha.20; later versions check the license offline); crash reports are sent only if you choose to send them. Connected AI providers and websites have their own data practices. See our [Privacy Policy](PRIVACY.md) for the details.
 
 > **Sponsorship must serve people.**<br>
 > If Nova ever accepts sponsors, we will only partner with those who make a positive contribution to society. We will carefully examine their conduct and will not accept sponsorship from those whose practices harm people, society, or the environment.
@@ -265,7 +265,7 @@ Sobald Nova zum Kauf angeboten wird, kann jede Person beim Kauf ein Kästchen an
 > **Deine Privatsphäre steht an erster Stelle.**<br>
 > Wir werden dich nicht ausspionieren. Wir werden deine personenbezogenen Daten niemals verkaufen. Wir vermeiden die Erhebung personenbezogener Daten, wo immer es möglich ist, und beschränken notwendige Erhebungen auf ein Minimum.
 
-Nova erhebt keine Nutzungsanalysen und verfolgt dein Surfverhalten nicht. Lizenzaktivierung und -verlängerung benötigen einen begrenzten Datensatz; Crashberichte werden nur gesendet, wenn du dich dafür entscheidest. Verbundene KI-Anbieter und Websites haben eigene Regeln zum Umgang mit Daten. Details stehen in unserer [Datenschutzerklärung](PRIVACY.md#deutsch).
+Nova erhebt keine Nutzungsanalysen und verfolgt dein Surfverhalten nicht. Lizenzaktivierung und -verlängerung benötigen einen begrenzten Datensatz (bis Version 1.0.0-alpha.20; spätere Versionen prüfen die Lizenz offline); Crashberichte werden nur gesendet, wenn du dich dafür entscheidest. Verbundene KI-Anbieter und Websites haben eigene Regeln zum Umgang mit Daten. Details stehen in unserer [Datenschutzerklärung](PRIVACY.md#deutsch).
 
 > **Sponsoring muss Menschen zugutekommen.**<br>
 > Sollte Nova jemals Sponsoren annehmen, werden wir nur mit solchen zusammenarbeiten, die einen positiven Beitrag zur Gesellschaft leisten. Wir werden ihr Handeln sorgfältig prüfen und kein Sponsoring von Akteuren annehmen, deren Praktiken Menschen, der Gesellschaft oder der Umwelt schaden.

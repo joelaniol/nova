@@ -15,7 +15,7 @@ Deutsch: [weiter unten](#nova-ai-workspace-installieren).
 ## 1. System Requirements
 
 - **Windows 10 (version 1809 / build 17763 or newer) or Windows 11, x64.**
-- An internet connection to download Nova, activate the license, and download WebView2 if it is missing.
+- An internet connection to download Nova, activate the license (up to version 1.0.0-alpha.20; later versions check it offline), and download WebView2 if it is missing.
 
 You do not need to install .NET: Nova ships with its own runtime. The setup installs WebView2 and the Microsoft Visual C++ runtime if needed.
 
@@ -66,7 +66,7 @@ If installation or connection fails, use [Troubleshooting](../troubleshooting/RE
 ## Voraussetzungen
 
 - Windows 10 ab Version 1809 oder Windows 11, 64 Bit (x64)
-- Internetverbindung zum Herunterladen, zur Lizenzaktivierung und zum Nachladen von WebView2, falls es fehlt
+- Internetverbindung zum Herunterladen, zur Lizenzaktivierung (bis Version 1.0.0-alpha.20; spätere Versionen prüfen offline) und zum Nachladen von WebView2, falls es fehlt
 - Microsoft-Edge-WebView2-Laufzeit: ist bei Windows 10/11 meist schon da, sonst installiert sie
   das Setup mit
 

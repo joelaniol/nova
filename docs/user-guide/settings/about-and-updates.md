@@ -1,13 +1,13 @@
 # About Nova & Updates Settings
 
 > [!NOTE]
-> Open **Menu → Settings → About Nova** (or press `Alt+F` / `Alt+E` and select **Settings → About**) to verify version details, inspect underlying runtime components, manage software licenses, and configure browser engine update policies.
+> Open **Menu → Settings → About Nova** (or press `Alt+F` / `Alt+E` and select **Settings → About**) to verify version details, inspect underlying runtime components, see your license, and configure browser engine update policies.
 
 ---
 
 ## 1. Overview
 
-The **About Nova** panel provides authoritative system information regarding your active installation of **Nova AI Workspace** (`NovaAIWorkspace.exe`). It details the exact versions of the user interface shell, underlying rendering engine, and background helper processes, while offering one-click license activation and diagnostic verification.
+The **About Nova** panel provides authoritative system information regarding your active installation of **Nova AI Workspace** (`NovaAIWorkspace.exe`). It details the exact versions of the user interface shell, underlying rendering engine, and background helper processes, and shows which license Nova runs on.
 
 ```mermaid
 flowchart TD
@@ -20,7 +20,7 @@ flowchart TD
 
     subgraph AboutPanel ["About Nova Settings Panel"]
         VerInfo["Version & Channel Display"]
-        LicenseMgr["License Key & Trial Activation"]
+        LicenseMgr["License"]
         EngineUpdate["autoApplyWebViewRuntimeUpdate (Protected)"]
         DiagProbe["Runtime Component Health Probe"]
     end
@@ -41,14 +41,15 @@ Nova AI Workspace is built on modern, performant Windows desktop technologies:
 
 ---
 
-## 3. License Activation & Trial Management
+## 3. License
 
-Under **License Information**, you can manage your software subscription:
+From version 1.0.0-alpha.21 (upcoming, not published yet), the **License** card shows what Nova runs on. Nova checks the license offline against a signed license file; nothing is sent for it.
 
-* **License Status:** Displays whether Nova is running under an active Enterprise license, Professional subscription, or Alpha Trial period.
-* **Activate License:** Enter your customer license key and registration email to unlock full workspace capabilities.
-* **Alpha Trial Access:** During the public alpha release, a pre-configured trial key is available for community testing and feedback.
-* **Offline Activation:** For air-gapped development machines or restricted enterprise networks, Nova supports cryptographically verified offline activation tokens without requiring outbound internet access.
+* **Beta:** every setup brings a free beta license for exactly that version. The card shows the date it runs until; every update brings a new beta period, and Nova reminds you 14 days before the date.
+* **Purchased license** (once purchases are offered): the card shows the license type, who it is licensed to, the license ID and the date until which new features are included. Nova keeps working after that date.
+* **Install license file...:** choose a `.novalicense` file. You can also drag it into the window or double-click it in Explorer. Nova checks the file first and asks before a different license replaces the installed one; a double-clicked file is always confirmed first.
+
+Versions up to 1.0.0-alpha.20 activate online with a key and email address instead; the shared trial details are on [Alpha Trial License](../../getting-started/trial-license.md).
 
 ---
 

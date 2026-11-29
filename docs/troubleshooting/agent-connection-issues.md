@@ -165,7 +165,7 @@ When the proxy fails to reach Nova during initial autostart, it returns specific
 
 | Reason Code | Root Cause | Operator / Agent Resolution |
 | :--- | :--- | :--- |
-| `nova.blocked` | Nova is waiting on an interactive sign-in prompt, trial license activation, or critical modal dialog. | Open the visible Nova desktop application window and complete the pending dialog or login step. Diagnostic details are written to `%LOCALAPPDATA%\nova-cognitive\Nova\mcp-boot-status.json`. |
+| `nova.blocked` | Nova is waiting at its license page (beta ended, no license file, or installation incomplete; up to version 1.0.0-alpha.20 the trial sign-in), an interactive sign-in prompt, or a critical modal dialog. | Open the visible Nova desktop application window and complete the pending dialog or step (update Nova, install a license file, or repair the installation). Diagnostic details are written to `%LOCALAPPDATA%\nova-cognitive\Nova\mcp-boot-status.json`. |
 | `nova.not_installed` | The profile activation metadata (`mcp-activation.json`) or runtime configuration is missing. | Start Nova interactively at least once to create its initial profile and enable agent control in **Settings → AI & agents**. |
 | `nova.exe_missing` | `NovaAIWorkspace.exe` is temporarily absent from its expected directory (typically during software builds or installer upgrades). | Wait for compilation or installation to finish. The proxy maintains a 15-second grace window and provides a 30-second retry-after recommendation. |
 

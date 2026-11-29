@@ -74,7 +74,27 @@ Under **Settings → Privacy & Security → Browser Identity**, Nova allows you 
 
 ---
 
-## 5. Protected Security Controls (Agent Read-Only Invariants)
+## 5. Tracking Prevention
+
+> [!NOTE]
+> **Coming with 1.0.0-alpha.21, not released yet.** The installed version and the auto-updater do not offer this card before that release.
+
+Under **Settings → Privacy & Security → Privacy → Tracking prevention** you choose how strictly Nova keeps trackers away from the pages you visit. It is the tracking prevention built into the browser engine Nova uses (the same as in Microsoft Edge).
+
+| Level | What it does |
+| :--- | :--- |
+| **Off** | No tracking prevention. |
+| **Basic** | Blocks only trackers known to be harmful, such as cryptomining and fingerprinting scripts. |
+| **Balanced** (default) | Also blocks trackers from sites you have not visited. Most pages work as usual. |
+| **Strict** | Blocks most trackers and many ad frames on all sites. Ad-heavy pages load fewer embedded frames, start fewer background processes and use less memory. |
+
+* **Applies right away:** the choice takes effect at once for all tabs and sandboxes, without restarting Nova. Pages that are already open use it from their next reload.
+* **When a page stops working under Strict:** an embedded login, payment form or security check from another site may be blocked. Switch back to **Balanced** and reload the page.
+* **Agent Configuration:** AI agents can read and change the level with `nova.app_settings_get` and `nova.app_settings_set(values={'trackingPrevention': 'balanced'})` (values `none`, `basic`, `balanced`, `strict`), without an approval window, so an agent is never stuck on a page that fails under Strict. The level only decides what a page itself may load; it does not limit what the agent can do in the tab.
+
+---
+
+## 6. Protected Security Controls (Agent Read-Only Invariants)
 
 To ensure enterprise-grade safety, specific privacy switches cannot be toggled by automated AI agents:
 
@@ -89,7 +109,7 @@ To ensure enterprise-grade safety, specific privacy switches cannot be toggled b
 
 ---
 
-## 6. Related Documentation
+## 7. Related Documentation
 
 * **[Settings Hub](README.md)** — Main overview of all 14 settings panels.
 * **[Passwords & Vault Settings](passwords-and-vault.md)** — Master password, credential encryption, and autofill.

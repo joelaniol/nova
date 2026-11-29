@@ -61,7 +61,7 @@ flowchart TD
 | Panel | What It Covers | Key Options |
 | :--- | :--- | :--- |
 | **[Developer Options](developer-options.md)** | DevTools launch preferences, mobile emulation viewport framing, diagnostic logging, and crash dumps. | `developerOptionsEnabled`, DevTools auto-launch, `emulationViewportFrameEnabled`, Serilog log level, minidumps. |
-| **[About Nova & Updates](about-and-updates.md)** | Product branding, .NET 10 / WinUI 3 runtime architecture, license activation, and engine updates. | Version display, license key activation, alpha trial status, `autoApplyWebViewRuntimeUpdate`, diagnostic probes. |
+| **[About Nova & Updates](about-and-updates.md)** | Product branding, .NET 10 / WinUI 3 runtime architecture, license, and engine updates. | Version display, license type and end date, license file import, `autoApplyWebViewRuntimeUpdate`, diagnostic probes. |
 
 ---
 
@@ -96,7 +96,7 @@ For administrators and developers integrating autonomous AI agents:
 | Agent autonomy levels, high-impact confirmations, or emergency stop | **[AI & Agents](ai-and-agents.md)** |
 | Auto-opening DevTools or rendering emulation screen outlines | **[Developer Options](developer-options.md)** |
 | Bookmarks bar visibility, speed dial shortcuts, or importing bookmarks | **[Bookmarks & Favorites](bookmarks.md)** |
-| License key activation, trial status, or WebView2 runtime updates | **[About Nova & Updates](about-and-updates.md)** |
+| License type, beta end date, license file import, or WebView2 runtime updates | **[About Nova & Updates](about-and-updates.md)** |
 
 ---
 
