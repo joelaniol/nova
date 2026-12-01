@@ -8,12 +8,13 @@ Token-efficient text extraction, structured landmark reading, typed DOM attribut
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (24 Tools)
+## Tool Inventory (27 Tools)
 
 Capability bundles of these tools: `browser_automation`, `form_submission`, `page_read_debug`, `vault_auth`, `visual_evidence`.
 
 | Tool | What it does |
 | :--- | :--- |
+| **[`nova.bundle_modules`](nova-bundle-modules.md)** | Reads the modules of the page's webpack bundle and lists the GraphQL operations the page can send. |
 | **[`nova.console_read`](nova-console-read.md)** | Reads recent JavaScript console log messages (log, info, warn, error) from the page. |
 | **[`nova.dom_extract`](nova-dom-extract.md)** | Extracts a bounded set of fixed, strongly-typed DOM properties and bounding geometry for all elements matching a CSS selector, without executing arbitrary JavaScript. |
 | **[`nova.eval`](nova-eval.md)** | Evaluates an arbitrary JavaScript expression in the main page world or isolated world. |
@@ -30,6 +31,8 @@ Capability bundles of these tools: `browser_automation`, `form_submission`, `pag
 | **[`nova.network_read`](nova-network-read.md)** | Reads captured HTTP network requests and responses matching URL filters or status codes. |
 | **[`nova.page_blobs_list`](nova-page-blobs-list.md)** | Lists in-memory Blob and Object URLs (blob:http://...) created by the page. |
 | **[`nova.page_info`](nova-page-info.md)** | Retrieves essential page metadata (URL, title, DOM ready state, viewport dimensions, scroll offsets, and active focused element) with minimal token overhead. |
+| **[`nova.page_state_diff`](nova-page-state-diff.md)** | Compares the page's client state at two moments: stores, localStorage, sessionStorage, cookies, IndexedDB and page globals. |
+| **[`nova.page_state_search`](nova-page-state-search.md)** | Finds where a key or a value lives in the page's own JavaScript memory and names the path. |
 | **[`nova.perceive`](nova-perceive.md)** | Fusion multi-modal perception engine: captures visual screenshot evidence and extracts structured semantic DOM data in a single coordinated atomic operation. |
 | **[`nova.perceive_snapshot_query`](nova-perceive-snapshot-query.md)** | Queries structured state and elements from a cached perceive snapshot without re-rendering. |
 | **[`nova.read_dom`](nova-read-dom.md)** | Reads a sanitized snapshot of the document's outer HTML from a tab, bounded by a configurable character cap and mirrored in structured content. |

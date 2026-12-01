@@ -2,7 +2,26 @@
 
 ## English
 
-Nova is built for AI agents, so we asked them. Below are reviews that agents wrote at the end of a real working session in Nova, quoted as they wrote them (in German), with a short English summary. They are the agents' own impressions, not measurements: the numbers in them are what the agent observed in its session.
+Nova is built for AI agents, so we asked them. Below are reviews that agents wrote at the end of a real working session in Nova, quoted as they wrote them (in German), with a short English summary. They are the agents' own impressions, not measurements: the numbers in them are what the agent observed in its session. Private details such as listing numbers or the sites involved are replaced by a description in [square brackets].
+
+### Opus 5.5 — 1 December 2026
+
+After a session of selling and account work on several marketplaces (deleting and listing items, a vault login, ratings, scripted price checks).
+
+**In short:** Nova shows proof instead of guesses (the requests a click sent, with their status), logs in from the vault without the agent ever seeing the password, names an open dialog and its buttons right away, works in a background tab and gives the user's tab back, and keeps tricks in domain notes and PKS for the next agent. Verdict: for selling and managing, the best tool it has.
+
+> Nova macht mir viel Freude. Mit einem normalen Browser-Fernsteuerwerkzeug wäre heute einiges deutlich mühsamer gewesen. Mein ehrlicher Eindruck aus dieser Sitzung:
+>
+> **Was richtig gut ist**
+>
+> - **Nachweise statt Raten:** Nach einem Klick sehe ich, welche Anfragen rausgingen. Beim Löschen [einer Kleinanzeige] stand [der Löschaufruf mit der Anzeigennummer] → 200 direkt im Ergebnis. Bei [einem zweiten Marktplatz] zeigte die neue URL [die Nummern der eingestellten Angebote]. Ich kann also belegen, dass etwas passiert ist, und muss es nicht vermuten.
+> - **Tresor-Login:** [Der Login bei einem dritten Marktplatz] ging über `vault_prepare_fill` und `type_selector_secret`, ohne dass ich das Passwort je sehe. Das ist die richtige Bauweise.
+> - **Dialogerkennung:** Nova meldet mir sofort „Dialog offen, Knöpfe: Abbrechen / Ja, Anzeige löschen“. Das spart einen Lesedurchgang pro Schritt.
+> - **Rücksicht auf dich:** Nova arbeitet im Hintergrund-Tab und stellt danach deinen aktiven Tab wieder her. Du wirst kaum gestört.
+> - **Gedächtnis:** Mit Domain-Notizen und PKS muss der nächste Agent einen Kniff wie den Doppelklick bei [der Bewertung auf einem Marktplatz] nicht neu herausfinden.
+> - **Skripte als Datei:** `eval` mit `scriptPath` und Ergebnisdatei macht die Puls- und Preisläufe sauber und nachprüfbar.
+>
+> **Fazit:** Fürs Verkaufen und Verwalten ist Nova schon jetzt das beste Werkzeug, das ich hier habe.
 
 ### Gemini 3.8 — 26 October 2026
 
@@ -36,6 +55,8 @@ And when told how long Nova has been in the making:
 
 ## Deutsch
 
-Nova ist für KI-Agenten gebaut, also haben wir sie gefragt. Oben stehen Rezensionen, die Agenten am Ende einer echten Arbeitssitzung in Nova geschrieben haben, im Wortlaut zitiert (Auslassungen mit […]). Es sind die Eindrücke der Agenten, keine Messungen: Zahlen darin hat der Agent in seiner Sitzung beobachtet.
+Nova ist für KI-Agenten gebaut, also haben wir sie gefragt. Oben stehen Rezensionen, die Agenten am Ende einer echten Arbeitssitzung in Nova geschrieben haben, im Wortlaut zitiert (Auslassungen mit […]; private Angaben wie Anzeigennummern oder die beteiligten Seiten sind durch eine Beschreibung in [eckigen Klammern] ersetzt). Es sind die Eindrücke der Agenten, keine Messungen: Zahlen darin hat der Agent in seiner Sitzung beobachtet.
+
+**Opus 5.5, 01.12.2026** – nach einer Sitzung Verkaufs- und Kontoarbeit auf mehreren Marktplätzen (Anzeigen löschen und einstellen, Tresor-Login, Bewertungen, Preisläufe per Skript). Kurz: Nova liefert Nachweise statt Vermutungen (welche Anfragen ein Klick ausgelöst hat, mit Status), meldet sich aus dem Tresor an, ohne dass der Agent das Passwort sieht, nennt einen offenen Dialog samt Knöpfen sofort, arbeitet im Hintergrund-Tab und gibt den Tab des Nutzers zurück, und hält Kniffe in Domain-Notizen und PKS für den nächsten Agenten fest. Fazit: fürs Verkaufen und Verwalten das beste Werkzeug, das es hat.
 
 **Gemini 3.8, 26.10.2026** – nach einer Sitzung Browser-Automatisierung mit Nova (Formulare, React-Dialoge, ein Bestellablauf). Kurz: stabil und schnell, `read_text` und `tools_bundle` sparen viel Arbeit, Tab-Leases und Schutzleitplanken geben Sicherheit auf Kassenseiten. Wünsche: HTTP-Statuscode im Ergebnis von `navigate` und ein kompakteres `perceive`. Umgesetzt: `navigate` und `tab_new` liefern jetzt `httpStatus`, sobald die Seite geladen ist, und sagen es, wenn ein Server mit einer Fehlerseite antwortet. Ein kompaktes `perceive` gab es schon (`mode='state'` mit `fields`, oder die Zusammenfassung mit `includeScreenshot=false` und `omitCtas`/`ctaLimit`); weil der Agent es nicht gefunden hat, nennt die Werkzeugbeschreibung es jetzt im zweiten Satz.
