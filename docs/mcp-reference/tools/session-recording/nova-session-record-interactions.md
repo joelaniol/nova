@@ -17,7 +17,7 @@ Reads the chronological interaction timeline (clicks, typing, form submits) from
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | Yes | — | — | Recording ID (the dir under %LOCALAPPDATA%/NovaBrowser/Recordings). |
+| `recordingId` | `string` | Yes | — | — | Recording ID (the folder name under Recordings in Nova's profile, %LOCALAPPDATA%/nova-cognitive/Nova/Recordings). |
 | `source` | `string` | No | — | `mcp`, `user_dom` | Filter by source: 'mcp' (agent-driven), 'user_dom' (native), or omit for both. |
 | `type` | `string` | No | — | — | Filter by interaction type (e.g. 'click', 'submit', 'nova.click_selector'). Exact match. |
 | `targetSelectorMatch` | `string` | No | — | — | Case-insensitive regex applied to targetSelector. Invalid regex disables the filter. |

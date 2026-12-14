@@ -19,9 +19,9 @@
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs. Resolved once and injected only into target-aware steps. |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity for claim ownership checks. Propagated only to claim-sensitive inner step tools. Defaults to 'default'. |
-| `totalTimeoutMs` | `integer` | No | `120000` | 5000–300000 | Sequence-level timeout budget in milliseconds. |
+| `totalTimeoutMs` | `integer` | No | `120000` | 5000–1800000 | Sequence-level timeout budget in milliseconds (default 2 minutes, at most 30); raise it for a long sequence. |
 | `record` | `object` | No | — | — | Film the sequence: the arguments of nova.screen_record_start (area, privacy, maskSelectors, fps, ...; not agentId, the sequence's agentId owns the recording). The recording starts before the first step and returns only once its first frame is recorded, every step is marked on its evidence timeline, and it stops after the last step - also when a step fails. The result carries recording (as nova.screen_record_stop returns it). If the recording cannot start (permission, another recording), no step runs. |
-| `steps` | `array` of `object` | Yes | — | 1–50 items | Ordered list of tool calls to execute. |
+| `steps` | `array` of `object` | Yes | — | 1–400 items | Ordered list of tool calls to execute (at most 400). |
 | `defaults` | `object` | No | — | — | Default retry/onError policy applied to all steps unless a step overrides it. |
 | `defaults.stepPolicy` | `object` | No | — | — | Default retry policy applied to steps that do not provide their own policy. |
 | `defaults.onError` | `object` | No | — | — | Default error handling applied to all steps. |
@@ -30,7 +30,7 @@
 | `options.includeTabState` | `boolean` | No | `true` | — | If true, include tab URL/title after the sequence completes. |
 | `options.includeSummary` | `boolean` | No | `true` | — | If true, include pass/fail/skip counts after the sequence completes. |
 | `options.verboseStepResults` | `boolean` | No | `false` | — | If true, include each step's tool result in the trace, shaped by that step's own outputDetail (outputDetail='minimal' on a step keeps its trace entry lean; navigation steps default to compact). This can be large. Not needed to get a file path: a step that wrote its answer to a file (eval resultDelivery='file' → resultFile, outputPath, savePath) or produced an image always shows its result. |
-| `options.maxTraceSteps` | `integer` | No | `200` | 1–500 | Maximum number of trace entries (including retries) before truncation. |
+| `options.maxTraceSteps` | `integer` | No | `200` | 1–1000 | Maximum number of trace entries (including retries) before truncation. Unset: 200, or the number of steps when the sequence is longer. |
 | `options.pksMode` | `string` | No | `"match"` | `off`, `match`, `telemetry` | off suppresses PKS hints, match returns compact PKS hints, telemetry returns the full PKS payload and advice. |
 
 Capability bundles: `browser_automation`, `form_submission`.

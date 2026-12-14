@@ -1,8 +1,8 @@
-# Shell Hygiene, CWD Path Policies & Ephemeral Reclamation
+# Shell Hygiene, CWD Path Policies & Scratch Workspace Cleanup
 
 PowerShell is the default shell for Windows-based terminal automation. While PowerShell provides powerful scripting capabilities, interactive shells include user-friendly modules (such as syntax highlighting, multiline editing, and auto-suggestions) that generate dense streams of ANSI cursor movement sequences. When consumed by AI agents or parsed by automated tools, these sequences cause severe prompt corruption and parsing failures.
 
-Nova AI Workspace enforces **PowerShell Environment Sanitization**, **Working Directory (CWD) Path Governance**, and **Automated Scratch Workspace Reclamation**.
+Nova AI Workspace enforces **PowerShell Environment Sanitization**, **Working Directory (CWD) Path Governance**, and **Scratch Workspace Cleanup**.
 
 ```mermaid
 flowchart TD
@@ -53,7 +53,7 @@ To prevent agents from executing commands in sensitive operating system director
 | :--- | :---: | :--- |
 | **Registered Project Workspaces** | **Allowed** | Paths listed in `terminal-workspaces.json`. |
 | **User Profile Directory** | **Allowed** | Paths under `%USERPROFILE%` (e.g., `C:\Users\Username\Projects`). |
-| **Nova Ephemeral Scratch** | **Allowed** | Temporary run folders in `%TEMP%\NovaBrowser\scratch\`. |
+| **Nova Ephemeral Scratch** | **Allowed** | Temporary run folders in `%LOCALAPPDATA%\nova-cognitive\Nova\Temp\mcp-terminal\`. |
 | **UNC Network Paths (`\\server\share`)** | **Strictly Rejected** | Blocked to prevent NTLM reflection and network relay attacks. |
 | **Windows System Roots** | **Strictly Rejected** | `C:\Windows`, `C:\Windows\System32`, and root drives (`C:\`) are rejected. |
 
@@ -63,7 +63,7 @@ To prevent agents from executing commands in sensitive operating system director
 
 ---
 
-## 3. Ephemeral Scratch Workspace Reclamation
+## 3. Scratch Workspace Cleanup
 
 When an agent needs to execute a quick diagnostic script, compile a temporary snippet, or inspect a downloaded archive without binding to an existing project:
 
@@ -76,19 +76,20 @@ sequenceDiagram
     participant Runner as TerminalRunner Host
 
     Agent->>Nova: nova.terminal_open(shell="powershell") (cwd omitted)
-    Nova->>OS: Create Directory: %TEMP%\NovaBrowser\scratch\{sessionId}\
+    Nova->>OS: Create Directory: %LOCALAPPDATA%\nova-cognitive\Nova\Temp\mcp-terminal\{random}\
     Nova->>Runner: Launch Session in Scratch CWD
-    Nova-->>Agent: {"sessionId": "term_e4a1b8", "cwd": "C:\\Users\\...\\scratch\\term_e4a1b8"}
+    Nova-->>Agent: {"sessionId": "term_e4a1b8", "cwd": "C:\\Users\\...\\mcp-terminal\\3f9a..."}
 
     Note over Agent,Runner: Agent builds temporary project, runs compiler, inspects output
 
     Agent->>Nova: nova.terminal_close(sessionId="term_e4a1b8")
     Nova->>Runner: Terminate Session Process Tree
-    Nova->>OS: Recursive Delete: %TEMP%\NovaBrowser\scratch\{sessionId}\
+    Nova->>OS: Delete the scratch folder
     Nova-->>Agent: {"status": "closed"}
 ```
 
-* **Zero Disk Bloat:** Scratch directories are marked for automatic deletion. When the session is closed via [`nova.terminal_close`](../../../../mcp-reference/tools/terminal-ops/nova-terminal-close.md), Nova recursively purges the temporary workspace from disk.
+* **Separate from your projects:** Each session without a `cwd` gets its own folder with a random name in Nova's temporary area, never a project folder.
+* **Removed with the session:** Closing the session with [`nova.terminal_close`](../../../../mcp-reference/tools/terminal-ops/nova-terminal-close.md) deletes that folder and its files. Folders of sessions that were never closed (for example because Nova was quit) are removed the next time an agent opens a terminal. A `cwd` you or the agent chose is never deleted, so keep results you need there.
 
 ---
 

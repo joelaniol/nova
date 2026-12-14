@@ -99,9 +99,9 @@ Once restarted, verify that your AI program recognizes Nova:
 2. Ask your agent: *"What tabs are open in Nova?"* or prompt it to call [`nova.app_info`](../mcp-reference/tools/app-shell-and-ui/nova-app-info.md).
 3. If the connection fails, verify the runner using the built-in self-test:
    ```powershell
-   & "$env:LOCALAPPDATA\NovaBrowser\bin\NovaAIWorkspace.McpProxy.exe" --self-test
+   & "$env:LOCALAPPDATA\nova-cognitive\Nova\bin\NovaAIWorkspace.McpProxy.exe" --self-test
    ```
-   *(Expected output: `NovaBrowser.McpProxy self-test OK`).*
+   *(Expected output: `NovaAIWorkspace.McpProxy self-test OK`).*
 
 ---
 

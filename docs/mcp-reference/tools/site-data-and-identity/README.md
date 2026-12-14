@@ -8,7 +8,7 @@ Cookie jars, localStorage/sessionStorage, cache purging, browser fingerprint spo
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (21 Tools)
+## Tool Inventory (22 Tools)
 
 Capability bundles of these tools: `browser_automation`, `fingerprint_protection`, `identity_management`, `site_data_management`, `system_tools`.
 
@@ -17,6 +17,7 @@ Capability bundles of these tools: `browser_automation`, `fingerprint_protection
 | **[`nova.cache_clear`](nova-cache-clear.md)** | Clears selected browsing data (cache, cookies, storage, service workers, or history) for the target profile. |
 | **[`nova.cookie_clear`](nova-cookie-clear.md)** | Clears cookies across the target profile, with optional domain filtering. |
 | **[`nova.cookie_delete`](nova-cookie-delete.md)** | Deletes a specific cookie by cookieId or by name, domain, and path tuple. |
+| **[`nova.cookie_keep_login`](nova-cookie-keep-login.md)** | Keeps a site's sign-in across restarts of Nova, or checks or drops that. |
 | **[`nova.cookie_list`](nova-cookie-list.md)** | Lists cookies for the target tab's profile with metadata (domain, path, flags, expiry). |
 | **[`nova.cookie_set`](nova-cookie-set.md)** | Sets or updates a cookie in the target sandbox profile's cookie jar. |
 | **[`nova.fingerprint_get`](nova-fingerprint-get.md)** | Reads the active browser fingerprint protection level (global, sandbox, or tab override). |

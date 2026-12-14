@@ -3,9 +3,9 @@
 *Version 1.4-alpha · Revision: November 29, 2026 / Stand: 29. November 2026*
 
 > [!IMPORTANT]
-> **Upcoming revision, to be shipped with setup 1.0.0-alpha.21.** Setups 1.0.0-alpha.20 and earlier show revision 1.3-alpha. This revision is shown and accepted in the setup wizard from the version that ships it. An update installed silently by Nova's built-in updater is not an acceptance of it, and it does not retrospectively change contracts concluded earlier; the validly agreed version governs. This is a working revision without completed legal review.
+> **Current revision, shipped from setup 1.0.0-alpha.21.** Setups 1.0.0-alpha.20 and earlier show revision 1.3-alpha. This revision is shown and accepted in the setup wizard from the version that ships it. An update installed silently by Nova's built-in updater is not an acceptance of it, and it does not retrospectively change contracts concluded earlier; the validly agreed version governs. This is a working revision without completed legal review.
 >
-> **Kommende Fassung, ausgeliefert mit Setup 1.0.0-alpha.21.** Setups bis einschließlich 1.0.0-alpha.20 zeigen Fassung 1.3-alpha. Diese Fassung wird ab der ausliefernden Version im Setup-Assistenten angezeigt und angenommen. Ein vom eingebauten Updater still installiertes Update ist keine Annahme, und früher geschlossene Verträge ändert sie nicht rückwirkend; maßgeblich ist die wirksam vereinbarte Fassung. Es handelt sich um eine Arbeitsfassung ohne abgeschlossene anwaltliche Prüfung.
+> **Aktuelle Fassung, ausgeliefert ab Setup 1.0.0-alpha.21.** Setups bis einschließlich 1.0.0-alpha.20 zeigen Fassung 1.3-alpha. Diese Fassung wird ab der ausliefernden Version im Setup-Assistenten angezeigt und angenommen. Ein vom eingebauten Updater still installiertes Update ist keine Annahme, und früher geschlossene Verträge ändert sie nicht rückwirkend; maßgeblich ist die wirksam vereinbarte Fassung. Es handelt sich um eine Arbeitsfassung ohne abgeschlossene anwaltliche Prüfung.
 
 [English](#english) · [Deutsch](#deutsch) · [Contact / Kontakt](#contact)
 

@@ -37,7 +37,7 @@ flowchart TD
    ```powershell
    & "$env:LOCALAPPDATA\nova-cognitive\Nova\bin\NovaAIWorkspace.McpProxy.exe" --self-test
    ```
-   * **Expected output:** `NovaBrowser.McpProxy self-test OK`.
+   * **Expected output:** `NovaAIWorkspace.McpProxy self-test OK`.
    * Installations from version 1.0.0-alpha.17 or older use `%LOCALAPPDATA%\nova-cognitive\Nova` instead of `%LOCALAPPDATA%\nova-cognitive\Nova`; see [Diagnostics](diagnostics.md#1-local-filesystem-locations).
    * If the proxy executable is missing, launch Nova once; it places the proxy binary in `bin\` during initialization.
 
@@ -120,8 +120,9 @@ If connection issues persist, inspect the dedicated bridge log:
 
 * **Log Path:** `%LOCALAPPDATA%\nova-cognitive\Nova\Logs\novabrowser-mcp-stdio-proxy.log`
 * **Common Log Entries:**
-  * `[INF] Starting NovaBrowser.McpProxy`: The bridge was invoked by Claude Code.
-  * `[ERR] Failed to connect to Nova within 90s`: Nova was not running and could not be auto-launched.
+  * `proxying http://127.0.0.1:<port>/mcp; proxyVersion=...`: The bridge was invoked by Claude Code and found Nova.
+  * `autostart: launched Nova (...)`: Nova was closed and the bridge started it.
+  * `wait: Nova not reachable (...); retrying`: Nova is starting or not running; the bridge keeps trying for a while.
   * `[ERR] DPAPI decryption failed`: Running under a mismatched user account.
 
 ---

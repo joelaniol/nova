@@ -30,7 +30,7 @@ Every row ends as `ok`, `skipped`, `failed` or `outcome_unknown`:
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | The tab every row runs on; you must have claimed it with nova.tab_claim. On resume: optional, a new tab (also claimed by you) when the old one is gone. |
 | `agentId` | `string` | No | `"default"` | — | Your agent identity: the owner of the claim and of the run. Resume needs the same agentId unless takeover is set. |
-| `steps` | `array` of `object` | No | — | 1–50 items | The steps run for every row, in order. |
+| `steps` | `array` of `object` | No | — | 1–400 items | The steps run for every row, in order. |
 | `defaults` | `object` | No | — | — | Default retry/onError policy for every step, as in nova.run_sequence. |
 | `defaults.stepPolicy` | `object` | No | — | — | Default retry policy for steps without their own policy. |
 | `defaults.onError` | `object` | No | — | — | Default error handling for every step. |

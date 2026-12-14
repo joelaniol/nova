@@ -134,7 +134,7 @@ Domain notes are learned knowledge. Since 1.0.0-alpha.19, every `nova.domain_not
 
 Since 1.0.0-alpha.19, Domain Notes live in a local SQLite database together with operator notes and connector extras:
 
-$$\text{Path: } \%LOCALAPPDATA\%\backslash\text{NovaBrowser}\backslash\text{notes.db}$$
+$$\text{Path: } \%LOCALAPPDATA\%\backslash\text{nova-cognitive}\backslash\text{Nova}\backslash\text{notes.db}$$
 
 ```mermaid
 flowchart TD

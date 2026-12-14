@@ -92,7 +92,7 @@ Native driver calls (DirectShow, WinRT, Media Foundation, Whisper AI, Tesseract 
 ### 6.2 Agent Stdio Transport Bridge (`NovaAIWorkspace.McpProxy.exe`)
 Manages bidirectional stdio communication with external AI agents:
 * **Automatic Reconnection:** If Nova restarts during an active agent session, the proxy runner automatically reconnects upstream once `/health` is ready.
-* **Runner Diagnostics:** Run `& "$env:LOCALAPPDATA\NovaBrowser\bin\NovaAIWorkspace.McpProxy.exe" --self-test` to verify JSON-RPC framing and profile paths.
+* **Runner Diagnostics:** Run `& "$env:LOCALAPPDATA\nova-cognitive\Nova\bin\NovaAIWorkspace.McpProxy.exe" --self-test` to verify JSON-RPC framing and profile paths.
 
 ---
 

@@ -59,7 +59,7 @@ Nova AI Workspace provides isolated private (incognito) browsing tabs designed f
 ```mermaid
 flowchart LR
     subgraph StandardTab["Standard Browsing Tab"]
-        Grant1["User Grants Permission"] --> Persist["Write to AppSettings<br>(%LOCALAPPDATA%/NovaBrowser/settings.json)"]
+        Grant1["User Grants Permission"] --> Persist["Write to AppSettings<br>(%LOCALAPPDATA%/nova-cognitive/Nova/settings.json)"]
         Persist --> Disk[("Local Disk")]
     end
 

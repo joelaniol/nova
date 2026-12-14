@@ -67,6 +67,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 
 * **Automated Recovery:** Check `nova.ui_restore_tabs_prompt_state` at launch and resolve the prompt programmatically to unblock test harnesses.
 * **No open prompt:** If the prompt is not open, the call returns `ok: false`, `status: "noop"` and `reasonCode: "prompt_not_open"`; if no saved session exists, `reasonCode` is `no_pending_snapshot`.
+* **Restore that did not happen:** `decision="restore"` answers `restored: true` only when this call brought the tabs back. A second call that raced the first returns `ok: false`, `status: "noop"`, `reasonCode: "already_resolved"`; a restore that could not finish returns `status: "restore_failed"`, `reasonCode: "restore_not_completed"`, and the offer stays open for another try.
 
 ---
 

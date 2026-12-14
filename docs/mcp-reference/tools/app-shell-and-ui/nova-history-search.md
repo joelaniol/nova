@@ -23,7 +23,7 @@ This is not the back/forward list of a single tab: for that use [`nova.history_g
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `query` | `string` | No | — | ≤ 200 characters | Optional search words, e.g. 'linkedin' or 'github pull'. Every word must match the start of a word in URL or title. Omit to list the newest visits. |
+| `query` | `string` | No | — | ≤ 200 characters | Optional search words, e.g. 'linkedin' or 'github pull'. Every word must occur somewhere in URL or title. Omit to list the newest visits. |
 | `maxResults` | `integer` | No | `50` | 1–200 | Visits per page. |
 | `cursor` | `string` | No | — | ≤ 64 characters | nextCursor from the previous result, to continue after its last visit. Omit for the first page. |
 

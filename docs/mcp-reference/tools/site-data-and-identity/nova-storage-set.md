@@ -21,6 +21,10 @@ Sets a key-value pair in localStorage or sessionStorage for the target page.
 | `storageType` | `string` | Yes | — | `local`, `session` | Storage type. |
 | `key` | `string` | Yes | — | — | Storage key. Required. |
 | `value` | `string` | Yes | — | — | Storage value. Required. |
+| `ownKeyPrefix` | `string` | No | — | 3–64 characters | Register this prefix (3-64 characters: letters, digits, _ . : -; no credential-like words) as your own key group on this site; key must start with it. Literal accesses to its keys in eval/wait_for_eval then need no intent. |
+| `takeOverExisting` | `boolean` | No | `false` | — | With ownKeyPrefix: register the group although the page already holds keys with that prefix (they are yours, written earlier). Needs _meta.intent. |
+
+**`_meta.intent` is required for certain arguments.** Passing a short reason in `_meta.intent` is always safe; a rejected call names the argument that made it required.
 
 Capability bundle: `site_data_management` (load it with `nova.tools_bundle(bundle='site_data_management')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

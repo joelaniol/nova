@@ -1,7 +1,7 @@
 # Alpha Trial License
 
 > [!NOTE]
-> **From version 1.0.0-alpha.21 (upcoming, not published yet) there is no key to enter.** Every setup brings a free beta license for exactly that version. Nova checks it offline and shows its end date under **Settings → About Nova**; an update brings a new one. The setup asks for nothing, and Nova does not show a sign-in window.
+> **From version 1.0.0-alpha.21 there is no key to enter.** Every setup brings a free beta license for exactly that version. Nova checks it offline and shows its end date under **Settings → About Nova**; an update brings a new one. The setup asks for nothing, and Nova does not show a sign-in window.
 
 ## Versions up to 1.0.0-alpha.20
 
@@ -27,7 +27,7 @@ Continue with [Your first five minutes with Nova](quickstart.md#1-open-nova).
 # Alpha-Testlizenz
 
 > [!NOTE]
-> **Ab Version 1.0.0-alpha.21 (kommend, noch nicht veröffentlicht) gibt es keinen Schlüssel mehr einzugeben.** Jedes Setup bringt eine kostenlose Beta-Lizenz für genau diese Version mit. Nova prüft sie offline und zeigt ihr Enddatum unter **Einstellungen → Über Nova**; ein Update bringt eine neue. Das Setup fragt nichts ab, und Nova zeigt kein Anmeldefenster.
+> **Ab Version 1.0.0-alpha.21 gibt es keinen Schlüssel mehr einzugeben.** Jedes Setup bringt eine kostenlose Beta-Lizenz für genau diese Version mit. Nova prüft sie offline und zeigt ihr Enddatum unter **Einstellungen → Über Nova**; ein Update bringt eine neue. Das Setup fragt nichts ab, und Nova zeigt kein Anmeldefenster.
 
 ## Versionen bis 1.0.0-alpha.20
 

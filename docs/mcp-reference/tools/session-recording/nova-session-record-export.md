@@ -17,7 +17,7 @@ Decodes a finalized encrypted recording to plaintext files on disk for debugging
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | Yes | — | — | Recording ID (the dir under %LOCALAPPDATA%/NovaBrowser/Recordings). |
+| `recordingId` | `string` | Yes | — | — | Recording ID (the folder name under Recordings in Nova's profile, %LOCALAPPDATA%/nova-cognitive/Nova/Recordings). |
 | `redact` | `boolean` | No | `true` | — | true (default) masks tokens, cookies, Authorization and session/password-like values in the exported files; ids, names and messages stay readable. false exports the raw recorded values - only for your own debugging, never for a folder you hand over. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

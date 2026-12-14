@@ -10,7 +10,7 @@ Use **Menu → Emergency stop** when you want to interrupt agent work in Nova. Y
 
 The stop blocks new agent/tool actions in Nova and interrupts running work. It stays active until you release it. There is no keyboard shortcut for Emergency stop.
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet:** the stop also stays on when you close and reopen Nova. Nova then shows a notice at start with **Release emergency stop**. In the current release it ends with the Nova session.
+Since v1.0.0-alpha.21 the stop also stays on when you close and reopen Nova. Nova then shows a notice at start with **Release emergency stop**. In v1.0.0-alpha.20 and earlier it ends with the Nova session.
 
 > [!IMPORTANT]
 > **Your own Nova terminals are affected too.** Emergency stop terminates sessions managed by Nova's terminal service, including terminals you opened in the dock. Save work before deliberately trying it out.
@@ -21,7 +21,7 @@ The stop blocks new agent/tool actions in Nova and interrupts running work. It s
 |---|---|
 | Agent requests and tool actions | Pending requests are cancelled; new actions are blocked while the stop is active. |
 | Running crawls | Active crawls are cancelled. |
-| Fastlanes and their runs | Running runs are cancelled; fastlanes do not react while the stop is active, and what fell due meanwhile is not caught up (upcoming release; replaces scheduled tasks). |
+| Fastlanes and their runs | Running runs are cancelled; fastlanes do not react while the stop is active, and what fell due meanwhile is not caught up (fastlanes replace scheduled tasks). |
 | Nova terminal sessions and scripts | Sessions managed by Nova's terminal service are terminated, including your own dock terminals. |
 | Connections from Nova to external MCP servers | Nova stops its external MCP sessions. |
 | Agent claims on browser tabs | Every claim is released; the tabs are yours again and stay unclaimed after you release the stop. |
@@ -44,8 +44,6 @@ For example, tell your agent:
 Releasing the stop enables work again; it does not restore terminated shells or undo completed actions. Scheduled work can become eligible again, so review or disable unwanted schedules before releasing the stop.
 
 ## Block one agent instead
-
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.**
 
 To stop a single agent without stopping everything, open the agents panel from the agents button next to the address bar, click the session and choose **Block Nova access**. The agent program keeps running, but Nova refuses its calls until you choose **Allow Nova access again**; a call already running finishes first. The block also holds after a restart and ends on its own after 7 days. For a run Nova started itself (a fastlane run) the button reads **End run** and cancels that run.
 

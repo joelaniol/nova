@@ -18,6 +18,7 @@ Returns detailed identity, cookie jar bounds, and context metadata for a specifi
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | — | — | Sandbox target ID from nova.tabs (e.g. 'A', 'B'). |
+| `checkAuth` | `boolean` | No | `false` | — | Also check now whether the sandbox is logged in on the page it shows (auth block). Reads the page, changes nothing. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

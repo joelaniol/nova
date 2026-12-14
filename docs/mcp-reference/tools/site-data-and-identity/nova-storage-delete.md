@@ -19,7 +19,8 @@ Deletes a key from localStorage or sessionStorage for the target page.
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | — | — | Tab or sandbox ID. Required. |
 | `storageType` | `string` | Yes | — | `local`, `session` | Storage type. |
-| `key` | `string` | Yes | — | — | Storage key to delete. Required. |
+| `key` | `string` | No | — | — | Storage key to delete. Required unless ownKeyPrefix is given. |
+| `ownKeyPrefix` | `string` | No | — | — | Instead of key: forget this own key group (registered with nova.storage_set ownKeyPrefix) on this site. |
 
 Capability bundle: `site_data_management` (load it with `nova.tools_bundle(bundle='site_data_management')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

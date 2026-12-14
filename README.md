@@ -2,9 +2,6 @@
 
 # Nova AI Workspace
 
-> [!WARNING]
-> **Download currently unavailable.** The previous setups (up to 1.0.0-alpha.20) have been withdrawn because Nova 1.0.0-alpha.21 is about to be released. The new setup will appear on the [Releases](https://github.com/joelaniol/nova/releases) page as soon as it is published. Existing installations keep working.
-
 <div align="center">
 
 ### Your AI agent can use a browser. That doesn't mean you have to give up control.
@@ -40,13 +37,13 @@ Nova AI Workspace gives your AI agent a real browser workspace on Windows, with 
 You need **Windows 10 / 11 (x64)** and an installed AI program such as Claude Code, Claude Desktop, Codex or Antigravity. Your conversation stays in that program; Nova provides the browser workspace. Your AI program may require its own account or subscription.
 
 1. **[Download Nova](https://github.com/joelaniol/nova/releases):** under **Assets**, choose the Windows x64 installer `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation.
-2. **Activate.** On first launch the public alpha trial details are prefilled in the activation window; choose **Sign in**. No Nova registration is needed. From version 1.0.0-alpha.21 (upcoming, not published yet) this step disappears: every setup brings a free beta license that Nova checks offline.
+2. **Start Nova.** No key, no sign-in, no registration: every setup brings a free beta license that Nova checks offline.
 3. **[Connect your AI program](docs/getting-started/quickstart.md).** Nova detects supported AI programs. Follow **Easy setup**, click **Connect** if offered, and restart your AI program. The quickstart has a short test task; then try [your first verified task](#-your-first-verified-task).
 
 > [!NOTE]
 > **Windows SmartScreen:** early alpha builds may show **"Windows protected your PC"**. Before you continue, make sure you downloaded the installer from this repository's release page; you can compare its SHA-256 checksum with the matching `.sha256` file ([how](docs/getting-started/installation.md#2-download-and-install)). Then choose **"More info" → "Run anyway"**.
 
-**Privacy at a glance:** Nova stores your browser profiles, cookies and workspace data locally. License activation and renewal contact Nova's server (up to version 1.0.0-alpha.20; from version 1.0.0-alpha.21 (upcoming, not published yet) the license is checked offline and nothing is sent for it). Optional crash reports, which you review before sending, may include open-tab URLs (without query parameters) and sandbox names. Online search suggestions send typed text to your selected search provider unless you turn them off. Update checks and some optional features contact third-party services. Content your AI agent reads through Nova may reach its AI provider. [Full privacy details](PRIVACY.md#connections-to-other-services)
+**Privacy at a glance:** Nova stores your browser profiles, cookies and workspace data locally. Nova checks its license offline and sends nothing for it (versions up to 1.0.0-alpha.20 contacted Nova's server for license activation and renewal). Optional crash reports, which you review before sending, may include open-tab URLs (without query parameters) and sandbox names. Online search suggestions send typed text to your selected search provider unless you turn them off. Update checks and some optional features contact third-party services. Content your AI agent reads through Nova may reach its AI provider. [Full privacy details](PRIVACY.md#connections-to-other-services)
 
 Installation details: [requirements and setup](docs/getting-started/installation.md). Looking for the trial key or the beta end date? → **[Alpha Trial License](docs/getting-started/trial-license.md)**
 
@@ -161,9 +158,6 @@ Explore the comprehensive documentation for operators, developers, and AI agents
 <a name="nova-ai-workspace-deutsch"></a>
 ## 🇩🇪 Nova AI Workspace (Deutsch)
 
-> [!WARNING]
-> **Download derzeit nicht verfügbar.** Die bisherigen Setups (bis 1.0.0-alpha.20) wurden zurückgezogen, weil Nova 1.0.0-alpha.21 in Kürze erscheint. Das neue Setup steht auf der Seite [Releases](https://github.com/joelaniol/nova/releases), sobald es veröffentlicht ist. Bestehende Installationen laufen weiter.
-
 **Dein KI-Agent kann einen Browser bedienen. Deshalb musst du die Kontrolle nicht abgeben.**  
 Sieh deinem Agenten in echten, angemeldeten Browser-Tabs bei der Arbeit zu. Übernimm, wenn nötig. Halte Konten getrennt und lass Nova sich nützliche Abläufe auf Websites merken.
 
@@ -173,12 +167,12 @@ Windows 10 / 11 · Für Claude Code, Codex und andere MCP-Programme · [480+ MCP
 Du brauchst **Windows 10 / 11 (x64)** und ein installiertes KI-Programm wie Claude Code, Claude Desktop, Codex oder Antigravity. Dein Gespräch bleibt dort; Nova stellt den Browser-Arbeitsplatz bereit. Das KI-Programm kann ein eigenes Konto oder Abo benötigen.
 
 1. **[Nova herunterladen](https://github.com/joelaniol/nova/releases):** Unter **Assets** den Windows-x64-Installer `NovaAIWorkspace-x64-Setup-<version>.exe` wählen. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation.
-2. **Aktivieren:** Beim ersten Start ist das Aktivierungsfenster mit dem öffentlichen Alpha-Testzugang vorausgefüllt; **Anmelden** wählen. Eine Nova-Registrierung ist nicht nötig. Ab Version 1.0.0-alpha.21 (kommend, noch nicht veröffentlicht) entfällt dieser Schritt: Jedes Setup bringt eine kostenlose Beta-Lizenz mit, die Nova offline prüft.
+2. **Nova starten:** Kein Schlüssel, keine Anmeldung, keine Registrierung: Jedes Setup bringt eine kostenlose Beta-Lizenz mit, die Nova offline prüft.
 3. **[KI-Programm verbinden](docs/getting-started/quickstart.md):** Nova erkennt unterstützte KI-Programme. Folge der einfachen Einrichtung, klicke bei Bedarf **Verbinden** und starte dein KI-Programm neu.
 
 **Windows SmartScreen:** Frühe Alpha-Versionen können **„Der Computer wurde durch Windows geschützt“** zeigen. Prüfe vorher, dass du den Installer von der Release-Seite dieses Repositorys geladen hast; seine SHA-256-Prüfsumme kannst du mit der passenden `.sha256`-Datei vergleichen ([so geht's](docs/getting-started/installation.md#installation)). Dann **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
-**Datenschutz auf einen Blick:** Nova speichert Browserprofile, Cookies und Arbeitsdaten lokal. Lizenzaktivierung und Verlängerung kontaktieren Novas Server (bis Version 1.0.0-alpha.20; ab Version 1.0.0-alpha.21 (kommend, noch nicht veröffentlicht) wird die Lizenz offline geprüft und dafür nichts gesendet). Optionale Absturzberichte, die du vor dem Senden ansiehst, können URLs offener Tabs (ohne Query-Parameter) und Sandbox-Namen enthalten. Online-Suchvorschläge schicken getippten Text an deine gewählte Suchmaschine, solange du sie nicht abschaltest. Update-Prüfung und einige optionale Funktionen kontaktieren Dienste Dritter. Was dein KI-Agent über Nova liest, kann bei dessen KI-Anbieter landen. [Alle Details](PRIVACY.md#verbindungen-zu-anderen-diensten)
+**Datenschutz auf einen Blick:** Nova speichert Browserprofile, Cookies und Arbeitsdaten lokal. Nova prüft seine Lizenz offline und sendet dafür nichts (Versionen bis 1.0.0-alpha.20 kontaktierten für Lizenzaktivierung und Verlängerung Novas Server). Optionale Absturzberichte, die du vor dem Senden ansiehst, können URLs offener Tabs (ohne Query-Parameter) und Sandbox-Namen enthalten. Online-Suchvorschläge schicken getippten Text an deine gewählte Suchmaschine, solange du sie nicht abschaltest. Update-Prüfung und einige optionale Funktionen kontaktieren Dienste Dritter. Was dein KI-Agent über Nova liest, kann bei dessen KI-Anbieter landen. [Alle Details](PRIVACY.md#verbindungen-zu-anderen-diensten)
 
 ### Deine erste geprüfte Aufgabe
 Ein Agent, der auf **Speichern** klickt, hat noch nichts gespeichert. Diese erste Übung zeigt Browserbedienung, Übergabe an dich und Ergebnisprüfung: [Demo-Dateien herunterladen](https://github.com/joelaniol/nova/archive/refs/heads/main.zip), entpacken und `demos/lab.html` in Nova öffnen. Im Abschnitt **Experience loop** **First visit** wählen und deinem Agenten sagen:

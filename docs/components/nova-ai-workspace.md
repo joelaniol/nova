@@ -4,7 +4,7 @@
 
 This is the application you open: its window, tabs, settings, browser profiles and built-in MCP tool server. Agents ask this server to perceive pages, dispatch actions and inspect outcomes. Web content itself runs through [WebView2](webview2-and-child-processes.md).
 
-The product name is Nova AI Workspace, or Nova. Helper executable names retain the `NovaBrowser` prefix; it does not mean they are another browser installation. Older installations may still leave an older main-process name visible.
+The product name is Nova AI Workspace, or Nova. Its helper executables carry the same `NovaAIWorkspace` prefix (for example `NovaAIWorkspace.Outrider.exe` and `NovaAIWorkspace.McpProxy.exe`); installations before 1.0.0-alpha.18 used `NovaBrowser.*` names for them. Older installations may still leave an older main-process name visible.
 
 ## Why the Helpers Exist
 

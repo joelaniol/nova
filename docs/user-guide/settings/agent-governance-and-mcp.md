@@ -152,7 +152,7 @@ Displays the resolved filesystem path to the native executable:
 
 ### 2. The "Reinstall Runner" Action
 Clicking **Reinstall runner** initiates an automated self-repair:
-1. Re-extracts the native `NovaAIWorkspace.McpProxy.exe` from bundled assets under a Windows named mutex (`Local\NovaBrowser_McpProxy_DeployMutex`).
+1. Re-extracts the native `NovaAIWorkspace.McpProxy.exe` from bundled assets under a Windows named mutex (`Local\NovaAIWorkspace.McpProxyDeploy.<hash>`).
 2. Cleans up obsolete legacy scripts and temporary deployment artifacts.
 3. Performs an atomic file replacement dance.
 4. Refreshes the activation metadata file (`mcp-activation.json`) and triggers an external configuration resync for all connected agent programs.

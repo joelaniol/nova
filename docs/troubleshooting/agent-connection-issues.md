@@ -37,7 +37,7 @@ Nova's profile folder is `%LOCALAPPDATA%\nova-cognitive\Nova`; installations fro
    ```powershell
    & "$env:LOCALAPPDATA\nova-cognitive\Nova\bin\NovaAIWorkspace.McpProxy.exe" --self-test
    ```
-   Expected: `NovaBrowser.McpProxy self-test OK`. If the file is missing, start Nova once; it puts the bridge there.
+   Expected: `NovaAIWorkspace.McpProxy self-test OK`. If the file is missing, start Nova once; it puts the bridge there.
 3. **Does your AI program point at that bridge?** Its `nova` entry must start exactly this file. An entry with `--pipe` or other unknown switches makes the bridge stop with exit code 2 — those come from outdated instructions; remove them. The only switches are `--antigravity-tool-names` (Antigravity only) and `--mirror-structured-content`.
 4. **Read the bridge log:** `<profile folder>\Logs\novabrowser-mcp-stdio-proxy.log` records each connection attempt and why it failed. The log rotates automatically at 10 MB.
 5. **Enable verbose console tracing (`NOVA_MCP_PROXY_STDERR`):** Set `$env:NOVA_MCP_PROXY_STDERR = "1"` in your terminal before launching the agent CLI. The proxy will output diagnostic lines prefixed with `[novabrowser-mcp-proxy]` directly to stderr without interfering with stdio JSON-RPC framing.
@@ -159,7 +159,7 @@ Because mutating actions (such as clicking a confirmation button, submitting a f
 
 ---
 
-## 8. Startup & Boot Blocks (`nova.blocked`, `nova.not_installed`, `nova.exe_missing`)
+## 8. Startup & Boot Blocks (`nova.blocked`, `nova.not_installed`, `nova.exe_missing`, `nova.build_in_progress`)
 
 When the proxy fails to reach Nova during initial autostart, it returns specific error reason codes rather than hanging:
 
@@ -168,6 +168,7 @@ When the proxy fails to reach Nova during initial autostart, it returns specific
 | `nova.blocked` | Nova is waiting at its license page (beta ended, no license file, or installation incomplete; up to version 1.0.0-alpha.20 the trial sign-in), an interactive sign-in prompt, or a critical modal dialog. | Open the visible Nova desktop application window and complete the pending dialog or step (update Nova, install a license file, or repair the installation). Diagnostic details are written to `%LOCALAPPDATA%\nova-cognitive\Nova\mcp-boot-status.json`. |
 | `nova.not_installed` | The profile activation metadata (`mcp-activation.json`) or runtime configuration is missing. | Start Nova interactively at least once to create its initial profile and enable agent control in **Settings → AI & agents**. |
 | `nova.exe_missing` | `NovaAIWorkspace.exe` is temporarily absent from its expected directory (typically during software builds or installer upgrades). | Wait for compilation or installation to finish. The proxy maintains a 15-second grace window and provides a 30-second retry-after recommendation. |
+| `nova.build_in_progress` | Only during a development build of Nova: the build is still writing Nova's program folder, so the proxy does not start Nova from it yet, even if the program file is already back. | Wait for the build to finish and retry after about 30 seconds. |
 
 ---
 

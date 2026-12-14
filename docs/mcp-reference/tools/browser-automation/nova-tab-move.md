@@ -11,7 +11,7 @@
 
 `nova.tab_move` repositions an open tab within the visual tab strip. The position is named by a neighbour, not an index: the tab lands directly after (`insertAfter: true`, default) or before `targetTabId`. Both tabs must be browser tabs in the same sandbox. `sandboxTabOrder` is the order read back after the move.
 
-If the tab already sits there, `status` is `noop` with `reasonCode: "tab.move_unchanged"`. A move across the boundary between pinned and unpinned tabs is refused with `tab.move_pin_boundary`; tabs in different sandboxes with `tab.move_cross_sandbox`.
+If the tab already sits there, `status` is `noop` with `reasonCode: "tab.move_unchanged"`. A move across the boundary between pinned and unpinned tabs is refused with `tab.move_pin_boundary`. Shared and sandbox tabs share one order, so the neighbour may belong to another sandbox.
 
 ---
 
@@ -21,7 +21,7 @@ If the tab already sits there, `status` is `noop` with `reasonCode: "tab.move_un
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | `"active"` | — | Browser tab ID to move, or 'active'. |
-| `targetTabId` | `string` | Yes | — | — | Browser tab ID to move it next to (must be a different tab in the same sandbox). 'active' is accepted. |
+| `targetTabId` | `string` | Yes | — | — | Browser tab ID to move it next to (a different browser tab, from any sandbox). 'active' is accepted. |
 | `insertAfter` | `boolean` | No | `true` | — | true places the moved tab to the right of targetTabId, false to its left. |
 | `agentId` | `string` | No | — | — | Calling agent's ID for attribution in logs. |
 

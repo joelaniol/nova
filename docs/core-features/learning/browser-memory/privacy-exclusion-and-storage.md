@@ -189,7 +189,7 @@ flowchart TD
 
 Browser Memory is persisted within Nova's centralized SQLite knowledge database (`pks.db`) located in the local profile directory:
 
-$$\text{Path: } \%LOCALAPPDATA\%\backslash\text{NovaBrowser}\backslash\text{pks.db}$$
+$$\text{Path: } \%LOCALAPPDATA\%\backslash\text{nova-cognitive}\backslash\text{Nova}\backslash\text{pks.db}$$
 
 ### Table Schema Definition (`pks_browsing_memory` — Schema v21)
 

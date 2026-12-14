@@ -69,7 +69,7 @@ During software compilation, updates, or git workspace cleans, the build output 
 
 To solve this, Nova's deployment engine (`McpProxyLauncher`):
 1. **Synchronizes the Binary:** Automatically copies the bundled native proxy into `%LOCALAPPDATA%\nova-cognitive\Nova\bin\NovaAIWorkspace.McpProxy.exe` on application boot.
-2. **Mutex-Protected Upgrades:** Uses a per-user Windows named mutex (`Local\NovaBrowser_McpProxy_DeployMutex`) to serialize upgrades across parallel processes.
+2. **Mutex-Protected Upgrades:** Uses a per-user Windows named mutex (`Local\NovaAIWorkspace.McpProxyDeploy.<hash>`, one per profile) to serialize upgrades across parallel processes.
 3. **Atomic Rename Dance:** Staged file copies and atomic file moves ensure that binary updates never leave a half-written executable on disk.
 4. **Lock Deferral (`DeferredLocked`):** If an active AI agent currently holds the proxy executable open, Nova defers file replacement until the next launch rather than crashing active agent sessions.
 5. **UI Reinstallation:** If an external antivirus or permission failure damages the launcher, operators can trigger an instant repair via **Settings → AI & agents → Setup → Reinstall runner**.
@@ -309,6 +309,7 @@ When a tool call cannot be completed, Nova's proxy returns a standard JSON-RPC r
 | `nova.not_installed` | Environment | Activation metadata (`mcp-activation.json`) or runtime configuration is missing. | Launch Nova once interactively to initialize the profile and configure agent permissions. |
 | `nova.blocked` | Modal / Security | Browser is blocked by a mandatory user sign-in prompt, trial license gate, or modal dialog. | Check `%LOCALAPPDATA%\nova-cognitive\Nova\mcp-boot-status.json` or switch to Nova's window to resolve the dialog. |
 | `nova.exe_missing` | Compile / Update | `NovaAIWorkspace.exe` is temporarily absent during software build or installer update. | Wait for compilation to finish. The proxy provides a 15-second grace window and a 30-second retry-after. |
+| `nova.build_in_progress` | Compile | A development build of Nova is still writing the folder of `NovaAIWorkspace.exe` (marker file `<folder>.building` with the build's process id). The proxy does not start Nova from a half-written folder, even when the exe is already back. | Retry after the 30-second retry-after. A marker left by a build that ended without finishing is ignored. |
 
 ---
 
@@ -326,7 +327,7 @@ Usage: NovaAIWorkspace.McpProxy.exe [--version | --self-test] | [--antigravity-t
 | `--antigravity-tool-names` | **Google Antigravity**, **Gemini CLI** | Replaces dots with underscores (`nova_tabs`, `nova_navigate`) for clients that reject dotted identifiers. Transparently maps incoming tool executions back to canonical dotted names, and implicitly enables structured-content mirroring. |
 | `--mirror-structured-content` | **Legacy / Text-Only LLM Clients** | Copies the full structured JSON-RPC payload from `structuredContent` directly into the `content[type="text"]` block, ensuring models that discard structured objects still receive complete tool data. |
 | `--version` | **Diagnostic Scripts & Installers** | Prints the proxy's exact assembly file version (e.g. `13.0.5.0`) and exits with code `0`. Used by Nova to detect version drift. |
-| `--self-test` | **Operators & Health Audits** | Validates JSON-RPC framing, UTF-8 parsing, and profile directory resolution. Outputs `NovaBrowser.McpProxy self-test OK` on success. |
+| `--self-test` | **Operators & Health Audits** | Validates JSON-RPC framing, UTF-8 parsing, and profile directory resolution. Outputs `NovaAIWorkspace.McpProxy self-test OK` on success. |
 
 ---
 

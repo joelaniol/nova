@@ -295,12 +295,12 @@ The terminal subsystem exposes configuration knobs over MCP via `nova.terminal_s
 Operators and diagnostic scripts can execute `NovaAIWorkspace.TerminalRunner.exe` directly from the console to verify subsystem health:
 
 ```powershell
-& "$env:LOCALAPPDATA\NovaBrowser\bin\NovaAIWorkspace.TerminalRunner.exe" --self-test
+& "$env:LOCALAPPDATA\nova-cognitive\Nova\bin\NovaAIWorkspace.TerminalRunner.exe" --self-test
 ```
 
 | Switch / Argument | Operational Purpose & Validation Scope |
 | :--- | :--- |
-| `--self-test` | Comprehensive smoke test: validates console mode acquisition (`AllocConsole`/`AttachConsole`), named pipe loopback communication, binary framing, and capability token validation. Outputs `NovaBrowser.TerminalRunner self-test OK`. |
+| `--self-test` | Comprehensive smoke test: validates console mode acquisition (`AllocConsole`/`AttachConsole`), named pipe loopback communication, binary framing, and capability token validation. Prints `[SELF-TEST] PASS`, or `[SELF-TEST] FAIL (<n> failure(s))` and a non-zero exit code. |
 | `--self-test-launch` | Verifies child process creation inside a pseudo console and validates Job Object assignment. |
 | `--self-test-session` | Simulates an end-to-end client session: creates a shell, writes input, reads output, and tests graceful teardown. |
 | `--self-test-pipe` | Tests raw duplex pipe framing and channel multiplexing without spawning child shells. |
