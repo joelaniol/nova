@@ -18,7 +18,7 @@ Reports progress, downloaded message counts, and active phase of a mail backup j
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | No | — | — | Job id returned by nova.mail_backup_start. |
+| `jobId` | `string` | No | — | — | Job id returned by nova.mail\_backup\_start. |
 | `profileId` | `string` | No | — | — | Optional mail connector id to list its jobs and last run. |
 | `acknowledge` | `boolean` | No | `false` | — | With profileId: acknowledge that account's backup alarm (failed/incomplete/interrupted), which removes backupIntegrityWarning from every answer. Only after the user was told what is missing. |
 

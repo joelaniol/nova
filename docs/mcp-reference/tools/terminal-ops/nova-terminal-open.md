@@ -18,8 +18,8 @@ Opens a new agent-owned PowerShell session in an isolated working directory and 
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `shell` | `string` | No | — | — | Reserved for future shells; currently every session is PowerShell. |
-| `cwd` | `string` | No | — | — | Working directory. Optional — defaults to an isolated per-session temp dir that Nova deletes with the session (terminal_close), so keep results you need in a workspace. If given, must be inside an allowed root (terminal workspace, runtime temp, or install dir); otherwise cwd_not_allowed. |
-| `cols` | `integer` | No | — | 80–500 | Initial width in columns. Default 120; values below 80 are raised to 80 so run_command's completion marker never wraps. |
+| `cwd` | `string` | No | — | — | Working directory. Optional — defaults to an isolated per-session temp dir that Nova deletes with the session (terminal\_close), so keep results you need in a workspace. If given, must be inside an allowed root (terminal workspace, runtime temp, or install dir); otherwise cwd\_not\_allowed. |
+| `cols` | `integer` | No | — | 80–500 | Initial width in columns. Default 120; values below 80 are raised to 80 so run\_command's completion marker never wraps. |
 | `rows` | `integer` | No | — | 24–200 | Initial height in rows. Default 30; values below 24 are raised to 24 for a stable renderer. |
 | `agentId` | `string` | No | — | — | Accepted for compatibility and ignored: terminal sessions are addressed by sessionId and are not bound to a tab or a tab claim. |
 

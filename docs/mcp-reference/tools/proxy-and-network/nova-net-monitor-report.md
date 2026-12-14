@@ -2,7 +2,7 @@
 
 What a network monitor measured over a window: probe success, reachability and coverage kept apart, percentiles, RTT variation, gaps with their reason, outages and other events with their probable location and, with a route, every hop.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -28,7 +28,7 @@ What a network monitor measured over a window: probe success, reachability and c
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `monitorId` | `string` | Yes | — | ≤ 64 characters | Monitor id from nova.net_monitor_start or nova.net_monitor_list (e.g. 'mon_3f9a1c2b7d4e'). |
+| `monitorId` | `string` | Yes | — | ≤ 64 characters | Monitor id from nova.net\_monitor\_start or nova.net\_monitor\_list (e.g. 'mon\_3f9a1c2b7d4e'). |
 | `last` | `string` | No | — | ≤ 8 characters | Window up to now: '15m', '6h', '24h', '7d', up to '90d'. Default '1h'. Not with from/to. |
 | `from` | `string` | No | — | ≤ 40 characters | Window start, ISO 8601 (e.g. '2026-11-07T00:00:00Z'). |
 | `to` | `string` | No | — | ≤ 40 characters | Window end, ISO 8601; default now. |

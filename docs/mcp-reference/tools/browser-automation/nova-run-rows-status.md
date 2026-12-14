@@ -9,7 +9,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.run_rows_status` answers how far a [`nova.run_rows`](nova-run-rows.md) run has come and how its rows ended. It returns the run's state and reason, the number of rows per state, the most frequent row reasons, and one page of rows with their outcome. Each row also says what its actions did (`effectState`: `none`, `confirmed` or `unknown`) and, for read steps, what they returned.
 
@@ -22,10 +22,10 @@ Page with `cursor` and `nextCursor`. `rowState` filters, for example `outcome_un
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `runId` | `string` | No | — | — | The runId nova.run_rows returned. Omit to list the runs of the last 7 days. |
+| `runId` | `string` | No | — | — | The runId nova.run\_rows returned. Omit to list the runs of the last 7 days. |
 | `cursor` | `integer` | No | `0` | ≥ 0 | Start of the page: 0 for the first, then the nextCursor of the previous answer (with the same rowState). |
 | `limit` | `integer` | No | `50` | 1–500 | Rows per page. |
-| `rowState` | `string` | No | — | `pending`, `running`, `ok`, `skipped`, `failed`, `outcome_unknown` | Only rows in this state. Finished states come in finishing order, pending and running in row order. outcome_unknown lists the rows to check by hand before anything is repeated. |
+| `rowState` | `string` | No | — | `pending`, `running`, `ok`, `skipped`, `failed`, `outcome_unknown` | Only rows in this state. Finished states come in finishing order, pending and running in row order. outcome\_unknown lists the rows to check by hand before anything is repeated. |
 | `wait` | `integer` | No | `0` | 0–600 | Seconds to wait for the run to change state or finish another row before answering. |
 
 Capability bundle: `browser_automation` (load it with `nova.tools_bundle(bundle='browser_automation')`).

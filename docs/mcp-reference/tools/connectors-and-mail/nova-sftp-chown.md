@@ -24,7 +24,7 @@ Changes the owner and/or group of a remote file or directory over an SFTP connec
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Remote file or directory whose owner/group changes. |
 | `uid` | `integer` | No | — | ≥ 0 | Numeric owner id (uid). Pass uid, gid, or both. Omitting it keeps the current owner. |
 | `gid` | `integer` | No | — | ≥ 0 | Numeric group id (gid). Pass uid, gid, or both. Omitting it keeps the current group. |

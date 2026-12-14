@@ -157,7 +157,7 @@ flowchart TD
 
 ### Earlier JSON File
 
-Versions up to 1.0.0-alpha.18 stored Domain Notes in `domain-notes.json`; versions 1.0.0-alpha.18 to 1.0.0-alpha.20 imported it once into `notes.db`, together with the earlier operator-note and connector files. From 1.0.0-alpha.21 (upcoming, not published yet) Nova no longer reads those files; a profile without `notes.db` starts with an empty one.
+Versions up to 1.0.0-alpha.18 stored Domain Notes in `domain-notes.json`; versions 1.0.0-alpha.18 to 1.0.0-alpha.20 imported it once into `notes.db`, together with the earlier operator-note and connector files. Since 1.0.0-alpha.21 Nova no longer reads those files; a profile without `notes.db` starts with an empty one.
 
 ---
 

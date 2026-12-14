@@ -22,7 +22,7 @@ Creates a new isolated sandbox profile with dedicated storage, cookies, and cach
 | `startUrl` | `string` | No | — | — | Default URL to open when the sandbox has no remembered last URL. |
 | `purpose` | `string` | No | — | — | Purpose hint for intent-based routing (e.g. 'email', 'chat', 'project', 'code', 'docs'). |
 | `accountLabel` | `string` | No | — | — | Account label for routing disambiguation (e.g. 'Work', 'Personal'). |
-| `aliases` | `array` of `string` | No | — | — | Alternative names for the sandbox (used in resolve_sandbox matching). |
+| `aliases` | `array` of `string` | No | — | — | Alternative names for the sandbox (used in resolve\_sandbox matching). |
 | `preferredFor` | `array` of `string` | No | — | — | Intent keys this sandbox prefers (e.g. 'email.compose', 'chat.ask'). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

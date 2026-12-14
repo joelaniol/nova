@@ -2,7 +2,7 @@
 
 Gives a device of the network inventory a name and a note, or forgets it.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -19,7 +19,7 @@ Gives a device of the network inventory a name and a note, or forgets it.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deviceId` | `string` | Yes | — | ≤ 64 characters | The device's id (dev_...) from nova.net_devices or nova.net_scan. |
+| `deviceId` | `string` | Yes | — | ≤ 64 characters | The device's id (dev\_...) from nova.net\_devices or nova.net\_scan. |
 | `label` | `string` | No | — | ≤ 120 characters | Short name shown instead of the address; empty clears it. |
 | `note` | `string` | No | — | ≤ 2000 characters | Free note, e.g. location or owner; empty clears it. |
 | `forget` | `boolean` | No | — | — | true removes the device from the inventory. |

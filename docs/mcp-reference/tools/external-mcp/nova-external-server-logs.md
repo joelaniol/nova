@@ -19,7 +19,7 @@ Reads recent stderr log lines captured from an external MCP server process, plus
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external_servers(). |
+| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external\_servers(). |
 | `lines` | `integer` | No | — | — | Number of most recent stderr lines (and transport events) to return. Default: 50. Max: 500. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

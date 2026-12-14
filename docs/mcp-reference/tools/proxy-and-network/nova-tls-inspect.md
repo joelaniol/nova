@@ -26,11 +26,11 @@ Inspects the TLS certificate and server configuration of one host in depth: full
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `url` | `string` | No | — | — | Server to inspect: 'https://host[:port]' or bare 'host[:port]' (port defaults to 443). Implicit-TLS services work as host:port, e.g. 'mail.example.com:993'. Other schemes are rejected. Pass exactly one of url or targetId. |
-| `targetId` | `string` | No | — | — | Inspect the connection a tab is using (from nova.tabs), without network traffic of its own: the certificate path Chromium verified for the page (certificate.chainKind='verified_by_chromium'), what the browser negotiated (browserConnection: protocol, key-exchange group, cipher) and whether a certificate warning was overridden. For the chain exactly as the server delivers it, use url. Pass exactly one of url or targetId. |
-| `checks` | `array` of `string` | No | — | — | Parts to run. certificate = chain and certificate details (default); server = protocol/cipher/group/extension scan; http = HSTS and redirect; ct_subdomains = names from Certificate Transparency logs via crt.sh. |
+| `url` | `string` | No | — | — | Server to inspect: 'https://host\[:port\]' or bare 'host\[:port\]' (port defaults to 443). Implicit-TLS services work as host:port, e.g. 'mail.example.com:993'. Other schemes are rejected. Pass exactly one of url or targetId. |
+| `targetId` | `string` | No | — | — | Inspect the connection a tab is using (from nova.tabs), without network traffic of its own: the certificate path Chromium verified for the page (certificate.chainKind='verified\_by\_chromium'), what the browser negotiated (browserConnection: protocol, key-exchange group, cipher) and whether a certificate warning was overridden. For the chain exactly as the server delivers it, use url. Pass exactly one of url or targetId. |
+| `checks` | `array` of `string` | No | — | — | Parts to run. certificate = chain and certificate details (default); server = protocol/cipher/group/extension scan; http = HSTS and redirect; ct\_subdomains = names from Certificate Transparency logs via crt.sh. |
 | `checkHosts` | `array` of `string` | No | — | — | Up to 50 additional host names to test against the certificate (e.g. subdomains); each reports covered and the matching subjectAltName. |
-| `ctDomain` | `string` | No | — | — | Domain for ct_subdomains. Default: the registrable domain of the host (shop.example.co.uk -> example.co.uk). |
+| `ctDomain` | `string` | No | — | — | Domain for ct\_subdomains. Default: the registrable domain of the host (shop.example.co.uk -\> example.co.uk). |
 | `maxCtEntries` | `integer` | No | `200` | 1–2000 | Most CT names to return (1-2000, default 200); currently valid names come first, hasMore says whether more exist. |
 | `includePem` | `boolean` | No | `false` | — | Also return every chain certificate as PEM. |
 

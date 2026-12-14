@@ -22,10 +22,10 @@ Queries the complete CDP network stream of a finalized recording with rich filte
 | `urlMatch` | `string` | No | — | — | Regex applied case-insensitively to entry URL. Invalid regex disables the filter. |
 | `method` | `string` | No | — | — | Exact HTTP method match (GET/POST/...). |
 | `mimeType` | `string` | No | — | — | MIME-type prefix match (e.g. 'application/json' matches 'application/json; charset=utf-8'). |
-| `statusGte` | `integer` | No | — | 0–999 | Filter status >= value. |
-| `statusLte` | `integer` | No | — | 0–999 | Filter status <= value. |
-| `sinceMs` | `integer` | No | — | — | Filter timestamp >= Unix-ms (ISO-8601 string also accepted). |
-| `untilMs` | `integer` | No | — | — | Filter timestamp <= Unix-ms (ISO-8601 string also accepted). |
+| `statusGte` | `integer` | No | — | 0–999 | Filter status \>= value. |
+| `statusLte` | `integer` | No | — | 0–999 | Filter status \<= value. |
+| `sinceMs` | `integer` | No | — | — | Filter timestamp \>= Unix-ms (ISO-8601 string also accepted). |
+| `untilMs` | `integer` | No | — | — | Filter timestamp \<= Unix-ms (ISO-8601 string also accepted). |
 | `hasBody` | `boolean` | No | — | — | Filter entries with/without a captured body (request or response). |
 | `vaultMatched` | `boolean` | No | — | — | Filter entries where the redaction pipeline matched a vault fingerprint in the body. |
 | `limit` | `integer` | No | `50` | 1–1000 | Max entries returned (totalMatchCount reports the full match count). |

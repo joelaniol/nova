@@ -26,7 +26,7 @@ Only the top document is read, not iframes.
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. Reads the top document. |
-| `selector` | `string` | Yes | — | 1–10000 characters | Required CSS selector of the element whose React/Vue/Angular component to read. Supports ' >>> ' for open Shadow DOM. |
+| `selector` | `string` | Yes | — | 1–10000 characters | Required CSS selector of the element whose React/Vue/Angular component to read. Supports ' \>\>\> ' for open Shadow DOM. |
 | `componentName` | `string` | No | — | ≤ 200 characters | Read the first component above the element with exactly this name (displayName/name, e.g. 'TodoList') instead of the nearest one. |
 | `level` | `integer` | No | `0` | 0–199 | Which component above the element: 0 = nearest, 1 = its parent component, and so on. Ignored when componentName is given. |
 | `include` | `array` of `string` | No | — | — | Parts returned whole (depth-limited): props, state (class state or useState/useReducer values; Vue setup state and data), hooks (every React hook with its kind), contexts (consumed context values), providers (context providers above), store (the first store found, see storeKind; available.store names it, available.otherStores the rest). Default props, state, hooks; empty when paths is given. |

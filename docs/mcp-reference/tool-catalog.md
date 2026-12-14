@@ -261,12 +261,12 @@ Form auto-fill without leaking plaintext secrets to the LLM context.
 | :--- | :--- | :--- |
 | **[`nova.vault_list`](tools/vault-and-security/nova-vault-list.md)** | `site?` | Lists stored credential entries (site domain, associated usernames, and creation source) without returning passwords. |
 | **[`nova.vault_get`](tools/vault-and-security/nova-vault-get.md)** | `site`, `username?`, `entryId?` | Retrieves metadata and account identifiers for a stored vault entry, resolving username ambiguity without exposing password credentials. |
-| **[`nova.vault_card_delete`](tools/vault-and-security/nova-vault-card-delete.md)** | `cardId`, `approvalWaitMinutes?` | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
-| **[`nova.vault_card_fill`](tools/vault-and-security/nova-vault-card-fill.md)** | `fields`, `targetId?`, `cardId?`, `submit?`, `approvalWaitMinutes?`, `agentId?` | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
-| **[`nova.vault_card_list`](tools/vault-and-security/nova-vault-card-list.md)** | *(none)* | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
-| **[`nova.vault_card_set`](tools/vault-and-security/nova-vault-card-set.md)** | `cardId?`, `label?`, `holder?`, `number?`, `expMonth?`, `expYear?`, `cvc?`, `removeCvc?`, `approvalWaitMinutes?` | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
-| **[`nova.vault_card_submit`](tools/vault-and-security/nova-vault-card-submit.md)** | `targetId?`, `agentId?` | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
-| **[`nova.purchase_budget_status`](tools/vault-and-security/nova-purchase-budget-status.md)** | *(none)* | **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet. |
+| **[`nova.vault_card_delete`](tools/vault-and-security/nova-vault-card-delete.md)** | `cardId`, `approvalWaitMinutes?` | Deletes a stored payment card. |
+| **[`nova.vault_card_fill`](tools/vault-and-security/nova-vault-card-fill.md)** | `fields`, `targetId?`, `cardId?`, `submit?`, `approvalWaitMinutes?`, `agentId?` | Fills a stored payment card into a checkout form, including card fields inside an embedded payment frame of another site. |
+| **[`nova.vault_card_list`](tools/vault-and-security/nova-vault-card-list.md)** | *(none)* | Lists the payment cards stored in Nova without their numbers. |
+| **[`nova.vault_card_set`](tools/vault-and-security/nova-vault-card-set.md)** | `cardId?`, `label?`, `holder?`, `number?`, `expMonth?`, `expYear?`, `cvc?`, `removeCvc?`, `approvalWaitMinutes?` | Adds a payment card to Nova or changes a stored one. |
+| **[`nova.vault_card_submit`](tools/vault-and-security/nova-vault-card-submit.md)** | `targetId?`, `agentId?` | Clicks the pay button that was registered with a card fill and approved by the user. |
+| **[`nova.purchase_budget_status`](tools/vault-and-security/nova-purchase-budget-status.md)** | *(none)* | Shows the purchase budget the user set for agents: whether buying on their own is switched on, the currency, and how much is left. |
 | **[`nova.vault_prepare_fill`](tools/vault-and-security/nova-vault-prepare-fill.md)** | `site`, `targetId?`, `username?`, `entryId?` | Prepares stored credentials from the secure Vault for automated form-filling, returning an ephemeral, origin-bound, and single-use `SecretRef` token instead of the raw password string. |
 | **[`nova.type_selector_secret`](tools/vault-and-security/nova-type-selector-secret.md)** | `selector`, `secretRef`, `targetId?`, `clear?` | Types a vault password into a target form field using an ephemeral `SecretRef` token, setting the value through the field's native value setter and dispatching input/change events, without exposing plaintext secrets to the agent. |
 | **[`nova.secret_set`](tools/vault-and-security/nova-secret-set.md)** | `name`, `value`, `scope`, `workspaceId?` | Stores an encrypted secret (such as API keys, tokens, or private credentials) into Nova's user-managed secure store with Windows DPAPI encryption. |
@@ -756,7 +756,7 @@ Write, test, and ship agent-authored browser plugins that change how pages behav
 
 ## 24. Fastlanes: Events, Conditions & Actions
 
-Event-driven automation an agent proposes and the user approves: Nova waits for the event and acts without AI (upcoming release).
+Event-driven automation an agent proposes and the user approves: Nova waits for the event and acts without AI (since 1.0.0-alpha.21).
 
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |

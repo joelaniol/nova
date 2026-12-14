@@ -23,15 +23,15 @@ Discovers interactive UI triggers (buttons, tabs, accordions) and activates them
 | `mode` | `string` | Yes | — | `discover`, `activate`, `close`, `hover` | Operation mode. 'discover': scan page for interactive triggers. 'activate': click a specific trigger from a prior discover run. 'close': close a run with cleanup. 'hover': read-only hover peek on a trigger (tooltip/hover-content detection). |
 | `targetId` | `string` | Yes | `"active"` | — | Target ID from nova.tabs (browser tab ID, sandbox ID, 'active', 'activeBrowserTab'). |
 | `agentId` | `string` | No | `"default"` | — | Agent identity for claim authorization. |
-| `executionSurface` | `string` | Yes | `"live_tab"` | `live_tab` | Execution surface. Supported value: live_tab. |
-| `guardProfile` | `string` | Yes | `"phase1_default"` | `phase1_default` | Guard profile. Supported value: phase1_default. |
-| `expectedUrl` | `string` | No | — | — | Optional URL precondition. If set and current URL doesn't match, returns EXPECTED_URL_MISMATCH error. |
-| `routeId` | `string` | No | — | — | Optional route ID for site_urls binding. |
+| `executionSurface` | `string` | Yes | `"live_tab"` | `live_tab` | Execution surface. Supported value: live\_tab. |
+| `guardProfile` | `string` | Yes | `"phase1_default"` | `phase1_default` | Guard profile. Supported value: phase1\_default. |
+| `expectedUrl` | `string` | No | — | — | Optional URL precondition. If set and current URL doesn't match, returns EXPECTED\_URL\_MISMATCH error. |
+| `routeId` | `string` | No | — | — | Optional route ID for site\_urls binding. |
 | `stability` | `object` | No | — | — | DOM stability gate configuration. |
 | `stability.domQuietMs` | `integer` | No | `250` | 100–2000 | DOM quiet window in ms before snapshot. |
 | `stability.maxWaitMs` | `integer` | No | `1500` | 250–10000 | Max wait for stability. On timeout: best-effort (warning, not abort). |
 | `discover` | `object` | No | — | — | Options for mode='discover'. |
-| `discover.persist` | `boolean` | No | `false` | — | If true, persist discover results to crawl.db with an exploration_run. |
+| `discover.persist` | `boolean` | No | `false` | — | If true, persist discover results to crawl.db with an exploration\_run. |
 | `discover.keepRunOpen` | `boolean` | No | `false` | — | If true (with persist=true), keep the run open for subsequent activate calls. |
 | `discover.includeDenied` | `boolean` | No | `true` | — | Include DENY-classified triggers in response. |
 | `discover.includeEvidence` | `boolean` | No | `true` | — | Include safety evidence details per trigger. |
@@ -44,15 +44,15 @@ Discovers interactive UI triggers (buttons, tabs, accordions) and activates them
 | `activate` | `object` | No | — | — | Options for mode='activate'. Required fields: runId, sourceStateId, triggerId. |
 | `activate.runId` | `string` | Yes | — | — | Run ID from a prior discover(persist=true, keepRunOpen=true) call. |
 | `activate.sourceStateId` | `string` | Yes | — | — | State ID where the trigger was discovered. |
-| `activate.triggerId` | `string` | Yes | — | — | Trigger ID to activate. Must be phase1Eligible (ALLOW_OPEN_STRONG). phase15Eligible (ALLOW_OPEN_SEMANTIC) is also activatable when SurfaceExplorerSemanticTriggersEnabled=true — always requires activate.userApproved=true. |
+| `activate.triggerId` | `string` | Yes | — | — | Trigger ID to activate. Must be phase1Eligible (ALLOW\_OPEN\_STRONG). phase15Eligible (ALLOW\_OPEN\_SEMANTIC) is also activatable when SurfaceExplorerSemanticTriggersEnabled=true — always requires activate.userApproved=true. |
 | `activate.requestedMethod` | `string` | No | `"auto"` | `auto`, `focus`, `keyboard`, `click` | Activation method. 'auto' tries keyboard then click. |
 | `activate.closeRun` | `boolean` | No | `false` | — | If true, close the run after this activation. |
 | `activate.returnTextExcerptChars` | `integer` | No | `800` | 0–4000 | Max chars for delta text excerpts. |
-| `activate.userApproved` | `boolean` | No | `false` | — | Set to true after user confirmation when activation policy requires approval (always_ask/ask_unknown). First call returns blocked with permissionRequired info, re-send with userApproved=true after approval. |
-| `close` | `object` | No | — | — | Options for mode='close'. Explicitly close an exploration run, dispose guard sessions, clear caches, and return a final health summary. Idempotent: closing an already-closed run returns ok with 'already_closed' status. |
+| `activate.userApproved` | `boolean` | No | `false` | — | Set to true after user confirmation when activation policy requires approval (always\_ask/ask\_unknown). First call returns blocked with permissionRequired info, re-send with userApproved=true after approval. |
+| `close` | `object` | No | — | — | Options for mode='close'. Explicitly close an exploration run, dispose guard sessions, clear caches, and return a final health summary. Idempotent: closing an already-closed run returns ok with 'already\_closed' status. |
 | `close.runId` | `string` | Yes | — | — | Run ID to close (from a prior discover with persist=true, keepRunOpen=true). |
-| `close.closeReason` | `string` | No | `"agent_done"` | `agent_done`, `task_complete`, `agent_error`, `manual`, `superseded` | Reason for closing the run. Default: 'agent_done'. |
-| `hover` | `object` | No | — | — | Options for mode='hover'. Read-only peek: dispatches mouseMoved via CDP, waits for dwell, captures before/after screenshots to detect tooltip/hover content. No click, no keyboard, no state mutation. Result status is 'content_revealed' on visual diff, 'no_change' with reasonCode='NO_VISUAL_DELTA' after a completed comparison, or 'inconclusive' with reasonCode='HOVER_EVIDENCE_UNAVAILABLE' when before/after evidence could not be captured. Required: runId, triggerId, sourceStateId. |
+| `close.closeReason` | `string` | No | `"agent_done"` | `agent_done`, `task_complete`, `agent_error`, `manual`, `superseded` | Reason for closing the run. Default: 'agent\_done'. |
+| `hover` | `object` | No | — | — | Options for mode='hover'. Read-only peek: dispatches mouseMoved via CDP, waits for dwell, captures before/after screenshots to detect tooltip/hover content. No click, no keyboard, no state mutation. Result status is 'content\_revealed' on visual diff, 'no\_change' with reasonCode='NO\_VISUAL\_DELTA' after a completed comparison, or 'inconclusive' with reasonCode='HOVER\_EVIDENCE\_UNAVAILABLE' when before/after evidence could not be captured. Required: runId, triggerId, sourceStateId. |
 | `hover.runId` | `string` | Yes | — | — | Run ID from a prior discover. |
 | `hover.triggerId` | `string` | Yes | — | — | Trigger ID to hover over. |
 | `hover.sourceStateId` | `string` | Yes | — | — | State ID where the trigger was discovered. |

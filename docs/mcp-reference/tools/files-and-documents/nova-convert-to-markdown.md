@@ -3,7 +3,7 @@
 > **Converts a local PDF, Word, Excel, PowerPoint, HTML, CSV, JSON or text file into Markdown for an agent, with an honest account of what was read.**
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet. Installed versions up to 1.0.0-alpha.20 do not have it.
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have it.
 
 * **Core Feature Guide:** [Document Conversion](../../../core-features/media-intelligence/document-conversion/README.md)
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
@@ -81,15 +81,15 @@ With `outputMode: "file"` the whole document is written to a `.md` file and the 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `path` | `string` | Yes | — | — | Absolute path to the document, e.g. the filePath from nova.downloads_list or the savedPath from nova.save_pdf. The format is recognised by the file's first bytes (PDF, a Word/Excel/PowerPoint package, HTML) and otherwise by its name (.csv, .tsv, .json, .txt, .log). |
+| `path` | `string` | Yes | — | — | Absolute path to the document, e.g. the filePath from nova.downloads\_list or the savedPath from nova.save\_pdf. The format is recognised by the file's first bytes (PDF, a Word/Excel/PowerPoint package, HTML) and otherwise by its name (.csv, .tsv, .json, .txt, .log). |
 | `pages` | `string` | No | — | — | PDF only. Optional 1-based page selection, e.g. '1', '2-5' or '1,4-6'. Omit for every page. Pages beyond the end are ignored. |
 | `outputMode` | `string` | No | `"inline"` | `inline`, `file`, `both` | inline = return the markdown (cut at maxChars). file = write the whole markdown to a .md file and return only its path, size and page offsets. both = write the file and also return the first maxChars characters. |
-| `outputPath` | `string` | No | — | — | Absolute path for the .md file (outputMode 'file' or 'both' only). Needs the user's 'Allow local files' setting; an existing file is refused with reasonCode 'convert_to_markdown.output_exists'. Omit to write a new file into Nova's Exports folder. |
+| `outputPath` | `string` | No | — | — | Absolute path for the .md file (outputMode 'file' or 'both' only). Needs the user's 'Allow local files' setting; an existing file is refused with reasonCode 'convert\_to\_markdown.output\_exists'. Omit to write a new file into Nova's Exports folder. |
 | `maxChars` | `integer` | No | `30000` | 1000–200000 | Most characters of markdown returned inline (1000-200000, default 30000). Does not limit the file in outputMode 'file'/'both'. |
 | `renderPages` | `string` | No | — | — | PDF only. Also return these pages as JPEG images (1-based, e.g. '1' or '2-3'; at most 3 pages, about 900 px wide), rendered in memory and never saved to disk. Use it for the pages in pagesForVisualReview, or whenever the text matters enough to check it against what the page shows - a wrong letter in a scanner's text layer is only visible there. |
-| `includeFormValues` | `boolean` | No | `false` | — | PDF only. Also return the values of AcroForm fields (form.fields[].value). Off by default: forms often hold addresses, account numbers and similar personal data; without it the fields are listed with name, type, page, readOnly and required only. |
+| `includeFormValues` | `boolean` | No | `false` | — | PDF only. Also return the values of AcroForm fields (form.fields\[\].value). Off by default: forms often hold addresses, account numbers and similar personal data; without it the fields are listed with name, type, page, readOnly and required only. |
 | `ocr` | `string` | No | `"auto"` | `auto`, `off`, `force` | PDF only. auto = recognise the pages without a text layer by OCR; force = recognise every page (broken or invisible text layer); off = no OCR, scanned pages stay empty. |
-| `wait` | `integer` | No | `45` | 0–540 | Only when pages are recognised: seconds this call waits for the result before returning a jobId for nova.ocr_status. |
+| `wait` | `integer` | No | `45` | 0–540 | Only when pages are recognised: seconds this call waits for the result before returning a jobId for nova.ocr\_status. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

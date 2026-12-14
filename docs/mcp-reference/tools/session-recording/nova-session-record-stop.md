@@ -17,8 +17,8 @@ Stops an active session recording, flushes buffered events, and finalizes the en
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | Yes | — | — | Recording ID returned from session_record_start. |
-| `reason` | `string` | No | — | — | Optional canonical reason code (default: agent_stop). |
+| `recordingId` | `string` | Yes | — | — | Recording ID returned from session\_record\_start. |
+| `reason` | `string` | No | — | — | Optional canonical reason code (default: agent\_stop). |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

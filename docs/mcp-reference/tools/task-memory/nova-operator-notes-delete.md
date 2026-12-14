@@ -19,7 +19,7 @@ Since 1.0.0-alpha.19, every delete first shows the user a Nova dialog with the n
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `id` | `string` | Yes | — | — | Note ID from nova.operator_notes_list. |
+| `id` | `string` | Yes | — | — | Note ID from nova.operator\_notes\_list. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

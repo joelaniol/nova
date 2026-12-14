@@ -17,7 +17,7 @@ Stops a running external MCP server gracefully with force-kill fallback.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external_servers(). |
+| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external\_servers(). |
 | `force` | `boolean` | No | — | — | If true, interrupt in-flight tool calls from other agents. Default: false (refuse if active calls exist). |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.

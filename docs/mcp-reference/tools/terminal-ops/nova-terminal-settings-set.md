@@ -19,7 +19,7 @@ Updates terminal appearance settings such as color theme, font size, and program
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `theme` | `string` | No | — | `nova`, `dark` | Terminal colour scheme. |
 | `fontSize` | `string` | No | — | `small`, `medium`, `large`, `xlarge` | Terminal font size. |
-| `programColors` | `string` | No | — | `auto`, `off` | 'auto' states no preference and lets the program decide; 'off' sets the NO_COLOR standard for every shell Nova starts. There is deliberately no 'always on' - that would mean FORCE_COLOR, which also writes escape sequences into files and pipes the user redirects to. |
+| `programColors` | `string` | No | — | `auto`, `off` | 'auto' states no preference and lets the program decide; 'off' sets the NO\_COLOR standard for every shell Nova starts. There is deliberately no 'always on' - that would mean FORCE\_COLOR, which also writes escape sequences into files and pipes the user redirects to. |
 
 Capability bundle: `app_shell_recovery` (load it with `nova.tools_bundle(bundle='app_shell_recovery')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

@@ -33,7 +33,7 @@ When releasing a tab as part of an **Episodic Task Memory (ETM)** workflow:
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | — | — | Tab to release (tabId, sandboxId like 'A', or 'active'). |
 | `agentId` | `string` | No | `"default"` | — | Agent identity. Must match the claim owner. Defaults to 'default'. |
-| `finalizationToken` | `string` | No | — | — | Required when finalizeDecision override is used. Must match token from nova.tab_claim. |
+| `finalizationToken` | `string` | No | — | — | Required when finalizeDecision override is used. Must match token from nova.tab\_claim. |
 | `finalizeDecision` | `string` | No | — | `commit`, `skip` | Optional finalize override. 'commit' persists the completed task outcome and can enqueue finalize outbox work, 'skip' releases the claim without committing curated output. If omitted, the server uses LCJ auto-planning. |
 | `finalizeReasonCode` | `string` | No | — | — | Optional reason code override for finalize decision. |
 | `finalizeReasonText` | `string` | No | — | — | Optional human-readable reason for finalize decision. |

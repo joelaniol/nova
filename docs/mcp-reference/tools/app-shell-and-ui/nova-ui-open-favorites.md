@@ -20,7 +20,7 @@ Use it to point the user at something, for example "here are your favorites matc
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `query` | `string` | No | — | ≤ 200 characters | Optional text to pre-fill in the panel's search box, e.g. 'cha'. |
-| `folderId` | `string` | No | — | ≤ 200 characters | Optional bookmark folder id (from nova.bookmarks_folders_list) the panel opens on. Unknown ids are rejected. |
+| `folderId` | `string` | No | — | ≤ 200 characters | Optional bookmark folder id (from nova.bookmarks\_folders\_list) the panel opens on. Unknown ids are rejected. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

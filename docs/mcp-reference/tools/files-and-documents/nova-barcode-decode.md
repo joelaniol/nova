@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.barcode_decode` reads the codes in an image file: a photographed parcel label, a screenshot with a QR code, a scanned invoice. It also reads codes that are turned, slightly blurred or printed light on dark. Besides QR and the usual retail and logistics barcodes, it reads Data Matrix, PDF417 and Aztec codes where they are legible. With `multiple` it returns every code in the image, otherwise the first.
 

@@ -36,13 +36,13 @@ The `observation.signals` array accepts structured evidence items:
 | `scope` | `string` | Yes | — | — | Domain scope. |
 | `observation` | `object` | Yes | — | — | What was observed: signals present on the page. |
 | `observation.signals` | `array` of `object` | No | — | — | Observed signals used for matching. Each signal provides kind, match, and optional locale. |
-| `observation.type` | `string` | No | — | `consent_cmp`, `modal`, `paywall`, `login_wall`, `layout_shift`, `native_dialog`, `popover_open`, `custom` | Optional type filter for candidate ranking. Phenomenon type. 'consent_cmp' = cookie/consent manager surface, 'modal' = generic blocking overlay or dialog, 'paywall' = subscription/payment gate, 'login_wall' = sign-in gate, 'layout_shift' = disruptive UI shift without a classic overlay, 'native_dialog' = browser/native prompt such as permission or file picker, 'popover_open' = anchored popover/dropdown surface, 'custom' = uncategorized site-specific phenomenon. |
+| `observation.type` | `string` | No | — | `consent_cmp`, `modal`, `paywall`, `login_wall`, `layout_shift`, `native_dialog`, `popover_open`, `custom` | Optional type filter for candidate ranking. Phenomenon type. 'consent\_cmp' = cookie/consent manager surface, 'modal' = generic blocking overlay or dialog, 'paywall' = subscription/payment gate, 'login\_wall' = sign-in gate, 'layout\_shift' = disruptive UI shift without a classic overlay, 'native\_dialog' = browser/native prompt such as permission or file picker, 'popover\_open' = anchored popover/dropdown surface, 'custom' = uncategorized site-specific phenomenon. |
 | `topK` | `integer` | No | `1` | 1–10 | Optional number of ranked matches to return (1-10). Default 1. |
 | `context` | `object` | No | — | — | Optional context filter. Mismatch against each phenomenon's effective context (phenomenon override with domain fallback) excludes that candidate. |
 | `context.device` | `any` | No | — | — | Device type filter for phenomenon matching. Use null or omit to leave the device filter unset. |
 | `context.locale` | `string or null` | No | — | ≥ 1 characters | Optional locale filter such as 'de-DE'. Use null or omit to leave the locale filter unset. |
-| `context.auth` | `any` | No | — | — | Authentication state. 'anonymous' = not signed in, 'logged_in' = signed in, 'unknown' = not enough evidence to classify. Use null or omit to leave the auth filter unset. |
-| `context.route` | `string or null` | No | — | ≥ 1 characters | Optional route segment filter. Examples: '_root', 'feed', '/jobs/list'. Use null or omit to leave the route filter unset. |
+| `context.auth` | `any` | No | — | — | Authentication state. 'anonymous' = not signed in, 'logged\_in' = signed in, 'unknown' = not enough evidence to classify. Use null or omit to leave the auth filter unset. |
+| `context.route` | `string or null` | No | — | ≥ 1 characters | Optional route segment filter. Examples: '\_root', 'feed', '/jobs/list'. Use null or omit to leave the route filter unset. |
 
 Capability bundle: `pks_learning` (load it with `nova.tools_bundle(bundle='pks_learning')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

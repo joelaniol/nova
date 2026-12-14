@@ -17,7 +17,7 @@ Requests an authenticated OAuth 2.1 connection to a website's discovered MCP ser
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `domain` | `string` | Yes | — | — | Target domain or URL. Must have OAuth metadata from a prior site_discovery_probe. Required. |
+| `domain` | `string` | Yes | — | — | Target domain or URL. Must have OAuth metadata from a prior site\_discovery\_probe. Required. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

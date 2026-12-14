@@ -23,7 +23,7 @@ Writes to a background SSH session's stdin with ordered, retry-safe sequencing a
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `execId` | `string` | Yes | — | — | Session id from nova.ssh_run_start (must have been started with allowStdin). |
+| `execId` | `string` | Yes | — | — | Session id from nova.ssh\_run\_start (must have been started with allowStdin). |
 | `data` | `string` | Yes | — | — | UTF-8 text to send to stdin (max 256 KiB). May be empty when only sending EOF. |
 | `eof` | `boolean` | No | `false` | — | Half-close stdin after this write (sends SSH EOF). No further writes accepted afterwards. |
 | `writeSequence` | `integer` | Yes | — | ≥ 1 | Monotone per-session sequence number for ordering + idempotent retry. |

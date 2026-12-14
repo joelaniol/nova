@@ -11,7 +11,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.docx_create` turns Markdown - the format agents write anyway - into a real Word file (`.docx`). Headings become Word heading styles, so the navigation pane and a table of contents work; bold, italic, strikethrough and code are kept; links become clickable Word links; bullet and numbered lists keep their nesting; quotes, code blocks and tables (with a header row that repeats on every page) are laid out as Word expects. An optional `title` sets the document title, `pageSize` chooses A4 or Letter.
 

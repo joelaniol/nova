@@ -1,12 +1,13 @@
 # `nova.purchase_budget_status`
 
-> **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet.
-
-Shows the purchase budget the user set for agents: whether buying on their own is switched on, the currency, and how much is left.
+> **Shows the purchase budget the user set for agents: whether buying on their own is switched on, the currency, and how much is left.**
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 The user decides in Nova's settings whether agents may buy on their own and sets a budget in one currency for it. Within that budget a purchase step (a click on the pay button, or a card fill that registers the pay button) goes ahead without a dialog; anything the budget does not cover asks the user as before. Only the user refills the budget.
 

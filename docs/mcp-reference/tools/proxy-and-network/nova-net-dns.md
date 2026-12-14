@@ -2,7 +2,7 @@
 
 Looks up DNS records like `dig` or `nslookup`, compares several resolvers, and says what the answers mean.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -40,14 +40,14 @@ Looks up DNS records like `dig` or `nslookup`, compares several resolvers, and s
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `name` | `string` | Yes | — | ≤ 253 characters | Domain name to look up (e.g. 'example.com', '_dmarc.example.com', 'www.example.com'; international names are converted), or an IPv4/IPv6 address to look up its PTR (reverse) name. No scheme, path or port. |
-| `types` | `array` of `string` | No | — | 1–11 items | Record types to ask for. Default for a name: A, AAAA, MX, NS, TXT (a CNAME chain is reported with every type, so CNAME is only needed alone). For an IP address only PTR. SRV needs the full service name (e.g. '_sip._tcp.example.com'). |
+| `name` | `string` | Yes | — | ≤ 253 characters | Domain name to look up (e.g. 'example.com', '\_dmarc.example.com', 'www.example.com'; international names are converted), or an IPv4/IPv6 address to look up its PTR (reverse) name. No scheme, path or port. |
+| `types` | `array` of `string` | No | — | 1–11 items | Record types to ask for. Default for a name: A, AAAA, MX, NS, TXT (a CNAME chain is reported with every type, so CNAME is only needed alone). For an IP address only PTR. SRV needs the full service name (e.g. '\_sip.\_tcp.example.com'). |
 | `resolvers` | `array` of `string` | No | — | 1–4 items | Who to ask, up to 4: 'system' (the DNS servers of this PC's active network adapters, VPN first; the default), 'cloudflare' (1.1.1.1), 'google' (8.8.8.8), 'quad9' (9.9.9.9), or the IP address of a DNS server (port 53), or the https URL of a DoH server (e.g. 'https://dns.example.net/dns-query'; implies transport='doh'). Several resolvers = a propagation comparison. Public resolvers see the names asked. |
 | `transport` | `string` | No | — | `udp`, `doh` | 'udp' (default): port 53, TCP when the answer is truncated, always direct. 'doh': DNS over HTTPS through the browser's proxy route; needs cloudflare, google, quad9 or a DoH URL in resolvers. Default 'doh' when resolvers holds an https URL. |
 | `timeoutMs` | `integer` | No | `2000` | 500–10000 | How long to wait for each answer before trying once more (then the next server of the resolver). Default 2000. |
-| `checks` | `array` of `string` | No | — | 1–2 items | Extra checks. 'mail': can the domain receive mail and how well is mail from it protected against forgery - MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT, BIMI, DANE TLSA, all asked at the first resolver that answered (up to 90 more questions, at most 40 s). Needs a domain name, not an IP; for the reverse DNS of a sending IP call nova.net_dns with that IP instead. 'delegation': walk from the root to the zone and ask its own name servers directly (UDP and TCP, no recursion; up to 160 more questions, at most 40 s). |
-| `dkimSelectors` | `array` of `string` | No | — | 1–10 items | Only with checks=['mail']: DKIM selectors to look up (the s= value in the DKIM-Signature header of a mail from the domain, e.g. 'selector1', 'google'). Without them common selectors of large mail providers are tried; not finding a key there does not mean DKIM is missing. |
-| `candidateNameservers` | `array` of `object` | No | — | 1–4 items | Only with checks=['delegation']: name servers that should serve the zone but are not (yet) delegated, e.g. the new provider's servers before the switch. Each is asked like a delegated one; findings say whether it answers authoritatively and with the same serial and records. |
+| `checks` | `array` of `string` | No | — | 1–2 items | Extra checks. 'mail': can the domain receive mail and how well is mail from it protected against forgery - MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT, BIMI, DANE TLSA, all asked at the first resolver that answered (up to 90 more questions, at most 40 s). Needs a domain name, not an IP; for the reverse DNS of a sending IP call nova.net\_dns with that IP instead. 'delegation': walk from the root to the zone and ask its own name servers directly (UDP and TCP, no recursion; up to 160 more questions, at most 40 s). |
+| `dkimSelectors` | `array` of `string` | No | — | 1–10 items | Only with checks=\['mail'\]: DKIM selectors to look up (the s= value in the DKIM-Signature header of a mail from the domain, e.g. 'selector1', 'google'). Without them common selectors of large mail providers are tried; not finding a key there does not mean DKIM is missing. |
+| `candidateNameservers` | `array` of `object` | No | — | 1–4 items | Only with checks=\['delegation'\]: name servers that should serve the zone but are not (yet) delegated, e.g. the new provider's servers before the switch. Each is asked like a delegated one; findings say whether it answers authoritatively and with the same serial and records. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

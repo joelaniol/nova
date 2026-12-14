@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `running`, the approved and the waiting revision (each with contract, hash and confirmation text), and `activity` over about the last two days: events delivered at once, coalesced into an open window, limited by the hourly cap, timers waiting and actions pending. Zero activity is reported as zeros. `sourceGap` appears when events expired before Nova could read them. It only reads.
 
@@ -21,7 +21,7 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane_create or nova.fastlane_list (e.g. 'fl_3f9a1c2b7d4e'). |
+| `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

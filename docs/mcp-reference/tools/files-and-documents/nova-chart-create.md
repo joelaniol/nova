@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.chart_create` turns a handful of rows into a finished chart, on your computer and without any extra program. Your agent passes the rows directly or names a CSV, Excel or JSON file. German and English number forms in files are read the same way [`nova.data_query`](nova-data-query.md) reads them.
 

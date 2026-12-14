@@ -19,9 +19,9 @@ Restore an installed plugin to a specific snapshot from plugin_version_history. 
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `pluginId` | `string` | Yes | — | — | The plugin ID to roll back. |
-| `historyId` | `integer` | Yes | — | ≥ 1 | The history entry ID from plugin_inspect.versionHistory[].historyId to restore. |
+| `historyId` | `integer` | Yes | — | ≥ 1 | The history entry ID from plugin\_inspect.versionHistory\[\].historyId to restore. |
 | `changeNote` | `string` | No | — | — | Optional human-readable rollback note (max 500 chars). Stored on the snapshot that captures the current version before restore. |
-| `deferActivation` | `boolean` | No | `false` | — | If true and the plugin is currently Installed, keep the restored version in Testing so it does not auto-activate again until a passing smoke run or plugin_enable promotes it. |
+| `deferActivation` | `boolean` | No | `false` | — | If true and the plugin is currently Installed, keep the restored version in Testing so it does not auto-activate again until a passing smoke run or plugin\_enable promotes it. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

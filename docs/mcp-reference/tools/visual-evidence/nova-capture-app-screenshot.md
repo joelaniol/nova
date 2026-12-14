@@ -25,14 +25,14 @@ Nova's own dialogs, flyouts, menus and the address-bar suggestion list sit on a 
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity for claim authorization. Defaults to 'default'. A foreign active-target claim selects the fail-closed shell-redacted read-only path. |
-| `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs, or 'active' / 'activeBrowserTab'. Nova may activate and later best-effort restore a non-active target only on the full authorized path; a target observed as foreign-claimed while inactive fails with app_target_not_active without activation. |
+| `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs, or 'active' / 'activeBrowserTab'. Nova may activate and later best-effort restore a non-active target only on the full authorized path; a target observed as foreign-claimed while inactive fails with app\_target\_not\_active without activation. |
 | `maxWidth` | `integer` | No | — | 1–10000 | Legacy alias for screenshotMaxWidth. Max screenshot width in pixels. |
 | `maxHeight` | `integer` | No | — | 1–10000 | Legacy alias for screenshotMaxHeight. Max screenshot height in pixels. |
 | `screenshotMaxWidth` | `integer` | No | — | 1–10000 | Preferred screenshot width limit in pixels. Must match maxWidth if both are provided. |
 | `screenshotMaxHeight` | `integer` | No | — | 1–10000 | Preferred screenshot height limit in pixels. Must match maxHeight if both are provided. |
 | `format` | `string` | No | — | `png`, `jpeg` | Image format override. Default jpeg (Tool-Intent-Profile). |
 | `quality` | `integer` | No | — | 1–100 | JPEG quality 1-100. Ignored for png. Default 72 (Tool-Intent-Profile). |
-| `responseMode` | `string` | No | — | `inline`, `reference`, `thumbnail+reference`, `auto` | Wire-mode for the screenshot. Default 'thumbnail+reference' (Tool-Intent-Profile): full image stored as resource (read via nova.read_screenshot_resource(uri=...) or MCP resources/read) plus a small inline thumbnail. 'auto' resolves to inline or thumbnail+reference based on projected vision-tokens and session-budget headroom. |
+| `responseMode` | `string` | No | — | `inline`, `reference`, `thumbnail+reference`, `auto` | Wire-mode for the screenshot. Default 'thumbnail+reference' (Tool-Intent-Profile): full image stored as resource (read via nova.read\_screenshot\_resource(uri=...) or MCP resources/read) plus a small inline thumbnail. 'auto' resolves to inline or thumbnail+reference based on projected vision-tokens and session-budget headroom. |
 
 Capability bundles: `app_shell_recovery`, `page_read_debug`, `visual_evidence`.
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

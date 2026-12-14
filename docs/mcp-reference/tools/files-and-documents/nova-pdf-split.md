@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.pdf_split` cuts a PDF on disk into several new files. `ranges` lists one page selection per new file, for example `["1-3", "4-8", "9-12"]`, or `["1", "2", "3"]` for one file per page. The files are numbered in that order: `<name>_part01.pdf`, `<name>_part02.pdf`, and so on.
 
@@ -25,8 +25,8 @@ As with [`nova.pdf_compose`](nova-pdf-compose.md), page content, images, fonts a
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `path` | `string` | Yes | — | — | Absolute path to the PDF, e.g. the filePath from nova.downloads_list. |
-| `ranges` | `array` of `string` | Yes | — | 1–500 items | One page selection per new PDF, e.g. ['1-3', '4-8']. |
+| `path` | `string` | Yes | — | — | Absolute path to the PDF, e.g. the filePath from nova.downloads\_list. |
+| `ranges` | `array` of `string` | Yes | — | 1–500 items | One page selection per new PDF, e.g. \['1-3', '4-8'\]. |
 | `outputDir` | `string` | No | — | — | Absolute folder for the new PDFs. Needs the user's 'Allow local files' setting. Omit for a new folder in Nova's Exports folder. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).

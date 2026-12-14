@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.archive_extract` unpacks a ZIP, TAR or gzip-compressed TAR (`.tar.gz`, `.tgz`) file on disk. Without `destinationDir` the files go into a new folder in Nova's Exports folder, named after the archive and the time; a folder of your own choice needs the setting "Allow local files (file://)" and must be new or empty, so nothing that was there before is ever overwritten. Because the tool writes files, it follows your confirmation setting for saving data permanently in Nova's agent permissions.
 
@@ -27,9 +27,9 @@ Entries with an absolute path or a path that climbs out of the folder, symbolic 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `path` | `string` | Yes | — | — | Absolute path to the archive, e.g. the filePath from nova.downloads_list. |
+| `path` | `string` | Yes | — | — | Absolute path to the archive, e.g. the filePath from nova.downloads\_list. |
 | `destinationDir` | `string` | No | — | — | Absolute folder to unpack into; it must not exist yet or be empty. Needs the user's 'Allow local files' setting. Omit to unpack into a new folder in Nova's Exports folder. |
-| `entries` | `array` of `string` | No | — | ≤ 1000 items | Entry paths exactly as nova.archive_inspect lists them; omit to unpack every entry. |
+| `entries` | `array` of `string` | No | — | ≤ 1000 items | Entry paths exactly as nova.archive\_inspect lists them; omit to unpack every entry. |
 | `maxTotalBytes` | `integer` | No | — | ≥ 1 | Optional upper bound for the unpacked bytes; without it only the free space of the destination drive limits the extraction. |
 | `wait` | `integer` | No | `60` | 0–540 | Seconds to wait for the result; the job keeps running afterwards either way. |
 

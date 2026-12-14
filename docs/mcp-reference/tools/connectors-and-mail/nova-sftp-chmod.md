@@ -24,7 +24,7 @@ Changes the POSIX permissions of a remote file or directory over an SFTP connect
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Remote file or directory whose permissions change. |
 | `mode` | `string` | Yes | — | — | POSIX permission bits as 3-4 octal digits, e.g. "644", "755", "1777". A leading "0" or "0o" is accepted. |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of opening account/policy prompts. Scheduled-task hosts enforce unattended mode even when omitted; this flag can only reduce authority. |

@@ -21,9 +21,9 @@ Since 1.0.0-alpha.19, every delete first shows the user a Nova dialog with the n
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `domain` | `string` | Yes | — | — | The domain (e.g. 'vxlive.net'). |
 | `key` | `string` | Yes | — | — | The note key to delete. |
-| `scope` | `string` | No | — | `current_sandbox`, `global`, `all`, `orphaned` | Disambiguation scope. 'global' deletes only the global note; 'current_sandbox' (default) deletes global + active-sandbox match; 'all' deletes every matching note regardless of scope; 'orphaned' deletes only notes anchored to deleted sandboxes. |
+| `scope` | `string` | No | — | `current_sandbox`, `global`, `all`, `orphaned` | Disambiguation scope. 'global' deletes only the global note; 'current\_sandbox' (default) deletes global + active-sandbox match; 'all' deletes every matching note regardless of scope; 'orphaned' deletes only notes anchored to deleted sandboxes. |
 | `sandboxId` | `string` | No | — | — | Optional explicit sandbox letter-id. Without explicit scope, sandboxId-only delete removes only the sandbox-specific note (not the global twin). Requires sandboxRef. |
-| `sandboxRef` | `string` | No | — | — | Opaque PersistentUid token from nova.tabs / nova.sandbox_context. Mandatory when sandboxId is set. |
+| `sandboxRef` | `string` | No | — | — | Opaque PersistentUid token from nova.tabs / nova.sandbox\_context. Mandatory when sandboxId is set. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

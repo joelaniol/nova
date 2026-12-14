@@ -22,12 +22,12 @@ Dynamically modifies parameters (rate limits, filters, depth, pauses) of an acti
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity for crawl ownership checks. Must match the agentId that started the crawl. Defaults to 'default'. |
-| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl_start. |
+| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl\_start. |
 | `maxPages` | `integer` | No | — | 1–500 | New maximum page count. Out-of-range values are rejected. The new limit applies before the next dequeue; a paused crawl that already visited at least this many pages completes immediately. |
 | `maxDepth` | `integer` | No | — | 0–10 | New BFS depth limit. Out-of-range values are rejected. Already-queued items are revalidated against the new limit before they start, but completed pages are not revisited. |
 | `pageDelayMs` | `integer` | No | — | 200–5000 | New global minimum spacing in milliseconds between starts on the same origin. Out-of-range values are rejected. The updated value applies before the next not-yet-started URL. |
 | `settleTimeMs` | `integer` | No | — | 500–15000 | New maximum JS settlement wait time per page in milliseconds. Out-of-range values are rejected. The updated value applies on the next page load. |
-| `parallel` | `integer` | No | — | 1–3 | New maximum hidden-WebView worker count for not-yet-started URLs. Workers above a lowered limit retire after their current page; raising the limit starts additional workers lazily. live_tab remains fixed at 1. |
+| `parallel` | `integer` | No | — | 1–3 | New maximum hidden-WebView worker count for not-yet-started URLs. Workers above a lowered limit retire after their current page; raising the limit starts additional workers lazily. live\_tab remains fixed at 1. |
 | `burstSize` | `integer` | No | — | 1–50 | New maximum number of page starts per origin in one burst. Applies before the next not-yet-started URL. |
 | `burstDelayMs` | `integer` | No | — | 0–60000 | New minimum pause in milliseconds between bursts on the same origin. 0 disables an extra burst pause while pageDelayMs still applies. |
 | `urlPattern` | `string` | No | — | — | New regex filter for URLs to follow. Replaces the original urlPattern. Pass an empty string to clear the filter. Already-queued items are rechecked against the new filter before they start. |

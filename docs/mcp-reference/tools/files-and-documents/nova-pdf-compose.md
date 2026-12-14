@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.pdf_compose` puts pages of one or more PDF files on disk into a new PDF, in exactly the order you list them. One call covers the usual jobs: merging several invoices into one file, keeping only some pages, removing a page, or moving the last page to the front. Each entry of `sources` takes all pages of its file, or only the pages named in its `pages` (for example `"3,1-2,5"`), in that order.
 

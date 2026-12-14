@@ -1,7 +1,7 @@
 # Browsing History
 
 > [!NOTE]
-> **Upcoming in 1.0.0-alpha.21 (not published yet).** The History tab, the "Recently closed" view and the History menu described here come with 1.0.0-alpha.21. In 1.0.0-alpha.20 and earlier, history is listed under **Settings → History**.
+> **Available since 1.0.0-alpha.21.** The History tab, the "Recently closed" view and the History menu described here came with 1.0.0-alpha.21. In 1.0.0-alpha.20 and earlier, history is listed under **Settings → History**.
 
 Nova keeps your browsing history locally on your computer. You can search it, reopen pages, bring back tabs you closed by accident and delete what you no longer want to keep.
 

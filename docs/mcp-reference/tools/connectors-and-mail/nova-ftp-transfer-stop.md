@@ -17,7 +17,7 @@ Stops a running background FTP transfer softly and keeps everything for a resume
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | Job id returned by nova.ftp_get or nova.ftp_put. |
+| `jobId` | `string` | Yes | — | — | Job id returned by nova.ftp\_get or nova.ftp\_put. |
 | `discard` | `boolean` | No | `false` | — | true: give the job up - delete its local parts, and its server parts when the connection holds a standing full grant (deletedRemoteParts); otherwise they are listed in remoteParts and Nova deletes them on a later connection with that grant. Never opens a prompt. The job can no longer be resumed and leaves the state='unfinished' list; works on an ended or failed job too, which is how an old failure nobody continues is cleared. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

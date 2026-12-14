@@ -24,7 +24,7 @@ Sets or updates a cookie in the target sandbox profile's cookie jar.
 | `path` | `string` | No | `"/"` | — | Cookie path. Default: '/'. |
 | `expires` | `number` | No | — | — | Expiry as Unix timestamp (seconds since epoch). Omit or set to 0 for a session cookie. Values in the past create an immediately expired cookie (effectively deletes it). |
 | `httpOnly` | `boolean` | No | `false` | — | HttpOnly flag. Default: false. |
-| `secure` | `boolean` | No | `false` | — | Secure flag. Default: false. Required for __Secure- and __Host- prefixes and SameSite=None. |
+| `secure` | `boolean` | No | `false` | — | Secure flag. Default: false. Required for \_\_Secure- and \_\_Host- prefixes and SameSite=None. |
 | `sameSite` | `string` | No | `"Lax"` | `None`, `Lax`, `Strict` | SameSite attribute. |
 | `dryRun` | `boolean` | No | `false` | — | Validate without writing. Returns wouldCreate/wouldReplace and warnings. |
 

@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.archive_inspect` looks inside an archive on disk, for example a download from `nova.downloads_list` or a server backup, and lists its entries with their size, plus the totals. ZIP, TAR and gzip-compressed TAR (`.tar.gz`, `.tgz`) are read; for ZIP the answer also has each entry's packed size and compression ratio. Nothing is unpacked and nothing is written.
 
@@ -27,7 +27,7 @@ RAR, 7z, xz and bzip2 are reported as `archive_inspect.unsupported_format`. File
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `path` | `string` | Yes | — | — | Absolute path to the archive, e.g. the filePath from nova.downloads_list. |
+| `path` | `string` | Yes | — | — | Absolute path to the archive, e.g. the filePath from nova.downloads\_list. |
 | `maxEntries` | `integer` | No | `100` | 1–1000 | How many entries to list; the counts and totals cover every entry read. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).

@@ -22,7 +22,7 @@ Requests cancellation of an active crawl job, safely draining in-flight workers.
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity for crawl ownership checks. Must match the agentId that started the crawl. Defaults to 'default'. |
-| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl_start. |
+| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl\_start. |
 
 Capability bundle: `crawler_ops` (load it with `nova.tools_bundle(bundle='crawler_ops')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

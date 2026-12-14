@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.image_info` tells your agent what an image file is before it works with it: the format, the width and height as the picture is shown, whether it is animated, whether it has a transparency channel, its colour space, and which metadata it carries. Metadata covers camera data (EXIF), a GPS position, a preview image inside EXIF, XMP, a colour profile, text comments and the stated resolution. It also returns what the file states, without any extra program: when the photo was taken, camera and lens, exposure, the GPS position in decimal degrees (also when stated only in XMP, with `metadata.gps` set to `true`), software, artist and copyright, personal fields such as the camera owner, serial numbers, computer name, and IPTC fields (such as `iptcByline`, `iptcCopyright`, `iptcCredit`, `iptcCaptionWriter`, `iptcCity`, `iptcSublocation`, `iptcProvince`, `iptcCountry`, `iptcHeadline`, `iptcCaption`, `iptcKeywords` from Photoshop blocks or EXIF), how much each metadata block weighs, personal XMP categories in `xmpPersonal` (including named people, facial recognition regions and location), and text comments such as the prompt an image generator stored. Nothing in the file is changed, and nothing is uploaded.
 

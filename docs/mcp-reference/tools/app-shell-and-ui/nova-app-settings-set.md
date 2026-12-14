@@ -23,7 +23,7 @@ Settings that guard the user against agents are read-only. A call that includes 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `values` | `object` | Yes | — | — | Setting key -> new value, e.g. {"continueWhereLeftOff": true, "closeBehavior": "minimizeToTray"}. Keys and allowed values: nova.app_settings_get. |
+| `values` | `object` | Yes | — | — | Setting key -\> new value, e.g. {"continueWhereLeftOff": true, "closeBehavior": "minimizeToTray"}. Keys and allowed values: nova.app\_settings\_get. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Removes a template an agent saved with [`nova.video_template_save`](nova-video-template-save.md). Nova's own templates (names starting with `nova-`) cannot be deleted. A name that has no saved template answers `template.not_found`, so a deletion that did nothing is never reported as done.
 

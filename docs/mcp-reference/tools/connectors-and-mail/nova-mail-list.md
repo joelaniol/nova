@@ -18,8 +18,8 @@ Lists bounded message metadata (headers, dates, senders) from an exact IMAP fold
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector_list). |
-| `folder` | `string` | Yes | — | ≤ 1024 characters | Exact folder fullName returned by nova.mail_folders (for example INBOX). |
+| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector\_list). |
+| `folder` | `string` | Yes | — | ≤ 1024 characters | Exact folder fullName returned by nova.mail\_folders (for example INBOX). |
 | `query` | `any` | No | — | — | Optional IMAP filters combined with AND. Runtime compatibility also accepts one string as the full-text filter. IMAP date search is calendar-day granular. |
 | `limit` | `integer` | No | `50` | 1–200 | Maximum messages returned, 1..200. The runtime also accepts a parseable integer string. |
 | `sinceCursor` | `string` | No | — | — | Optional opaque nextCursor from the same profile/folder/query. Returns only messages with later UIDs; do not edit or reuse it for a different query. |

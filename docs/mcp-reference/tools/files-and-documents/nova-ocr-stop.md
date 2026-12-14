@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.ocr_stop` ends a job started by [`nova.ocr_read`](nova-ocr-read.md) or [`nova.convert_to_markdown`](nova-convert-to-markdown.md). Recognition stops at once. [`nova.ocr_status`](nova-ocr-status.md) then returns what was read so far as a partial result and names the pages that were not read, so they can be read later with `pages`. A job that has already finished is not touched (`status: "not_running"`).
 
@@ -21,7 +21,7 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.ocr_read or nova.convert_to_markdown returned. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.ocr\_read or nova.convert\_to\_markdown returned. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

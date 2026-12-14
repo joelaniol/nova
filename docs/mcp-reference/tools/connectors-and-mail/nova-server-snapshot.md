@@ -25,8 +25,8 @@ Before a firewall change, a service migration or a package upgrade you want to k
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SSH/SFTP connection id (nova.connector_list). |
-| `label` | `string` | No | — | ≤ 64 characters | Optional name such as 'before-ufw' or 'after-ufw'. The same label can be used again; nova.server_snapshot_diff takes the newest snapshot with it. |
+| `profileId` | `string` | Yes | — | — | SSH/SFTP connection id (nova.connector\_list). |
+| `label` | `string` | No | — | ≤ 64 characters | Optional name such as 'before-ufw' or 'after-ufw'. The same label can be used again; nova.server\_snapshot\_diff takes the newest snapshot with it. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

@@ -11,7 +11,7 @@
 
 `nova.read_pdf` reads the text of a PDF on disk, for example a file from `nova.downloads_list` (`filePath`) or one written by `nova.save_pdf` (`savedPath`). It returns the extracted text, the page count, the pages actually read and, with `includePages: true`, the text per page. It does not return document metadata such as title or author, and it does not run OCR: a scanned or image-only PDF returns `reasonCode: "read_pdf.no_extractable_text"`; read such files with [`nova.ocr_read`](nova-ocr-read.md). Password-protected files return `read_pdf.encrypted`, a missing file `read_pdf.not_found`. Files in Nova's download folder and Exports folder can always be read; any other path needs the setting "Allow local files (file://)".
 
-From 1.0.0-alpha.21 (upcoming, not published yet) the answer also lists `pagesWithoutExtractableText`: pages without a text layer, for example scanned pages, even when other pages have text. For Markdown with page markers use [`nova.convert_to_markdown`](nova-convert-to-markdown.md).
+Since 1.0.0-alpha.21 the answer also lists `pagesWithoutExtractableText`: pages without a text layer, for example scanned pages, even when other pages have text. For Markdown with page markers use [`nova.convert_to_markdown`](nova-convert-to-markdown.md).
 
 ---
 
@@ -20,10 +20,10 @@ From 1.0.0-alpha.21 (upcoming, not published yet) the answer also lists `pagesWi
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `path` | `string` | Yes | — | — | Absolute path to the .pdf file, e.g. the filePath from nova.downloads_list or the savedPath from nova.save_pdf. A download that is still running has no final file yet - nova.downloads_wait blocks until it does. |
+| `path` | `string` | Yes | — | — | Absolute path to the .pdf file, e.g. the filePath from nova.downloads\_list or the savedPath from nova.save\_pdf. A download that is still running has no final file yet - nova.downloads\_wait blocks until it does. |
 | `pages` | `string` | No | — | — | Optional 1-based page selection, e.g. '1', '2-5' or '1,4-6'. Omit to read every page. Pages beyond the end are ignored rather than rejected, so '1-10' on a 3-page file reads those three. |
 | `maxChars` | `integer` | No | `50000` | 1000–2000000 | Character budget for the returned text. Extraction continues past it so totalChars stays exact; truncated=true then tells you how much was left out. |
-| `includePages` | `boolean` | No | `false` | — | Also return the text split per page (pages[{page,text}]) instead of only the concatenated text. Off by default because it roughly doubles the response size. |
+| `includePages` | `boolean` | No | `false` | — | Also return the text split per page (pages\[{page,text}\]) instead of only the concatenated text. Off by default because it roughly doubles the response size. |
 
 Capability bundles: `page_read_debug`, `visual_evidence`.
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

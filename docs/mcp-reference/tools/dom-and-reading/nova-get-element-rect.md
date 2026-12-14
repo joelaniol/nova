@@ -18,7 +18,7 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
-| `selector` | `string` | Yes | — | — | CSS selector. Supports ' >>> ' combinator to pierce Shadow DOM boundaries (e.g. 'my-component >>> .inner-button'). |
+| `selector` | `string` | Yes | — | — | CSS selector. Supports ' \>\>\> ' combinator to pierce Shadow DOM boundaries (e.g. 'my-component \>\>\> .inner-button'). |
 | `visible` | `boolean` | No | `true` | — | If true (default), element must be visible (not just in DOM) for the rect to be valid. |
 | `scrollIntoView` | `boolean` | No | `true` | — | If true (default), scroll the element into the viewport before measuring. |
 | `screenshot` | `boolean` | No | `false` | — | Legacy alias for includeScreenshot. If true, return a screenshot with the element highlighted. |
@@ -27,7 +27,7 @@
 | `screenshotQuality` | `integer` | No | `80` | 1–100 | JPEG quality (1-100). |
 | `screenshotMaxWidth` | `integer` | No | — | 1–10000 | Optional max screenshot width. |
 | `screenshotMaxHeight` | `integer` | No | — | 1–10000 | Optional max screenshot height. |
-| `screenshotResponseMode` | `string` | No | — | `inline`, `reference`, `thumbnail+reference`, `auto` | Override screenshot delivery mode. When omitted and the element is found, get_element_rect returns an inline close-up crop; use 'thumbnail+reference' or 'reference' for lower inline payloads. |
+| `screenshotResponseMode` | `string` | No | — | `inline`, `reference`, `thumbnail+reference`, `auto` | Override screenshot delivery mode. When omitted and the element is found, get\_element\_rect returns an inline close-up crop; use 'thumbnail+reference' or 'reference' for lower inline payloads. |
 | `cropPaddingPx` | `integer` | No | — | 0–200 | CSS-pixel padding around the element crop. 0 keeps a tight crop; positive values add page context and are clamped to 200. Defaults to 24. Needs includeScreenshot=true and must match contextPaddingPx if both are provided. |
 | `contextPaddingPx` | `integer` | No | — | 0–200 | Alias for cropPaddingPx. |
 | `cropPadding` | `string` | No | — | `tight`, `comfortable`, `debug` | Preset padding for the element crop. 'tight'=0 CSS px, 'comfortable'=18 CSS px, 'debug'=32 CSS px. Numeric cropPaddingPx/contextPaddingPx wins when provided. |

@@ -23,7 +23,7 @@ Nova keeps a local journal of each call that changes something on a server: comm
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Connector id from nova.connector_list (a deleted connector's id still finds its entries). |
+| `profileId` | `string` | Yes | — | — | Connector id from nova.connector\_list (a deleted connector's id still finds its entries). |
 | `since` | `string` | No | — | — | ISO 8601 start, inclusive (default: 7 days before until; at most 90 days back). |
 | `until` | `string` | No | — | — | ISO 8601 end, exclusive (default: now). For the next page pass the previous answer's nextUntil. |
 | `agentId` | `string` | No | — | — | Only entries of this agent (matches agentId or agentSessionId of an entry). |

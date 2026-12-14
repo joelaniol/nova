@@ -2,7 +2,7 @@
 
 Deletes a network monitor with everything it measured.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -17,7 +17,7 @@ Deleting cannot be undone. The answer says how many rounds and summaries were re
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `monitorId` | `string` | Yes | — | ≤ 64 characters | Monitor id from nova.net_monitor_start or nova.net_monitor_list (e.g. 'mon_3f9a1c2b7d4e'). |
+| `monitorId` | `string` | Yes | — | ≤ 64 characters | Monitor id from nova.net\_monitor\_start or nova.net\_monitor\_list (e.g. 'mon\_3f9a1c2b7d4e'). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

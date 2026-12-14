@@ -2,7 +2,7 @@
 
 Ping, traceroute in rounds (like mtr or PingPlotter), TCP ping and a Path-MTU check from this PC, with findings that say what the numbers mean.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -40,7 +40,7 @@ Ping, traceroute in rounds (like mtr or PingPlotter), TCP ping and a Path-MTU ch
 | `route` | `boolean` | No | `false` | — | true: traceroute/MTR rounds - every hop to the target is measured in each round. With method='icmp' ICMP echoes with rising TTL; with method='tcp' and port TCP connects with rising TTL from one source port (TCP traceroute: the path of that port's traffic, hops without times). |
 | `maxHops` | `integer` | No | `30` | 1–64 | Only with route=true: highest TTL tried. Default 30. |
 | `packetSize` | `integer` | No | `32` | 0–1472 | ICMP payload in bytes (like ping -l), default 32. IPv4 up to 1472 (a 1500-byte packet), IPv6 up to 1452. |
-| `dontFragment` | `boolean` | No | `false` | — | IPv4 ping only: set the Don't-Fragment bit (like ping -f); a too large packet then answers packet_too_big. |
+| `dontFragment` | `boolean` | No | `false` | — | IPv4 ping only: set the Don't-Fragment bit (like ping -f); a too large packet then answers packet\_too\_big. |
 | `mtuDiscovery` | `boolean` | No | `false` | — | IPv4 only: search the largest packet that reaches the target unfragmented (binary search with the Don't-Fragment bit, at most 12 sizes). The result says whether a router confirmed it ('packet too big') or sizes only timed out. |
 | `timeoutMs` | `integer` | No | `2000` | 500–5000 | How long to wait for each echo or connect. Default 2000. A TCP route probe to a silent hop ends earlier, after the system's first retransmit time (about 1 s). |
 | `family` | `string` | No | `"auto"` | `auto`, `ipv4`, `ipv6` | Which address of a name to use: 'auto' (the first one Windows returns), 'ipv4' or 'ipv6'. |

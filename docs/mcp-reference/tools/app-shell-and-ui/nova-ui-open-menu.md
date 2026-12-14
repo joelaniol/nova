@@ -17,7 +17,7 @@
 | `reload` | Reload, hard reload, auto-reload |
 | `tab` | The right-click menu of the tab given as `targetId` |
 | `device` | The address bar's device picker for the active tab: phones, tablets, *Custom size*, and while a device is shown *End emulation* |
-| `sandbox` | *(Upcoming in v1.0.0-alpha.21 - not in a published release yet.)* The right-click menu of the sandbox pill given as `targetId` (a sandbox id such as `A`): proxy, mark, sandbox colour, allow tabs in this sandbox, hide, clear data. A paused or hidden sandbox has no pill and answers `menu.sandbox_not_visible` |
+| `sandbox` | *(Since 1.0.0-alpha.21.)* The right-click menu of the sandbox pill given as `targetId` (a sandbox id such as `A`): proxy, mark, sandbox colour, allow tabs in this sandbox, hide, clear data. A paused or hidden sandbox has no pill and answers `menu.sandbox_not_visible` |
 
 Panels that open from the toolbar (the device picker, the sandbox overview, the favorites panel) are read and pressed the same way as menus. A check row such as *Touch* is a `toggle` with `checked`; field values such as *Width: 412* are listed as texts. To apply a size of your own, use `nova.emulation_set_device_metrics`.
 

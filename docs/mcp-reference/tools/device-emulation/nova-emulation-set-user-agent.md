@@ -20,9 +20,9 @@ Additionally, passing `identifyAsAgent=true` enables transparent agent identific
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
-| `userAgent` | `string` | No | — | — | Full user agent string, e.g. 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Safari/604.1'. |
+| `userAgent` | `string` | No | — | — | Full user agent string, e.g. 'Mozilla/5.0 (iPhone; CPU iPhone OS 16\_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Mobile/15E148 Safari/604.1'. |
 | `acceptLanguage` | `string` | No | — | — | Accept-Language header value, e.g. 'en-US,en;q=0.9' or 'de-DE'. |
-| `platform` | `string` | No | — | — | Navigator.platform override, e.g. 'iPhone', 'Linux x86_64', 'Win32', 'MacIntel'. |
+| `platform` | `string` | No | — | — | Navigator.platform override, e.g. 'iPhone', 'Linux x86\_64', 'Win32', 'MacIntel'. |
 | `identifyAsAgent` | `boolean` | No | — | — | Instead of userAgent: true marks this tab as an agent on a site the user listed (adds 'Agent/NovaAIWorkspace' to the browser's own user agent); false removes it. Refused off the list and on a tab that emulates another identity. |
 
 Capability bundle: `device_emulation` (load it with `nova.tools_bundle(bundle='device_emulation')`).

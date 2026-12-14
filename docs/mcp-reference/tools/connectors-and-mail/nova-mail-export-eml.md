@@ -20,7 +20,7 @@ Exports raw RFC 822 EML files preserving complete MIME headers and original part
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `messageId` | `string` | No | — | — | One opaque Nova message handle. Pass this or messageIds, not both. |
 | `messageIds` | `array` of `string` | No | — | 1–200 items | 1..200 opaque handles from one account; duplicates are coalesced. |
-| `format` | `string` | No | `"auto"` | `auto`, `eml`, `zip` | auto: one message -> .eml, several -> .zip. eml requires exactly one message; zip also packs a single message. |
+| `format` | `string` | No | `"auto"` | `auto`, `eml`, `zip` | auto: one message -\> .eml, several -\> .zip. eml requires exactly one message; zip also packs a single message. |
 | `localPath` | `string` | No | — | — | Optional absolute existing folder, or a final filename whose folder exists. Omit for Nova's default folder. Outside the approved folders only while local file access is enabled. |
 | `onExists` | `string` | No | `"rename"` | `rename`, `fail` | When the target name exists: rename saves under a numbered name and reports nameConflict; fail stops without writing. Nothing is ever overwritten. |
 | `unattended` | `boolean` | No | `false` | — | Optional fail-closed hint for a non-interactive caller. Host-attested scheduled-task sessions are unattended even when omitted and can never be made interactive by this field. |

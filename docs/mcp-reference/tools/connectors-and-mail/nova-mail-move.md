@@ -19,7 +19,7 @@ Moves up to 200 messages from one mail account to an exact IMAP destination fold
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `messageIds` | `array` of `string` | Yes | — | 1–200 items | One to 200 handles from one mail account. Duplicate handles are coalesced. Runtime compatibility accepts one string and the singular messageId alias as a one-item batch. |
-| `targetFolder` | `string` | Yes | — | ≤ 1024 characters | Exact destination folder fullName returned by nova.mail_folders. It must already exist and be selectable. |
+| `targetFolder` | `string` | Yes | — | ≤ 1024 characters | Exact destination folder fullName returned by nova.mail\_folders. It must already exist and be selectable. |
 | `unattended` | `boolean` | No | `false` | — | Optional fail-closed hint for a non-interactive caller. Host-attested scheduled-task sessions are unattended even when omitted and can never be made interactive by this field. |
 | `allowInsecure` | `boolean` | No | `false` | — | Required as true only when this account's IMAP endpoint explicitly uses plaintext or disabled certificate validation, and only after the user enabled insecure connector connections in Settings. |
 

@@ -21,7 +21,7 @@ Resizes an interactive terminal's window and sends an SSH window-change request 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh_shell_open. |
+| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh\_shell\_open. |
 | `columns` | `integer` | Yes | — | 2–500 | New terminal width in columns (2-500). |
 | `rows` | `integer` | Yes | — | 2–300 | New terminal height in rows (2-300). |
 

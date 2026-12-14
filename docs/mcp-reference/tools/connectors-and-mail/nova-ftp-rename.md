@@ -17,7 +17,7 @@ Renames or moves a remote file or directory on an FTP/FTPS server.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | FTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | FTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Existing remote source path. |
 | `destinationRemotePath` | `string` | Yes | — | ≤ 4096 characters | New remote destination path. |
 | `overwrite` | `boolean` | No | `false` | — | Replace an existing regular-file destination. Directories and links are never overwritten. |

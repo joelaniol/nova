@@ -1,9 +1,9 @@
 # Fastlanes: Let Nova React for You
 
 > [!NOTE]
-> **Upcoming.** Fastlanes arrive with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 >
-> **Kommend.** Fastlanes kommen mit einem kommenden Release, das noch nicht veröffentlicht ist.
+> **Verfügbar seit 1.0.0-alpha.21.**
 
 ---
 

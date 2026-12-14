@@ -2,7 +2,7 @@
 
 > **Removes your init scripts from a tab, so no new document runs them.**
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
@@ -22,7 +22,7 @@ It is the emergency stop for [`nova.init_script_add`](nova-init-script-add.md) a
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | — | — | Tab ID from nova.tabs. Required: the script belongs to exactly this tab. |
-| `scriptId` | `string` | No | — | — | Remove only this script (from nova.init_script_add or _list). Omit to remove all of yours on the tab. |
+| `scriptId` | `string` | No | — | — | Remove only this script (from nova.init\_script\_add or \_list). Omit to remove all of yours on the tab. |
 | `agentId` | `string` | No | — | — | Optional agent identity for claim authorization at the MCP entry point. Defaults to 'default'. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

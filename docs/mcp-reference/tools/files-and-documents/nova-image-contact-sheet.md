@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 A contact sheet shows what a folder holds at a glance: every picture small, in a grid, with its name under it. Your agent can use it to pick photos with you, check a folder before sorting it, or hand you an overview to print. Everything runs on your computer with Nova's own image engine; the folder is never changed and no file is overwritten.
 
@@ -40,7 +40,7 @@ The sheet goes to `outputPath`, or with a fresh name into Nova's Exports folder.
 | `thumbSize` | `integer` | No | `256` | 64–1024 | PNG/JPEG only: the square box each picture is fitted into, in pixels. |
 | `labels` | `string` | No | `"path"` | `path`, `name`, `none` | Under each picture: its path relative to folder, the file name only, or nothing. |
 | `title` | `string` | No | — | ≤ 100 characters | Heading on top of the sheet (on every PDF page). |
-| `wait` | `integer` | No | `45` | 0–540 | Seconds this call waits for the sheet; the job runs on (nova.image_transform_status). |
+| `wait` | `integer` | No | `45` | 0–540 | Seconds this call waits for the sheet; the job runs on (nova.image\_transform\_status). |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

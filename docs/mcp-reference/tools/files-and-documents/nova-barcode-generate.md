@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.barcode_generate` makes the codes an everyday task needs: a QR code for a link, a Wi-Fi login or any text (including umlauts and other scripts), and the barcodes of retail and logistics: Code 128 for article and order numbers, EAN-13, EAN-8 and UPC-A for product numbers. Everything runs on your computer.
 

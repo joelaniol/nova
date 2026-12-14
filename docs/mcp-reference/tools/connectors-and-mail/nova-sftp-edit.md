@@ -27,11 +27,11 @@ Changes a text file on the server over an SFTP connection with exact replacement
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
-| `remotePath` | `string` | Yes | — | ≤ 4096 characters | Absolute path of the text file to edit, e.g. /etc/ssh/sshd_config. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
+| `remotePath` | `string` | Yes | — | ≤ 4096 characters | Absolute path of the text file to edit, e.g. /etc/ssh/sshd\_config. |
 | `replacements` | `array` of `object` | Yes | — | 1–50 items | Exact replacements, applied in order (each sees the result of the previous ones). 'old' must occur exactly once; whitespace and line endings count. |
 | `expectSha256` | `string` | No | — | — | Optional SHA-256 (hex) of the file as you read it; the edit is refused when the server copy differs. |
-| `backup` | `boolean` | No | `true` | — | Keep the old version as <file>.nova-bak-<yyyyMMddTHHmmssZ> next to the file, with the same mode. Default true. |
+| `backup` | `boolean` | No | `true` | — | Keep the old version as \<file\>.nova-bak-\<yyyyMMddTHHmmssZ\> next to the file, with the same mode. Default true. |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of opening account/policy prompts. Scheduled-task hosts enforce unattended mode even when omitted; this flag can only reduce authority. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

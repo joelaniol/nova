@@ -2,7 +2,7 @@
 
 Starts a long-term connection monitor (like PingPlotter or Smokeping) that keeps measuring while Nova runs, or resumes a paused one.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -27,10 +27,10 @@ Starts a long-term connection monitor (like PingPlotter or Smokeping) that keeps
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `host` | `string` | No | — | ≤ 253 characters | Host name or IP address to monitor (no scheme, path or port). A name resolving to several addresses: the first IPv4 address is used; pass an IPv6 literal for an IPv6 monitor. Exactly one of host or deviceId. |
-| `deviceId` | `string` | No | — | ≤ 64 characters | A device from nova.net_devices instead of host; its current address is followed when the inventory learns a new one. |
+| `deviceId` | `string` | No | — | ≤ 64 characters | A device from nova.net\_devices instead of host; its current address is followed when the inventory learns a new one. |
 | `method` | `string` | No | `"icmp"` | `icmp`, `tcp` | 'icmp' (default) or 'tcp' (connect time to 'port', for hosts that drop ICMP; with route the hops are found over TCP to that port, the path the traffic to the service takes). |
 | `port` | `integer` | No | — | 1–65535 | TCP port for method='tcp' (e.g. 443). |
-| `route` | `boolean` | No | `false` | — | true: also measure every hop of the path (where loss or delay starts). Needs intervalMs >= 2500 and costs about 1.5 probes per second more. With method='tcp' the hops answer without a time (only loss and address) and a route discovery may take several rounds. |
+| `route` | `boolean` | No | `false` | — | true: also measure every hop of the path (where loss or delay starts). Needs intervalMs \>= 2500 and costs about 1.5 probes per second more. With method='tcp' the hops answer without a time (only loss and address) and a route discovery may take several rounds. |
 | `intervalMs` | `integer` | No | — | 1000–60000 | Time between rounds. Default 1000 (lan), 2000 (wan), 2500 with route; at least 1000, with route at least 2500. Longer intervals are kinder to servers that rate-limit ICMP. |
 | `timeoutMs` | `integer` | No | — | 500–5000 | How long a probe may take before it counts as lost; at most intervalMs. Default 1000 (lan) or 1500. |
 | `payloadBytes` | `integer` | No | `32` | 0–1472 | ICMP payload in bytes. ICMP only. |

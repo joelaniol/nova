@@ -37,7 +37,7 @@ Creates a new episodic task instance from a profile or ad-hoc context with snaps
 | `currentScope.languages` | `array` of `string` | No | — | — | Multiple active languages when the task spans more than one locale. |
 | `currentScope.section` | `string` | No | — | — | Primary content or product section currently in focus. |
 | `currentScope.sections` | `array` of `string` | No | — | — | Multiple active sections or scopes. |
-| `currentScope.authState` | `string` | No | — | `anonymous`, `logged_in`, `unknown` | Authentication state for the current surface. 'anonymous' = signed out, 'logged_in' = signed in, 'unknown' = not yet classified. |
+| `currentScope.authState` | `string` | No | — | `anonymous`, `logged_in`, `unknown` | Authentication state for the current surface. 'anonymous' = signed out, 'logged\_in' = signed in, 'unknown' = not yet classified. |
 | `currentScope.unitKind` | `string` | No | — | — | Current dominant work-unit kind, e.g. page, url, selector, file, or item. |
 | `currentScope.tags` | `array` of `string` | No | — | — | Free-form scope tags that influence matching or context derivation. |
 | `currentScope.entities` | `object` | No | — | — | Named entity map for IDs or semantic anchors relevant to the current task slice. |
@@ -53,9 +53,9 @@ Creates a new episodic task instance from a profile or ad-hoc context with snaps
 | `overrides.variables` | `object` | No | — | — | Named variable overrides merged into the effective context. |
 | `agentId` | `string` | No | — | — | Optional agent identifier for tracking. |
 | `declaredTaskKind` | `string` | No | — | `content_audit`, `compliance`, `ui_smoke`, `exploratory`, `accessibility`, `legal`, `security_review`, `route_inventory` | Task URL Coverage hint: agent declares the task kind used for sample-policy resolution. Summary heuristics may tighten, never loosen, this declaration. |
-| `unitSource` | `object` | No | — | — | Task URL Coverage population. Pre-fills task_instance_unit rows when URLs are available, computes Reporting groups, and records coverage_schema_version=2 so coverage guidance can reason about this instance. |
-| `unitSource.kind` | `string` | Yes | — | `site_urls`, `crawler`, `explicit` | Where the URL list comes from. Use explicit with explicitUrls, or site_urls/crawler with scopeDomain to copy the current persistent crawler Site-URL-Index. |
-| `unitSource.scopeDomain` | `string` | No | — | — | Domain or origin anchor for site_urls/crawler lookup. Required when kind is site_urls or crawler. |
+| `unitSource` | `object` | No | — | — | Task URL Coverage population. Pre-fills task\_instance\_unit rows when URLs are available, computes Reporting groups, and records coverage\_schema\_version=2 so coverage guidance can reason about this instance. |
+| `unitSource.kind` | `string` | Yes | — | `site_urls`, `crawler`, `explicit` | Where the URL list comes from. Use explicit with explicitUrls, or site\_urls/crawler with scopeDomain to copy the current persistent crawler Site-URL-Index. |
+| `unitSource.scopeDomain` | `string` | No | — | — | Domain or origin anchor for site\_urls/crawler lookup. Required when kind is site\_urls or crawler. |
 | `unitSource.explicitUrls` | `array` of `string` | No | — | — | Required when kind='explicit'. Each URL is normalized via TaskUrlNormalizer before insertion. |
 | `unitSource.freezeAfterPopulate` | `boolean` | No | — | — | When true, transitions discoveryState to 'frozen' once units are written. Default: false. |
 

@@ -18,7 +18,7 @@ Deletes a specific cookie by cookieId or by name, domain, and path tuple.
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | Yes | — | — | Tab or sandbox ID. Required. |
-| `cookieId` | `string` | No | — | — | Deterministic cookie ID from cookie_list. Takes priority over name/domain/path if both are supplied. |
+| `cookieId` | `string` | No | — | — | Deterministic cookie ID from cookie\_list. Takes priority over name/domain/path if both are supplied. |
 | `name` | `string` | No | — | — | Cookie name. Required if no cookieId. |
 | `domain` | `string` | No | — | — | Cookie domain. Required if no cookieId. |
 | `path` | `string` | No | `"/"` | — | Cookie path. Default: '/'. |

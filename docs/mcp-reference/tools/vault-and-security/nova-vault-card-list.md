@@ -1,12 +1,13 @@
 # `nova.vault_card_list`
 
-> **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet.
-
-Lists the payment cards stored in Nova without their numbers.
+> **Lists the payment cards stored in Nova without their numbers.**
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 Use it to pick the `cardId` for [`nova.vault_card_fill`](nova-vault-card-fill.md). Each card comes with its label, brand, last 4 digits, expiry, whether it has expired (`expired`; an expired card is refused by the fill) and whether a security code is stored. The card number and the security code are never returned. An empty list means the user has not stored a card yet; they add cards in Nova's settings.
 

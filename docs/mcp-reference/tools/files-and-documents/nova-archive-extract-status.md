@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.archive_extract_status` reads a job started by [`nova.archive_extract`](nova-archive-extract.md). While the job runs, the answer has `state: "running"` and the progress: bytes and files written so far and the entry being unpacked. When it has finished, the answer is the same result `nova.archive_extract` would have returned; a failure or a stop has its `reasonCode`.
 
@@ -23,7 +23,7 @@ Instead of asking again and again, pass `wait` and the call waits up to that man
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.archive_extract returned. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.archive\_extract returned. |
 | `wait` | `integer` | No | `0` | 0–540 | Seconds to wait for the job to end before answering. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).

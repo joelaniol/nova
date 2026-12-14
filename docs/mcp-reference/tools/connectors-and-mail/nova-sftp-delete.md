@@ -17,7 +17,7 @@ Deletes a remote file, empty directory, or bounded directory tree over SFTP.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Remote file or directory to delete. |
 | `recursive` | `boolean` | No | `false` | — | Delete a non-empty directory tree after enforcing maxFiles/maxBytes. False deletes only a file or empty directory. |
 | `maxFiles` | `integer` | No | `500` | 1–500 | Requested entry ceiling for a recursive delete; cannot exceed Nova's per-call blast-radius limit. |

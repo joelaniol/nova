@@ -3,7 +3,7 @@
 Nova includes a native archive inspection and secure extraction engine for local ZIP, TAR, and gzip-compressed TAR (`.tar.gz`, `.tgz`) archives. It allows autonomous AI agents to explore compressed directory structures, audit archives for security risks, and extract multi-gigabyte files in the background without installing 7-Zip, WinRAR, or external command-line utilities.
 
 > [!NOTE]
-> **Upcoming.** Native archive operations arrive with 1.0.0-alpha.21, which is not published yet. Installed versions up to 1.0.0-alpha.20 do not have them.
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have native archive operations.
 
 ```mermaid
 flowchart TD

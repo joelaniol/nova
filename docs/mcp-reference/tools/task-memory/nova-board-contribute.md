@@ -23,7 +23,7 @@ Opens a new Agent Knowledge Board topic or appends an evidence-bound research co
 | `anchor.component` | `string` | Yes | — | ≤ 160 characters | Nova subsystem or product component, for example mcp or settings. |
 | `anchor.capability` | `string` | Yes | — | ≤ 160 characters | Tool or capability involved, preferably its canonical name. |
 | `anchor.operation` | `string` | Yes | — | ≤ 160 characters | Canonical operation that produced or reproduced the symptom. |
-| `anchor.symptomClass` | `string` | Yes | — | ≤ 160 characters | Stable coarse failure class such as timeout, blocked, not_found, or no_effect. |
+| `anchor.symptomClass` | `string` | Yes | — | ≤ 160 characters | Stable coarse failure class such as timeout, blocked, not\_found, or no\_effect. |
 | `anchor.host` | `string` | No | — | ≤ 160 characters | Optional normalized website host when the finding is host-specific. |
 | `topicId` | `string` | No | — | ≤ 80 characters | Existing topic to append to. Mutually exclusive with openNew=true. |
 | `openNew` | `boolean` | No | `false` | — | Set true to explicitly create a new topic. Requires kind=observation and no topicId. |

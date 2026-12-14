@@ -2,7 +2,7 @@
 
 > **Reads the modules of the page's webpack bundle and lists the GraphQL operations the page can send.**
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 

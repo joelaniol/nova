@@ -2,7 +2,7 @@
 
 Ends a resumable wait that is no longer needed.
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 

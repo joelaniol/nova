@@ -17,7 +17,7 @@ Runs a server-registered scan script on a tab and returns trust-checked coverage
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `scanId` | `string` | Yes | — | — | Registered scan identifier. Available scans include nova_full_page_text_v1 (visible text + ARIA + inputs + alt text), nova_structured_dom_v1 (DOM skeleton/tag-sequence/roles), and nova_i18n_spellcheck_v1 (visible text only). |
+| `scanId` | `string` | Yes | — | — | Registered scan identifier. Available scans include nova\_full\_page\_text\_v1 (visible text + ARIA + inputs + alt text), nova\_structured\_dom\_v1 (DOM skeleton/tag-sequence/roles), and nova\_i18n\_spellcheck\_v1 (visible text only). |
 | `targetId` | `string` | No | — | — | Target tab. Default: 'active'. |
 | `scopeOptions` | `object` | No | — | — | Optional scope-options applied to the registered scan. Defaults from the registry are used when omitted. |
 | `scopeOptions.includeShadowDom` | `boolean` | No | — | — | Walk Shadow DOM nodes when collecting visible text. Default: registry-defined, usually true. |

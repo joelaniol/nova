@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 A template is a named set of render values - aspect, size, frame rate, format, idle, keys, zoom, end hold and the styled look - that [`nova.video_render`](nova-video-render.md) applies with `template='name'`. Nova ships its own templates (read-only, names starting with `nova-`, such as `nova-linkedin` for a 4:5 LinkedIn clip); agents save their own with [`nova.video_template_save`](nova-video-template-save.md).
 

@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Writes one entry of the fastlane's memory, or removes it with `delete: true`. Use one entry per matter under a key of your choice, for example `item:4711/buyer:anna`; `text` replaces the whole entry. Write as soon as something was done on the page (an offer sent, a message answered), not only at the end: a run that stops early otherwise leaves the next one without the state. Do not store secrets or more about people than the matter needs.
 
@@ -25,8 +25,8 @@ The user sees and deletes the entries in Nova's agents panel. They stay on this 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane_subscribe (invitation.deliveryId) or nova.fastlane_claim. |
-| `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane_claim that took this delivery. |
+| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. |
+| `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane\_claim that took this delivery. |
 | `key` | `string` | Yes | — | 1–128 characters | The entry's key, one per matter, no line breaks or surrounding spaces. |
 | `text` | `string` | No | — | 1–16000 characters | The entry's whole new content. Exactly one of text and delete. |
 | `delete` | `boolean` | No | — | — | true removes the entry (a matter that is finished). Exactly one of text and delete. |

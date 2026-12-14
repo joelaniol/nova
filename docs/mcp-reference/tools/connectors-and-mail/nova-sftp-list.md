@@ -19,7 +19,7 @@ Each entry also carries its POSIX permissions and owner from the directory read:
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | No | `"."` | ≤ 4096 characters | Remote POSIX path to list. Defaults to '.'. |
 | `maxEntries` | `integer` | No | `200` | 1–1000 | Maximum returned entries. hasMore=true means additional entries were not returned. |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of opening account/policy prompts. Scheduled-task hosts enforce unattended mode even when omitted; this flag can only reduce authority. |

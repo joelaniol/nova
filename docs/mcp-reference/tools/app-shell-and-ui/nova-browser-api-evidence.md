@@ -24,13 +24,13 @@ Categories: `webrtc`, `canvas`, `webgl`, `audio`, `hardware`, `screen`, `languag
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. The static scan reads this tab's loaded resources. |
-| `recordingId` | `string` | No | — | — | Optional finished session recording that granted 'api_calls'. Omit to report static evidence only. |
+| `recordingId` | `string` | No | — | — | Optional finished session recording that granted 'api\_calls'. Omit to report static evidence only. |
 | `categories` | `array` of `string` | No | — | — | Categories to report. Omit for all nine. |
 | `maxItems` | `integer` | No | `200` | 1–2000 | Maximum resources to enumerate for the static scan. |
 | `maxResourceChars` | `integer` | No | `100000` | 1000–5000000 | Maximum characters read per resource; resources cut at this limit are listed in staticScan.truncatedResources - raise it for large bundles. |
 | `maxReferencesPerCategory` | `integer` | No | `10` | 1–200 | Maximum static references returned per category; referenceCount still counts all. |
 | `maxCallsPerCategory` | `integer` | No | `5` | 1–200 | Maximum observed calls returned per category; recordedCalls, apiTotals and callers still count all. |
-| `includeStacks` | `boolean` | No | `false` | — | true adds each listed call's stack (up to 800 characters). Off by default: callers and calls[].scripts already name the calling scripts, and stacks make up most of the answer. |
+| `includeStacks` | `boolean` | No | `false` | — | true adds each listed call's stack (up to 800 characters). Off by default: callers and calls\[\].scripts already name the calling scripts, and stacks make up most of the answer. |
 | `contextChars` | `integer` | No | `60` | 0–500 | Characters of source context around each static reference. |
 | `redact` | `boolean` | No | `false` | — | true omits call stacks (even with includeStacks) and strips URL parameters from observed calls. false returns recorded values as stored (capture-time redaction cannot be undone). |
 

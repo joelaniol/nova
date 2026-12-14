@@ -20,10 +20,10 @@ Update an installed plugin's source code and/or manifest. Stops the runtime, wri
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `pluginId` | `string` | Yes | — | — | The plugin ID to update. |
 | `code` | `string` | No | — | — | New JS source code for the plugin's entry-point file. |
-| `files` | `object` | No | — | — | Optional map of src-relative JavaScript file paths to source strings. Use this to add or update manifest.contentScripts[] files without replacing the entry-point shorthand. |
+| `files` | `object` | No | — | — | Optional map of src-relative JavaScript file paths to source strings. Use this to add or update manifest.contentScripts\[\] files without replacing the entry-point shorthand. |
 | `manifest` | `string` | No | — | — | New manifest JSON string. Must be a valid plugin manifest. |
-| `changeNote` | `string` | No | — | — | Optional human-readable note describing the update (max 500 chars). Stored in plugin_version_history for agent-readable changelog. |
-| `deferActivation` | `boolean` | No | `false` | — | If true and the plugin is currently Installed, move it into Testing state after the update so it cannot auto-activate until a passing smoke run uses activateAfterPass=true or plugin_enable is called manually. |
+| `changeNote` | `string` | No | — | — | Optional human-readable note describing the update (max 500 chars). Stored in plugin\_version\_history for agent-readable changelog. |
+| `deferActivation` | `boolean` | No | `false` | — | If true and the plugin is currently Installed, move it into Testing state after the update so it cannot auto-activate until a passing smoke run uses activateAfterPass=true or plugin\_enable is called manually. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

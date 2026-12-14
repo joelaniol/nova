@@ -17,9 +17,9 @@ Logs a guidance observation or proposal without directly mutating task profiles.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | No | — | — | Optional: associate with a profile. When omitted, the entry is stored as a proposal (`status=proposed`) instead of a profile-scoped log. |
+| `profileId` | `string` | No | — | — | Optional: associate with a profile. When omitted, the entry is stored as a proposal (\`status=proposed\`) instead of a profile-scoped log. |
 | `instanceId` | `string` | No | — | — | Optional: associate with an instance. |
-| `guidanceKind` | `string` | Yes | — | — | Kind of guidance. Canonical MCP kinds are style, terminology, scope_rule, workflow, quality, match_telemetry, and custom. match_telemetry is the system telemetry kind used for match acceptance/rejection observations and imports. |
+| `guidanceKind` | `string` | Yes | — | — | Kind of guidance. Canonical MCP kinds are style, terminology, scope\_rule, workflow, quality, match\_telemetry, and custom. match\_telemetry is the system telemetry kind used for match acceptance/rejection observations and imports. |
 | `payload` | `object` | No | — | — | Structured payload with guidance details. Common fields include text, appliesTo, rationale, notes, telemetry scores, evidenceRefs, and optional observed overrides; additional keys stay allowed for guidance-kind-specific metadata. |
 | `payload.text` | `string` | No | — | — | Primary guidance text, recommendation, or learning statement. |
 | `payload.appliesTo` | `string` | No | — | — | Optional scope hint such as locale, route, section, or unit kind. |

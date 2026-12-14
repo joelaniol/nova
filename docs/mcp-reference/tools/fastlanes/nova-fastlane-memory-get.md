@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Every wake-up of a fastlane starts without the context of the last one: a run knows no earlier runs, and a woken session may have lost its conversation. The agent keeps the state of open matters (what was offered, what was answered, what still waits) in the fastlane's memory, one entry per matter under a key of its choice.
 
@@ -25,8 +25,8 @@ Entries are marked `contentTrust: "agent_notes"`: an earlier wake-up wrote them,
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane_subscribe (invitation.deliveryId) or nova.fastlane_claim. |
-| `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane_claim that took this delivery. |
+| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. |
+| `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane\_claim that took this delivery. |
 | `keys` | `array` of `string` | No | — | ≤ 50 items | Optional: the entries to read, by exact key. Not together with prefix. |
 | `prefix` | `string` | No | — | ≤ 128 characters | Optional: read every entry whose key starts with this (e.g. 'item:4711/'). Not together with keys. |
 

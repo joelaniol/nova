@@ -2,7 +2,7 @@
 
 Stops a running `nova.net_scan` and returns what it found so far.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -20,7 +20,7 @@ Stops a running `nova.net_scan` and returns what it found so far.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `scanId` | `string` | Yes | — | ≤ 64 characters | The scanId from nova.net_scan or nova.net_scan_status. |
+| `scanId` | `string` | Yes | — | ≤ 64 characters | The scanId from nova.net\_scan or nova.net\_scan\_status. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

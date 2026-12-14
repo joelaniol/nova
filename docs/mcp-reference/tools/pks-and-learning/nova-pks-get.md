@@ -49,7 +49,7 @@ The response indicates `contextMatch: true` or details specific divergences.
 | `context` | `object` | No | — | — | Optional context for applicability diagnostics against stored domain context keys. |
 | `context.device` | `any` | No | — | — | Device type for context-specific filtering. Use null or omit to leave the device filter unset. |
 | `context.locale` | `string or null` | No | — | ≥ 1 characters | Optional locale filter such as 'de-DE'. Use null or omit to leave the locale filter unset. |
-| `context.auth` | `any` | No | — | — | Authentication state. 'anonymous' = not signed in, 'logged_in' = signed in, 'unknown' = not enough evidence to classify. Use null or omit to leave the auth filter unset. |
+| `context.auth` | `any` | No | — | — | Authentication state. 'anonymous' = not signed in, 'logged\_in' = signed in, 'unknown' = not enough evidence to classify. Use null or omit to leave the auth filter unset. |
 
 Capability bundle: `pks_learning` (load it with `nova.tools_bundle(bundle='pks_learning')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

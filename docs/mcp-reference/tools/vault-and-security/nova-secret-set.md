@@ -31,7 +31,7 @@ Autonomous agents executing terminal commands or shell scripts frequently requir
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `name` | `string` | Yes | — | — | Secret name = environment variable name (letters/digits/underscore, 1-64 chars; reserved system names like PATH/TEMP/NOVA_* rejected). |
+| `name` | `string` | Yes | — | — | Secret name = environment variable name (letters/digits/underscore, 1-64 chars; reserved system names like PATH/TEMP/NOVA\_\* rejected). |
 | `value` | `string` | Yes | — | — | Secret value (DPAPI-encrypted at rest, never returned). |
 | `scope` | `string` | Yes | — | `global`, `workspace` | Where the secret lives and injects. |
 | `workspaceId` | `string` | No | — | — | Terminal workspace id (required for scope='workspace'). |

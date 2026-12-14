@@ -18,7 +18,7 @@ Disarms network interception rules: by rule ID, by tab ID, or globally across th
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | Clear only this tab's rules. |
-| `ruleId` | `string` | No | — | — | Clear only this rule. Reports intercept_rule_not_found when it already ended on its own. |
+| `ruleId` | `string` | No | — | — | Clear only this rule. Reports intercept\_rule\_not\_found when it already ended on its own. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

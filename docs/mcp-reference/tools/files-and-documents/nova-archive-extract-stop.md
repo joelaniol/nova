@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.archive_extract_stop` stops a job started by [`nova.archive_extract`](nova-archive-extract.md). The extraction ends after the block it is writing and then removes every file and folder it had created, so no half-unpacked folder is left behind. Follow it with [`nova.archive_extract_status`](nova-archive-extract-status.md) until the state is `stopped`. A job that has already finished is not touched (`status: "not_running"`).
 
@@ -21,7 +21,7 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.archive_extract returned. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.archive\_extract returned. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

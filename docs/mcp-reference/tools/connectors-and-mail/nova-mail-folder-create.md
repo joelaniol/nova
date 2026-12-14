@@ -18,7 +18,7 @@ Creates a top-level personal IMAP message folder.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector_list). |
+| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector\_list). |
 | `name` | `string` | Yes | — | ≤ 255 characters | One new top-level child-folder name. Hierarchy separators, control/invisible formatting characters, and leading/trailing whitespace are rejected. |
 | `unattended` | `boolean` | No | `false` | — | Optional fail-closed hint for a non-interactive caller. Host-attested scheduled-task sessions are unattended even when omitted and can never be made interactive by this field. |
 | `allowInsecure` | `boolean` | No | `false` | — | Required as true only when this account's IMAP endpoint explicitly uses plaintext or disabled certificate validation, and only after the user enabled insecure connector connections in Settings. |

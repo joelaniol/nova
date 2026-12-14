@@ -17,7 +17,7 @@ Extends an active recording’s time-to-live (TTL) to prevent premature expirati
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | Yes | — | — | Recording ID returned from session_record_start. |
+| `recordingId` | `string` | Yes | — | — | Recording ID returned from session\_record\_start. |
 | `additionalMs` | `integer` | Yes | — | 1000–259200000 | Additional time to add to the recording's expiry, in milliseconds. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).

@@ -1,7 +1,7 @@
 # Fastlanes: Events, Conditions & Actions
 
 > [!NOTE]
-> **Upcoming.** Fastlanes arrive with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 A fastlane is an automation an agent describes once and Nova then runs on its own: Nova waits for an event (no polling), checks a fixed condition and runs the actions without AI - for example a notification the moment a monitored server has been down for 30 seconds, a run every weekday at 07:30, or a message when a new file lands in a folder. What only notifies or wakes the agent starts at once and the user is told; what starts a run on the user's account or calls the internet asks the user first. The user can pause or delete every fastlane in Nova's agents panel.
 

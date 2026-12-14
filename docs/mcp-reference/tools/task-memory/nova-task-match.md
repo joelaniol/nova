@@ -30,7 +30,7 @@ Finds the best matching task profiles for a task description with score breakdow
 | `currentScope.languages` | `array` of `string` | No | — | — | Multiple active languages when the task spans more than one locale. |
 | `currentScope.section` | `string` | No | — | — | Primary content or product section currently in focus. |
 | `currentScope.sections` | `array` of `string` | No | — | — | Multiple active sections or scopes. |
-| `currentScope.authState` | `string` | No | — | `anonymous`, `logged_in`, `unknown` | Authentication state for the current surface. 'anonymous' = signed out, 'logged_in' = signed in, 'unknown' = not yet classified. |
+| `currentScope.authState` | `string` | No | — | `anonymous`, `logged_in`, `unknown` | Authentication state for the current surface. 'anonymous' = signed out, 'logged\_in' = signed in, 'unknown' = not yet classified. |
 | `currentScope.unitKind` | `string` | No | — | — | Current dominant work-unit kind, e.g. page, url, selector, file, or item. |
 | `currentScope.tags` | `array` of `string` | No | — | — | Free-form scope tags that influence matching or context derivation. |
 | `currentScope.entities` | `object` | No | — | — | Named entity map for IDs or semantic anchors relevant to the current task slice. |

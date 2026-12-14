@@ -21,7 +21,7 @@ Creates a new proxy profile with host, port, protocol, and optional credentials.
 | `protocol` | `string` | No | `"http"` | — | Protocol: 'http', 'https', 'socks4', or 'socks5'. Default: 'http'. |
 | `host` | `string` | Yes | — | — | Proxy hostname or IP address. Accepts 'host:port' or 'protocol://host:port' endpoint format. |
 | `port` | `integer` | Yes | — | 1–65535 | Port number (1–65535). |
-| `bypassList` | `string` | No | — | — | Semicolon-separated list of domains/IPs to bypass the proxy (e.g. 'localhost;127.0.0.1;*.internal'). |
+| `bypassList` | `string` | No | — | — | Semicolon-separated list of domains/IPs to bypass the proxy (e.g. 'localhost;127.0.0.1;\*.internal'). |
 | `username` | `string` | No | — | — | Username for proxy authentication (HTTP/HTTPS only; SOCKS auth is not supported by Chromium). |
 | `enabled` | `boolean` | No | `true` | — | Whether the profile is enabled. Default: true. |
 | `isGlobalDefault` | `boolean` | No | `false` | — | Set as the global default proxy for normal browser tabs. Only one profile can be global default. |

@@ -42,7 +42,7 @@ Each tab in the response carries a `claim` block, or `null` when the tab has no 
 | `kind` | `string` | No | — | `sandbox`, `browserTab` | Optional exact target-kind filter. |
 | `domain` | `string` | No | — | 1–253 characters | Optional hostname filter. Matches the exact URL host and its subdomains. |
 | `claimedBy` | `string` | No | — | 1–256 characters | Optional exact claim-owner agentId filter. Expired claims do not match. |
-| `mine` | `boolean` | No | `false` | — | Return only targets that belong to you: claimed by your agentId, or created by it via nova.tab_new. Use it to stay out of tabs the user or another agent is working in. The response echoes mineAgentId so an empty list can be told apart from a wrong agentId. |
+| `mine` | `boolean` | No | `false` | — | Return only targets that belong to you: claimed by your agentId, or created by it via nova.tab\_new. Use it to stay out of tabs the user or another agent is working in. The response echoes mineAgentId so an empty list can be told apart from a wrong agentId. |
 | `agentId` | `string` | No | — | 1–256 characters | Your agent identity, used by mine=true. Defaults to 'default'. |
 | `targetIds` | `array` of `string` | No | — | ≤ 100 items | Optional set of target IDs to include, bounded to 100 items. |
 | `outputDetail` | `string` | No | `"full"` | `minimal`, `summary`, `full` | Projection size. minimal returns targetId, url, isActive, isPrivate/privateSessionId, and a short claim block; summary adds core identity/readiness fields; full preserves all tab diagnostics. Every size reports isPrivate, so a target can be picked without a second call. |

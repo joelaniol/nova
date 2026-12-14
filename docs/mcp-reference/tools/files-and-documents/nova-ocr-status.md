@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Text recognition takes 2 to 12 seconds a page, so [`nova.ocr_read`](nova-ocr-read.md) and [`nova.convert_to_markdown`](nova-convert-to-markdown.md) run it in the background. When their call has waited its `wait` seconds and the document is not finished, they answer with a `jobId`. `nova.ocr_status` follows that job.
 
@@ -25,7 +25,7 @@ Pass `wait` to let the call wait up to that many seconds for the job to end inst
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.ocr_read or nova.convert_to_markdown returned. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.ocr\_read or nova.convert\_to\_markdown returned. |
 | `wait` | `integer` | No | `0` | 0–540 | Seconds to wait for the job to end before answering. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).

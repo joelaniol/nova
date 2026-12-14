@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 The starting point for an agent that wants Nova to react to an event instead of polling. The answer lists the sources (events of Nova's long-term network monitors), their typed conditions (`on_event`, `event_persists`, `on_recovery`), the monitor ids that exist right now, the actions (`notify`), the coalesce and limit defaults, what is not available yet, and a contract that passes [`nova.fastlane_preview`](nova-fastlane-preview.md) as it is. It only reads.
 

@@ -22,7 +22,7 @@ Requests termination of a background SSH session — honestly, never claiming th
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `execId` | `string` | Yes | — | — | Session id from nova.ssh_run_start. |
+| `execId` | `string` | Yes | — | — | Session id from nova.ssh\_run\_start. |
 | `signal` | `string` | No | — | — | Optional signal name hint (e.g. TERM, KILL). Nova sends KILL regardless; this is recorded for honesty, not escalation. |
 | `operationId` | `string` | No | — | — | Optional idempotency key for a retried stop. |
 

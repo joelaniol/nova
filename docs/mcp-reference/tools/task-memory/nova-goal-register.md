@@ -21,7 +21,7 @@ Manages closed-loop task goals, verifying step advancement and milestone criteri
 | `targetId` | `string` | No | — | — | Optional target scope for create/query. |
 | `goalId` | `string` | No | — | — | Goal identifier for query(close by id), close, annotate. |
 | `summary` | `string` | No | — | — | Goal summary (required for create). |
-| `mode` | `string` | No | `"agent_driven"` | `agent_driven`, `runtime_assisted`, `fully_autonomous` | Goal execution mode. 'agent_driven': agent controls each step. 'runtime_assisted': runtime advances steps automatically. 'fully_autonomous': runtime handles entire goal. |
+| `mode` | `string` | No | `"agent_driven"` | `agent_driven`, `runtime_assisted`, `fully_autonomous` | Goal execution mode. 'agent\_driven': agent controls each step. 'runtime\_assisted': runtime advances steps automatically. 'fully\_autonomous': runtime handles entire goal. |
 | `preconditions` | `object` | No | — | — | Optional structured goal-level preconditions. These assertions must already hold when the goal is opened and are stored as the durable goal contract. |
 | `preconditionsJson` | `string` | No | — | — | Legacy fallback: optional JSON string with goal preconditions. Prefer the structured 'preconditions' object for new MCP clients. |
 | `ownerAgentId` | `string` | No | — | — | Canonical goal owner identity. When provided it must match the effective agentId of the call. |

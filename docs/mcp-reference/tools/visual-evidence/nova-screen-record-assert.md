@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 "The confirmation appears within two seconds" or "the page has settled after the click" are claims an agent likes to make. `nova.screen_record_assert` checks such a claim while [`nova.screen_record_start`](nova-screen-record-start.md) records, and puts the answer - passed or failed, with the time it took - on the recording's timeline together with a picture of that moment.
 
@@ -27,9 +27,9 @@ A failed check answers `ok: false` with `reasonCode: "assert.failed"`; `elapsedM
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `kind` | `string` | Yes | — | `element_visible_within`, `visual_stable` | What to check. |
-| `selector` | `string` | No | — | — | kind=element_visible_within: CSS selector on the shown page. |
+| `selector` | `string` | No | — | — | kind=element\_visible\_within: CSS selector on the shown page. |
 | `timeoutMs` | `integer` | No | `5000` | 100–30000 | How long to wait for the claim to become true. |
-| `stableMs` | `integer` | No | `500` | 100–10000 | kind=visual_stable: how long the picture must stay still. |
+| `stableMs` | `integer` | No | `500` | 100–10000 | kind=visual\_stable: how long the picture must stay still. |
 | `label` | `string` | No | — | ≤ 120 characters | Your name for the claim, shown on the timeline. |
 | `agentId` | `string` | No | — | — | The agentId you started the recording with. |
 

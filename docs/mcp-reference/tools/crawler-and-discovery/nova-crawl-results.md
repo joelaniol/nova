@@ -22,14 +22,14 @@ Retrieves paginated page details, extracted text, metadata, and screenshots from
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity for crawl ownership checks. Must match the agentId that started the crawl. Defaults to 'default'. |
-| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl_start. |
+| `crawlId` | `string` | Yes | — | — | Crawl job ID returned by crawl\_start. |
 | `offset` | `integer` | No | `0` | ≥ 0 | Pagination start index. Ignored when summary=true. |
 | `limit` | `integer` | No | `20` | 1–50 | Maximum number of page results to return. Ignored when summary=true. |
 | `filter` | `string` | No | — | — | Optional regex to filter results by URL. Applied before sorting and pagination. |
 | `sortBy` | `string` | No | `"sequence"` | `sequence`, `confidence`, `depth`, `loadTime` | Sort field. 'sequence' = BFS crawl order, 'confidence' = page confidence score, 'depth' = BFS depth level, 'loadTime' = page load time in ms. |
 | `sortOrder` | `string` | No | `"asc"` | `asc`, `desc` | Sort direction. Use 'desc' with sortBy='confidence' to get highest-confidence pages first. |
-| `sinceSequence` | `integer` | No | — | ≥ 0 | Optional stable incremental cursor. When set, only page results with `sequence > sinceSequence` are returned; `offset`/`nextOffset` page within that slice. Intended for running crawls with the default sequence/asc ordering. |
-| `screenshotDetail` | `string` | No | `"meta"` | `off`, `meta`, `full` | Controls screenshot payload detail in `pages[].screenshot`. Default `meta` keeps status, dimensions, and capture metadata without base64 image data. 'off': omit screenshot object entirely. 'full': include complete base64 payload when available. |
+| `sinceSequence` | `integer` | No | — | ≥ 0 | Optional stable incremental cursor. When set, only page results with \`sequence \> sinceSequence\` are returned; \`offset\`/\`nextOffset\` page within that slice. Intended for running crawls with the default sequence/asc ordering. |
+| `screenshotDetail` | `string` | No | `"meta"` | `off`, `meta`, `full` | Controls screenshot payload detail in \`pages\[\].screenshot\`. Default \`meta\` keeps status, dimensions, and capture metadata without base64 image data. 'off': omit screenshot object entirely. 'full': include complete base64 payload when available. |
 | `outputDetail` | `string` | No | `"full"` | `minimal`, `summary`, `full` | Per-page field projection. 'minimal' keeps sequence/url/settled/session/readiness/auth/custom results/errors only and omits links, hreflang, metadata lists, content blocks, and screenshots. 'summary' adds compact title/confidence/load/framework/count fields without large collections. 'full' preserves the complete page payload. |
 | `maxTextChars` | `integer` | No | `10000` | 1000–200000 | Maximum textContent/customScriptResult/readOnlyPopover serialized characters per page. Defaults shrink automatically under context pressure unless explicitly provided; truncation flags remain explicit. |
 | `minConfidence` | `number` | No | — | 0–1 | Minimum confidence threshold. Pages below this value are excluded. Applied before sorting and pagination. |

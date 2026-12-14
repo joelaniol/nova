@@ -5,7 +5,7 @@ Nova provides a 100% offline, dual-engine Optical Character Recognition (OCR) pi
 All text recognition engines and machine learning runtimes execute locally inside Nova's isolated native helper process, guaranteeing complete confidentiality for personal invoices, tax filings, medical documents, and corporate records.
 
 > [!NOTE]
-> **Upcoming.** Native dual-engine OCR arrives with 1.0.0-alpha.21, which is not published yet. Installed versions up to 1.0.0-alpha.20 do not have it.
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have native dual-engine OCR.
 
 ## Supported Languages
 

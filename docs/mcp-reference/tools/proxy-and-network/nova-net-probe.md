@@ -24,7 +24,7 @@ Checks from this PC which TCP ports of a host are reachable, and whether an HTTP
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `host` | `string` | Yes | — | ≤ 253 characters | Host name or IP address to check, without scheme, path or port (e.g. 'server.example.com', '203.0.113.7'). The first IPv4 address is used when there is one; all resolved addresses are listed. |
-| `tcpPorts` | `array` of `integer` | No | — | 1–32 items | TCP ports to check, e.g. [22, 80, 443, 3306]. Duplicates are checked once. |
+| `tcpPorts` | `array` of `integer` | No | — | 1–32 items | TCP ports to check, e.g. \[22, 80, 443, 3306\]. Duplicates are checked once. |
 | `httpProxyConnect` | `object` | No | — | — | Optional: test an HTTP proxy on host with one CONNECT request (no credentials are sent). |
 | `httpProxyConnect.port` | `integer` | Yes | — | 1–65535 | Port of the HTTP proxy on host. |
 | `httpProxyConnect.target` | `string` | Yes | — | ≤ 260 characters | 'host:port' the proxy should open a tunnel to, e.g. 'example.com:443'. |

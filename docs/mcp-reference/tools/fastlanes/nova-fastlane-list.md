@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Each fastlane with its state (`pending_user_approval`, `active`, `paused`, `rejected`), the approved and the waiting revision, whether the user paused it and whether the calling session proposed it. `waitingForUser` counts the proposals the user has not answered yet. It only reads.
 

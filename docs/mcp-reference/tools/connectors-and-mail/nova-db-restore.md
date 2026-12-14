@@ -33,13 +33,13 @@ Restores a MySQL or MariaDB database from an export that `nova.db_export` made o
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector_list. |
-| `databaseId` | `string` | No | — | — | Database entry to restore into (connectors[].databases[].id); required with exportId or sourcePath. For an export it must name the database the export was made from; a foreign file goes into the entry's defaultDatabase. |
-| `exportId` | `string` | No | — | — | The finished export to play back (dbx_..., from nova.db_export or its action='list', a backupExportId of an earlier restore, or the importId of an earlier import). Starts a restore. |
-| `restoreId` | `string` | No | — | — | Id a previous call returned (dbr_...): read that restore's state instead of starting one. Not together with exportId or sourcePath. |
-| `sourcePath` | `string` | No | — | ≤ 400 characters | Absolute path of a .sql or .sql.gz file on the SSH server that Nova did not write, e.g. /home/u/backup.sql.gz (letters, digits, _ . / - only; no '..'; not under /proc, /sys, /dev, /run). Plain text or gzip; zip, bz2, xz are refused (unsupported_format). |
+| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector\_list. |
+| `databaseId` | `string` | No | — | — | Database entry to restore into (connectors\[\].databases\[\].id); required with exportId or sourcePath. For an export it must name the database the export was made from; a foreign file goes into the entry's defaultDatabase. |
+| `exportId` | `string` | No | — | — | The finished export to play back (dbx\_..., from nova.db\_export or its action='list', a backupExportId of an earlier restore, or the importId of an earlier import). Starts a restore. |
+| `restoreId` | `string` | No | — | — | Id a previous call returned (dbr\_...): read that restore's state instead of starting one. Not together with exportId or sourcePath. |
+| `sourcePath` | `string` | No | — | ≤ 400 characters | Absolute path of a .sql or .sql.gz file on the SSH server that Nova did not write, e.g. /home/u/backup.sql.gz (letters, digits, \_ . / - only; no '..'; not under /proc, /sys, /dev, /run). Plain text or gzip; zip, bz2, xz are refused (unsupported\_format). |
 | `dryRun` | `boolean` | No | `false` | — | With sourcePath: only check the file and report what an import would do and why Nova would refuse it; nothing is copied or changed, no restore prompt (db.read + sftp.read are asked). |
-| `stripDefiners` | `boolean` | No | `false` | — | For a foreign file: drop DEFINER clauses on CREATE lines while reading (like db_export portable), so views, triggers and routines of another account import without SUPER (no ERROR 1227). They then run with the rights of the entry's database user. |
+| `stripDefiners` | `boolean` | No | `false` | — | For a foreign file: drop DEFINER clauses on CREATE lines while reading (like db\_export portable), so views, triggers and routines of another account import without SUPER (no ERROR 1227). They then run with the rights of the entry's database user. |
 | `waitSeconds` | `integer` | No | `30` | 0–120 | How long the call waits for the job to finish before it returns the current state; the job goes on either way. |
 | `connectTimeoutSeconds` | `integer` | No | `15` | 1–60 | TCP and SSH handshake deadline in seconds. |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of asking the user; a restore then never starts. Scheduled-task hosts enforce this even when omitted. |

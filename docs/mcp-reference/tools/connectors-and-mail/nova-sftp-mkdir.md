@@ -23,9 +23,9 @@ Creates a remote directory over an SFTP connection, optionally with its parent d
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Remote directory path to create. |
-| `recursive` | `boolean` | No | `false` | — | Create missing parent directories as well. False fails with connector_remote_path_not_found when the parent is absent. |
+| `recursive` | `boolean` | No | `false` | — | Create missing parent directories as well. False fails with connector\_remote\_path\_not\_found when the parent is absent. |
 | `mode` | `string` | No | — | — | POSIX permission bits as 3-4 octal digits, e.g. "644", "755", "1777". A leading "0" or "0o" is accepted. |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of opening account/policy prompts. Scheduled-task hosts enforce unattended mode even when omitted; this flag can only reduce authority. |
 

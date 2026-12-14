@@ -2,7 +2,7 @@
 
 Continues a wait that a wait tool started with `resumable=true`, keeping everything the wait already knew.
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 

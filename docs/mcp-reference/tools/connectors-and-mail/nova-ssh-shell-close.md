@@ -22,7 +22,7 @@ Closes an interactive terminal (closes the channel, typically SIGHUP-ing the rem
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh_shell_open. |
+| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh\_shell\_open. |
 | `operationId` | `string` | No | — | — | Optional idempotency key for a retried close. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

@@ -352,7 +352,7 @@ Quickly check whether critical TCP ports are open on a target host and test forw
 
 ### 4.5 Long-Term Connection Monitors ([`nova.net_monitor_start`](../../mcp-reference/tools/proxy-and-network/nova-net-monitor-start.md))
 
-*From version 1.0.0-alpha.21, not published yet.* A one-off ping shows the connection right now; a monitor shows it
+*Available since 1.0.0-alpha.21.* A one-off ping shows the connection right now; a monitor shows it
 over hours or days, like PingPlotter or Smokeping. Ask your agent, for example: *"Watch the connection to my server
 overnight and tell me tomorrow whether it dropped."* Nova then keeps measuring while it runs, also after a restart,
 and a button in the toolbar shows every running monitor with its state, the last 15 minutes and a small chart, where

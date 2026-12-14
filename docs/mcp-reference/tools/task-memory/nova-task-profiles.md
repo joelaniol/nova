@@ -18,7 +18,7 @@ Lists known task profiles, optionally filtered by taskType, domain, or platform.
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `taskType` | `string` | No | — | — | Filter by task type (exact match). |
-| `domain` | `string` | No | — | — | Filter by domain (exact match), e.g. 'content_qa', 'web_content'. |
+| `domain` | `string` | No | — | — | Filter by domain (exact match), e.g. 'content\_qa', 'web\_content'. |
 | `platform` | `string` | No | — | — | Filter by platform (exact match), e.g. 'vxmodels', 'chatgpt.com'. |
 | `includeArchived` | `boolean` | No | `false` | — | Include archived profiles. Default: false. |
 | `limit` | `integer` | No | `100` | 1–500 | Maximum number of profiles to return. Default: 100. |

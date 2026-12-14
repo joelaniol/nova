@@ -38,7 +38,7 @@ Dismissing cookie consent dialogs through naive UI clicking is fragile: consent 
 | `intent.personalizedAds` | `boolean` | No | — | — | Whether personalized advertising is permitted. |
 | `intent.frameworkHint` | `string` | No | — | `Unknown`, `TcfEu`, `GppUs`, `VendorCustom` | CMP standard framework: Unknown, TcfEu, GppUs, or VendorCustom. |
 | `intent.userPolicyOrigin` | `string` | No | — | `user_per_site`, `user_global`, `agent_task`, `learned_default` | Provenance of the policy decision (recorded in the audit log). |
-| `mode` | `string` | No | — | `auto`, `dry_run` | Tool execution mode. 'auto' = run apply immediately. 'dry_run' = read ConsentStateVector and surface preState only, no mutation. Reserved value 'ask' returns -32002. |
+| `mode` | `string` | No | — | `auto`, `dry_run` | Tool execution mode. 'auto' = run apply immediately. 'dry\_run' = read ConsentStateVector and surface preState only, no mutation. Reserved value 'ask' returns -32002. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

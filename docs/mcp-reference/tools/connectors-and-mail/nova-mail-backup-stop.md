@@ -18,7 +18,7 @@ Gracefully stops an in-flight mail backup job, committing all downloaded message
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | Job id returned by nova.mail_backup_start. |
+| `jobId` | `string` | Yes | — | — | Job id returned by nova.mail\_backup\_start. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

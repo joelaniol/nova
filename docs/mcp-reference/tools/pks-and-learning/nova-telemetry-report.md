@@ -37,8 +37,8 @@ The Phenomenological Knowledge Store (PKS) is a living, self-healing memory stor
 | `targetId` | `string` | No | — | — | Optional tab target for attribution (e.g. 'active', 'A', browser tabId). |
 | `scope` | `string` | Yes | — | — | Domain scope. |
 | `phenomenonId` | `string` | Yes | — | — | Phenomenon ID to report on. |
-| `outcome` | `string` | Yes | — | `success`, `failure`, `not_applicable` | Outcome of the interaction. Use 'not_applicable' when the element legitimately doesn't exist on this page variant. |
-| `elapsedMs` | `integer` | No | — | — | Preferred elapsed time in milliseconds. Must match elapsed_ms if both are provided. |
+| `outcome` | `string` | Yes | — | `success`, `failure`, `not_applicable` | Outcome of the interaction. Use 'not\_applicable' when the element legitimately doesn't exist on this page variant. |
+| `elapsedMs` | `integer` | No | — | — | Preferred elapsed time in milliseconds. Must match elapsed\_ms if both are provided. |
 | `elapsed_ms` | `integer` | No | — | — | Legacy alias for elapsedMs. Optional elapsed time in milliseconds. |
 | `features` | `object` | No | — | — | Optional structured evidence about which phenomenon signals were present during the interaction. Known fields cover the common compact telemetry shape; additional evidence keys may be attached for forward-compatible experimentation. |
 | `features.presentSignals` | `array` of `string` | No | — | — | Signal identifiers or fingerprint labels that were observed. |

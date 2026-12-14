@@ -17,7 +17,7 @@ Pauses an active WebView2-native download by ID.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `id` | `string` | Yes | — | — | The download ID to pause (from nova.downloads_list). The item should have canPause=true. |
+| `id` | `string` | Yes | — | — | The download ID to pause (from nova.downloads\_list). The item should have canPause=true. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

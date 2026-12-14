@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.data_inspect` looks at a table on disk - a CSV or TSV export, or a sheet of an Excel workbook (`.xlsx`, `.xlsm`) - and reports what is in it: each column's name and type (number, date, yes/no, text, or mixed), how many cells are filled, empty or unreadable, and the smallest and largest value. A few first rows come along as a preview. Your agent learns the structure without the whole file ever entering its context.
 

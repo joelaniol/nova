@@ -2,7 +2,7 @@
 
 Lists the network monitors with their state, open events, the last 15 minutes, disk size and the free probe budget.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 

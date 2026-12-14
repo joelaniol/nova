@@ -21,7 +21,7 @@ Overrides the viewport dimensions, device scale factor (DPR), and mobile layout 
 | `width` | `integer` | Yes | — | 100–10000 | Viewport width in CSS pixels (e.g. 375 for iPhone, 1920 for desktop). |
 | `height` | `integer` | Yes | — | 100–10000 | Viewport height in CSS pixels (e.g. 812 for iPhone X, 1080 for desktop). |
 | `deviceScaleFactor` | `number` | No | `1` | 0.1–8 | Device pixel ratio / DPI multiplier (e.g. 2.0 for Retina, 3.0 for high-DPI mobile). Affects rendering resolution. |
-| `mobile` | `boolean` | No | `false` | — | If true, emulate mobile viewport behavior (viewport meta tag, touch scrolling, mobile layout). Effective layout width still depends on the page's own <meta viewport>; without it, the browser uses a ~980px layout viewport. |
+| `mobile` | `boolean` | No | `false` | — | If true, emulate mobile viewport behavior (viewport meta tag, touch scrolling, mobile layout). Effective layout width still depends on the page's own \<meta viewport\>; without it, the browser uses a \~980px layout viewport. |
 
 Capability bundle: `device_emulation` (load it with `nova.tools_bundle(bundle='device_emulation')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

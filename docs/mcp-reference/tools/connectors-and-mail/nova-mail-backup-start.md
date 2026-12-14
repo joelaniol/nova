@@ -18,7 +18,7 @@ Launches a background job to back up an entire mail account or specific folders.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector_list). |
+| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector\_list). |
 | `mode` | `string` | No | `"auto"` | `auto`, `full`, `incremental` | auto: continue after the last backup or run in full; full: start over; incremental: only continue. |
 | `folders` | `array` of `string` | No | — | ≤ 200 items | Optional exact folder fullNames. Omit for every selectable personal folder the grant allows. |
 | `since` | `string` | No | — | — | Optional ISO date; only messages delivered on or after it. |

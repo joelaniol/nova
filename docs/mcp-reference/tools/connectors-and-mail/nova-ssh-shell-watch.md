@@ -24,7 +24,7 @@ Shows the **user** a read-only live view of an interactive terminal you opened, 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh_shell_open. |
+| `execId` | `string` | Yes | — | — | Terminal id from nova.ssh\_shell\_open. |
 | `action` | `string` | No | `"open"` | `open`, `close`, `resize`, `focus` | open shows the read-only viewer; resize sets the display window size; focus brings it to front; close closes it. |
 | `width` | `integer` | No | — | 100–10000 | Display window width in pixels (for action=resize). NOT the remote terminal width. |
 | `height` | `integer` | No | — | 100–10000 | Display window height in pixels (for action=resize). NOT the remote terminal height. |

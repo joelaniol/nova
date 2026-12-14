@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 A fastlane whose contract has `delivery: {wake: 'session'}` keeps its events for the agent session that proposed it; Nova binds that session itself; the binding is part of the stored contract the user sees. This tool answers only for that session. Status `invitation` names the waiting delivery (`invitation.deliveryId`, number of bundles, times - ids and counts only, no event content); `waiting` means the fastlane runs and nothing is there yet; `not_running` means it is not approved yet or paused. Another session gets `not_bound_to_session` and never sees the events; to have the fastlane wake a new session, propose the same contract again with `nova.fastlane_update`. A fastlane without `delivery` answers `no_delivery`.
 
@@ -23,7 +23,7 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane_create or nova.fastlane_list (e.g. 'fl_3f9a1c2b7d4e'). |
+| `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

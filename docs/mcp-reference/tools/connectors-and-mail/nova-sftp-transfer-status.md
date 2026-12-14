@@ -19,7 +19,7 @@ Reports progress and result of background SFTP transfers started by `nova.sftp_g
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | No | — | — | Job id returned by nova.sftp_get or nova.sftp_put. Pass this or profileId. |
+| `jobId` | `string` | No | — | — | Job id returned by nova.sftp\_get or nova.sftp\_put. Pass this or profileId. |
 | `profileId` | `string` | No | — | — | SFTP connector id: lists its 20 newest transfer jobs. Pass this or jobId. |
 | `state` | `string` | No | — | `all`, `active`, `unfinished` | Filter for the profileId list: all (default), active (running now) or unfinished (the latest attempt of each transfer that is running, stopped, interrupted or failed and was not given up). |
 

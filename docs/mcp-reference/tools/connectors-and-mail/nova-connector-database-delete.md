@@ -19,8 +19,8 @@ Nova forgets the entry and deletes the password it stored for it. The database o
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector_list. |
-| `databaseId` | `string` | Yes | — | — | Database entry id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector\_list. |
+| `databaseId` | `string` | Yes | — | — | Database entry id from nova.connector\_list. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

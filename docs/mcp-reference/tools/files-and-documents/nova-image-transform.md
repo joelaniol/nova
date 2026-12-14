@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.image_transform` covers everyday image chores for your agent without an image editor: cut out an area, turn the picture, mirror it, make it smaller, save it as PNG, JPEG, WebP or BMP, or remove personal data and bulky metadata before a photo is shared. Everything runs on your computer with Nova's own image engine.
 
@@ -56,7 +56,7 @@ The original file is never changed and no existing file is overwritten. Without 
 | `path` | `string` | No | — | — | Absolute path to the source image (or folder instead). |
 | `folder` | `string` | No | — | — | Absolute path of a folder: every image in it gets the steps, as a job; copies go to a mirror folder. |
 | `recursive` | `boolean` | No | `true` | — | With folder: include subfolders. |
-| `wait` | `integer` | No | `45` | 0–540 | With folder: seconds this call waits for the summary; the job runs on (nova.image_transform_status). |
+| `wait` | `integer` | No | `45` | 0–540 | With folder: seconds this call waits for the summary; the job runs on (nova.image\_transform\_status). |
 | `outputPath` | `string` | No | — | — | Absolute path of the new file (its extension must match format), or with folder of a new or empty folder for the copies. Default: Exports/Images. |
 | `format` | `string` | No | — | `png`, `jpeg`, `webp`, `bmp` | Output format; default from outputPath, else the source format, else png. |
 | `crop` | `object` | No | — | — | Area to keep, in pixels of the image as shown. |

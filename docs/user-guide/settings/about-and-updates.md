@@ -43,7 +43,7 @@ Nova AI Workspace is built on modern, performant Windows desktop technologies:
 
 ## 3. License
 
-From version 1.0.0-alpha.21 (upcoming, not published yet), the **License** card shows what Nova runs on. Nova checks the license offline against a signed license file; nothing is sent for it.
+Since version 1.0.0-alpha.21, the **License** card shows what Nova runs on. Nova checks the license offline against a signed license file; nothing is sent for it.
 
 * **Beta:** every setup brings a free beta license for exactly that version. The card shows the date it runs until; every update brings a new beta period, and Nova reminds you 14 days before the date.
 * **Purchased license** (once purchases are offered): the card shows the license type, who it is licensed to, the license ID and the date until which new features are included. Nova keeps working after that date.

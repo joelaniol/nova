@@ -20,9 +20,9 @@ Queries operator notes by keywords with tag-intersection and TF-IDF relevance sc
 | `keywords` | `array` of `string` | Yes | — | — | Keywords to match against note tags. |
 | `minScore` | `number` | No | `0.3` | 0–1 | Minimum match score (0.0-1.0). Default: 0.3. |
 | `limit` | `integer` | No | `10` | 1–50 | Maximum results. Default: 10. |
-| `scope` | `string` | No | `"current_sandbox"` | `current_sandbox`, `global`, `all`, `orphaned` | Filter scope: 'current_sandbox' (default) = active sandbox + global; 'global' = only global notes; 'all' = no filter; 'orphaned' = notes anchored to deleted sandboxes (cleanup view). |
+| `scope` | `string` | No | `"current_sandbox"` | `current_sandbox`, `global`, `all`, `orphaned` | Filter scope: 'current\_sandbox' (default) = active sandbox + global; 'global' = only global notes; 'all' = no filter; 'orphaned' = notes anchored to deleted sandboxes (cleanup view). |
 | `sandboxId` | `string` | No | — | — | Optional explicit sandbox letter-id to override the active-target resolution. Requires sandboxRef. |
-| `sandboxRef` | `string` | No | — | — | Opaque PersistentUid token from nova.tabs / nova.sandbox_context. Mandatory when sandboxId is set. |
+| `sandboxRef` | `string` | No | — | — | Opaque PersistentUid token from nova.tabs / nova.sandbox\_context. Mandatory when sandboxId is set. |
 
 Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

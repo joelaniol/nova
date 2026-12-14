@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.ocr_read` is for documents that have no text of their own: scanned letters, photographed receipts, faxes, screenshots, image-only PDF exports. [`nova.read_pdf`](nova-read-pdf.md) reports such pages as having no text layer. [`nova.convert_to_markdown`](nova-convert-to-markdown.md) already recognises the scanned pages of a whole PDF; this tool is for images, single pages, and choosing or comparing the engines. Recognition runs on your computer with engines Nova ships. Nothing is uploaded, and you do not need to install anything.
 
@@ -45,15 +45,15 @@ The text is returned exactly as recognised. It is never corrected or smoothed, s
 | `engine` | `string` | No | `"auto"` | `auto`, `tesseract`, `paddle`, `both` | auto: Tesseract, PaddleOCR where Tesseract is unsure. tesseract: clean printed pages. paddle: receipts, forms, photos, faded or noisy scans. both: both readings to compare. |
 | `maxChars` | `integer` | No | `60000` | 1000–400000 | Stop after the page that reaches this many characters; the rest is listed in pagesNotRead. |
 | `timeoutSeconds` | `integer` | No | `3600` | 10–7200 | Time budget for the whole job, not for this call. |
-| `wait` | `integer` | No | `45` | 0–540 | Seconds this call waits for the result; a single image is done well within the default. A longer job keeps running afterwards (nova.ocr_status). |
+| `wait` | `integer` | No | `45` | 0–540 | Seconds this call waits for the result; a single image is done well within the default. A longer job keeps running afterwards (nova.ocr\_status). |
 | `region` | `object` | No | — | — | Read only this part of every page, at full resolution, e.g. the bottom-left corner of a card photo: {x:0, y:0.82, width:0.5, height:0.18, unit:'fraction'}. Origin top-left. Without it the whole page is read. |
 | `region.x` | `number` | Yes | — | ≥ 0 | Left edge: pixels from the left (unit 'px') or fraction of the page width (unit 'fraction'). |
 | `region.y` | `number` | Yes | — | ≥ 0 | Top edge: pixels from the top (unit 'px') or fraction of the page height (unit 'fraction'). |
 | `region.width` | `number` | Yes | — | — | Width in the same unit; x + width stays within the page. |
 | `region.height` | `number` | Yes | — | — | Height in the same unit; y + height stays within the page. |
-| `region.unit` | `string` | No | `"px"` | `px`, `fraction` | px: pixels of the image as shown, EXIF orientation applied (nova.image_info width/height); images only. fraction: 0-1 of the page, for images and PDF pages. |
-| `script` | `string` | No | `"auto"` | `auto`, `latin`, `chinese_japanese`, `korean`, `cyrillic`, `greek`, `arabic`, `hebrew`, `thai`, `devanagari`, `tamil`, `telugu`, `bengali`, `gujarati`, `georgian`, `armenian`, `khmer` | Writing system to read with. auto: detected per page. latin: German, English and other Latin-script languages. chinese_japanese, korean, cyrillic (Russian, Ukrainian ...), greek, arabic (also Persian, Urdu), hebrew, thai, devanagari (Hindi, Marathi, Nepali), tamil, telugu. |
-| `boxes` | `boolean` | No | `false` | — | Also return pages[].lines: each recognised line of the shown reading with its box {x, y, width, height} as fractions (0-1) of the whole page, plus pageWidth/pageHeight in pixels for an image. The boxes are listed in the text answer too. |
+| `region.unit` | `string` | No | `"px"` | `px`, `fraction` | px: pixels of the image as shown, EXIF orientation applied (nova.image\_info width/height); images only. fraction: 0-1 of the page, for images and PDF pages. |
+| `script` | `string` | No | `"auto"` | `auto`, `latin`, `chinese_japanese`, `korean`, `cyrillic`, `greek`, `arabic`, `hebrew`, `thai`, `devanagari`, `tamil`, `telugu`, `bengali`, `gujarati`, `georgian`, `armenian`, `khmer` | Writing system to read with. auto: detected per page. latin: German, English and other Latin-script languages. chinese\_japanese, korean, cyrillic (Russian, Ukrainian ...), greek, arabic (also Persian, Urdu), hebrew, thai, devanagari (Hindi, Marathi, Nepali), tamil, telugu. |
+| `boxes` | `boolean` | No | `false` | — | Also return pages\[\].lines: each recognised line of the shown reading with its box {x, y, width, height} as fractions (0-1) of the whole page, plus pageWidth/pageHeight in pixels for an image. The boxes are listed in the text answer too. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

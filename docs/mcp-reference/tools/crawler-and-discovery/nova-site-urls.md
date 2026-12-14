@@ -22,12 +22,12 @@ Queries the persistent Site-URL-Index for known endpoints, utility scores, and r
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity. Defaults to 'default'. |
 | `domain` | `string` | No | — | — | Legacy primary scope query. Accepts a domain, host:port, or origin (for example 'www.example.com', 'www.example.com:8443', or 'https://www.example.com'). Paths, queries, and fragments are invalid. The runtime resolves matching Site-URL-Index scope origins, merges legacy host-only buckets, and returns the matched canonical origin(s). |
-| `scopeKey` | `string` | No | — | — | Preferred alias when reusing a persisted crawler scope from crawl_history. Accepts the same host/host:port/origin syntax as domain and must match domain/origin if multiple aliases are provided. |
+| `scopeKey` | `string` | No | — | — | Preferred alias when reusing a persisted crawler scope from crawl\_history. Accepts the same host/host:port/origin syntax as domain and must match domain/origin if multiple aliases are provided. |
 | `origin` | `string` | No | — | — | Explicit origin-style alias for the Site-URL-Index query (for example 'https://www.example.com:8443'). Must match domain/scopeKey if multiple aliases are provided. |
-| `pathPrefix` | `string` | No | — | — | Optional path prefix filter (e.g. '/channels'). Only returns URLs whose logical_route_path starts with this prefix. |
+| `pathPrefix` | `string` | No | — | — | Optional path prefix filter (e.g. '/channels'). Only returns URLs whose logical\_route\_path starts with this prefix. |
 | `includeStale` | `boolean` | No | `false` | — | If true, include URLs marked as stale (not seen in recent crawls but not confirmed dead). |
 | `includeDead` | `boolean` | No | `false` | — | If true, include URLs confirmed dead (404/410). Useful for debugging or verifying removals. |
-| `limit` | `integer` | No | `50` | 1–200 | Maximum number of URLs to return. Sorted by utility_score descending. |
+| `limit` | `integer` | No | `50` | 1–200 | Maximum number of URLs to return. Sorted by utility\_score descending. |
 
 Capability bundle: `crawler_ops` (load it with `nova.tools_bundle(bundle='crawler_ops')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

@@ -20,7 +20,7 @@ Quitting Nova stops its in-app automation (fastlanes) and interactive tool serve
 | Website profiles | Selecting the ordinary, private or sandbox profile used by a WebView. |
 | Agent tools | Publishing capabilities, receiving MCP calls and coordinating actions with Nova's policy and permission checks. |
 | Knowledge and evidence | Coordinating learning, stored knowledge, task experience and recordings through the relevant subsystems. |
-| Background automation | Fastlanes reacting to events while the application process is running (upcoming release). |
+| Background automation | Fastlanes reacting to events while the application process is running (since 1.0.0-alpha.21). |
 | Helper coordination | Starting native jobs and connecting console or transport helpers to the features that need them. |
 
 These responsibilities do not mean every operation runs on the UI thread. They identify the application that coordinates the work. The browser engine, native probes and console programs have their own process boundaries.

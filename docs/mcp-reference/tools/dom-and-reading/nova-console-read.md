@@ -25,7 +25,7 @@ Both recorders start on the first read. If `tapInstalledNow` or `engineTapInstal
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
 | `maxEntries` | `integer` | No | `500` | 1–2000 | Maximum number of entries to return. |
-| `sinceId` | `integer` | No | `0` | ≥ 0 | If > 0, only entries with id > sinceId are returned. |
+| `sinceId` | `integer` | No | `0` | ≥ 0 | If \> 0, only entries with id \> sinceId are returned. |
 | `clear` | `boolean` | No | `false` | — | If true, clears the internal buffer after reading. |
 | `engineSinceId` | `integer` | No | `0` | ≥ 0 | Cursor for engineEntries only; independent of sinceId. Continue from nextEngineSinceId. |
 | `maxChars` | `integer` | No | `50000` | 1000–5000000 | Maximum serialized response characters before truncation. Defaults shrink automatically under context pressure unless explicitly provided. |

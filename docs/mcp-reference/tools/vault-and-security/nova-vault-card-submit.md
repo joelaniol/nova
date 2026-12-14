@@ -1,12 +1,13 @@
 # `nova.vault_card_submit`
 
-> **Upcoming release:** this tool ships with the next Nova version and is not in the published setup yet.
-
-Clicks the pay button that was registered with a card fill and approved by the user.
+> **Clicks the pay button that was registered with a card fill and approved by the user.**
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 Only the button named in `submit` of [`nova.vault_card_fill`](nova-vault-card-fill.md) can be clicked, only if it is still the same element, and only by the agent session that filled the card.
 

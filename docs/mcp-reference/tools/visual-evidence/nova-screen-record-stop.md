@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.screen_record_stop` ends the recording started with [`nova.screen_record_start`](nova-screen-record-start.md) and waits until the file is complete. It returns `filePath`, `durationMs`, `frames`, `bytes`, the encoder used, `stoppedBy` (`request`, `user`, `max_duration`, `max_bytes`, `user_minimized`, `source_closed`, `stalled`) and `pauses` - the moments Nova was minimized or another agent's tab was shown, each with its reason.
 
@@ -30,7 +30,7 @@ When no recording runs, the answer is `ok: false` with `reasonCode: "not_recordi
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | — | — | The agentId you started the recording with. |
-| `holdMs` | `integer` | No | `0` | 0–10000 | Keep recording this many ms before stopping: the last result stays in the picture (a clip needs 2-3 s after the last mark; material.end_too_soon otherwise). Use it instead of waiting in a shell. |
+| `holdMs` | `integer` | No | `0` | 0–10000 | Keep recording this many ms before stopping: the last result stays in the picture (a clip needs 2-3 s after the last mark; material.end\_too\_soon otherwise). Use it instead of waiting in a shell. |
 
 Capability bundle: `visual_evidence` (load it with `nova.tools_bundle(bundle='visual_evidence')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

@@ -44,7 +44,7 @@ If a page contains multiple tables or embeds a table inside a specific dashboard
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
-| `selector` | `string` | No | — | — | Optional CSS selector. Scopes extraction to the matched table(s), or to <table> elements inside the matched container(s). Omit to extract all tables on the page. Errors if it matches nothing. |
+| `selector` | `string` | No | — | — | Optional CSS selector. Scopes extraction to the matched table(s), or to \<table\> elements inside the matched container(s). Omit to extract all tables on the page. Errors if it matches nothing. |
 | `maxTables` | `integer` | No | `20` | 1–200 | Maximum number of tables to return. Excess tables are dropped and the top-level 'truncated' flag is set. |
 | `maxRows` | `integer` | No | `500` | 1–10000 | Maximum body rows per table. Excess rows are dropped and that table's 'truncated' flag is set. |
 | `maxCols` | `integer` | No | `100` | 1–1000 | Maximum cells per row (and header columns) to return. |

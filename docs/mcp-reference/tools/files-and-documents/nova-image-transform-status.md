@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 When [`nova.image_transform`](nova-image-transform.md) works on a whole folder and is not finished within its `wait` time, it answers with a `jobId`. `nova.image_transform_status` follows that job.
 
@@ -25,7 +25,7 @@ Pass `wait` to let the call wait up to that many seconds for the job to end. Job
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.image_transform returned for a folder, or nova.image_contact_sheet. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.image\_transform returned for a folder, or nova.image\_contact\_sheet. |
 | `wait` | `integer` | No | `0` | 0–540 | Seconds to wait for the job to end before answering. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).

@@ -11,7 +11,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.xlsx_create` builds a real Excel file (`.xlsx`). Your agent either passes the data directly - one or more sheets with column names and rows - or points at a CSV, TSV or Excel file, which becomes one sheet. Columns can carry a format: whole numbers, decimals, currency, percent, date or date and time.
 

@@ -19,7 +19,7 @@ Lists guidance log entries filtered by profile, domain, or guidance kind.
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `profileId` | `string` | No | — | — | Filter by profile ID. When set, also returns profileLearningStats (instance counts, completionPercent as 0..100, terminalFailureCount, weighted avg match score, accepted/total match telemetry, top overrides). Legacy aliases like completionRate and abortedCount remain for compatibility. |
 | `instanceId` | `string` | No | — | — | Filter by instance ID. |
-| `guidanceKind` | `string` | No | — | — | Filter by kind: style, terminology, scope_rule, workflow, quality, match_telemetry, custom. |
+| `guidanceKind` | `string` | No | — | — | Filter by kind: style, terminology, scope\_rule, workflow, quality, match\_telemetry, custom. |
 | `status` | `string` | No | — | — | Filter by status: logged, proposed, accepted, rejected, promoted. |
 | `limit` | `integer` | No | `50` | 1–200 | Max entries to return. Default: 50. |
 

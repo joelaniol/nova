@@ -19,8 +19,8 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `scope` | `string` | Yes | — | — | Required domain scope (e.g. 'github.com'). |
-| `stableIds` | `array` of `string` | No | — | — | Stable IDs to evaluate. Pass ["all"] to evaluate all entries for the scope. If omitted, evaluates all. |
-| `transition` | `string` | No | — | `l0_to_l1`, `l1_to_l2`, `demotion`, `deprecation`, `revive` | Transition type to evaluate: 'l0_to_l1', 'l1_to_l2', 'demotion', 'deprecation', 'revive'. If omitted, evaluates all applicable transitions. |
+| `stableIds` | `array` of `string` | No | — | — | Stable IDs to evaluate. Pass \["all"\] to evaluate all entries for the scope. If omitted, evaluates all. |
+| `transition` | `string` | No | — | `l0_to_l1`, `l1_to_l2`, `demotion`, `deprecation`, `revive` | Transition type to evaluate: 'l0\_to\_l1', 'l1\_to\_l2', 'demotion', 'deprecation', 'revive'. If omitted, evaluates all applicable transitions. |
 | `dryRun` | `boolean` | No | `false` | — | If true, evaluate gates without executing transitions. Default false. |
 
 Capability bundle: `pks_learning` (load it with `nova.tools_bundle(bundle='pks_learning')`).

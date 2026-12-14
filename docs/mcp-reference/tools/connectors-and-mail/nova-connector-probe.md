@@ -29,11 +29,11 @@ Guards against repeated logins: the same probe within 30 seconds answers from th
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Connector id from nova.connector_list. |
-| `databaseId` | `string` | No | — | — | Optional: test this database entry of the SSH/SFTP connection (connectors[].databases[].id) - login and grants instead of the transport probe. |
+| `profileId` | `string` | Yes | — | — | Connector id from nova.connector\_list. |
+| `databaseId` | `string` | No | — | — | Optional: test this database entry of the SSH/SFTP connection (connectors\[\].databases\[\].id) - login and grants instead of the transport probe. |
 | `depth` | `string` | No | — | `reach`, `session`, `full` | reach (default): no login, network/TLS/greeting/pre-login capabilities. session: plus exactly one login per service and read-only server queries. full: same connections as session, more observation. |
 | `includeTranscript` | `boolean` | No | — | — | Default false. Adds the redacted protocol dialog (mail, and FTP at depth=reach); secrets and folder names are removed. Always runs a fresh probe. |
-| `allowInsecure` | `boolean` | No | — | — | Required (true) when the connection uses plaintext or a mail certificate exception; also needs the user's insecure-connection option (connector_list.insecureConnectionsAllowed). |
+| `allowInsecure` | `boolean` | No | — | — | Required (true) when the connection uses plaintext or a mail certificate exception; also needs the user's insecure-connection option (connector\_list.insecureConnectionsAllowed). |
 | `unattended` | `boolean` | No | — | — | Set true from non-interactive runs: fails instead of prompting. Nova also detects scheduled runs itself. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

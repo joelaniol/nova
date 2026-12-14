@@ -19,7 +19,7 @@ Read a specific historical snapshot of a plugin's code + manifest from plugin_ve
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `pluginId` | `string` | Yes | — | — | The plugin ID whose version history to read. |
-| `historyId` | `integer` | Yes | — | ≥ 1 | The history entry ID from plugin_inspect.versionHistory[].historyId. |
+| `historyId` | `integer` | Yes | — | ≥ 1 | The history entry ID from plugin\_inspect.versionHistory\[\].historyId. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

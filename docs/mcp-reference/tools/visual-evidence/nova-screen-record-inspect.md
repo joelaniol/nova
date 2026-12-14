@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Every recording made with [`nova.screen_record_start`](nova-screen-record-start.md) leaves an evidence folder next to the video (`<name>.evidence`): a timeline, lossless pictures, a contact sheet and a manifest with the video's SHA-256 and its self-check. `nova.screen_record_inspect` reads it, so an agent can check what a recording shows - or what another agent claims it shows - without decoding the video.
 

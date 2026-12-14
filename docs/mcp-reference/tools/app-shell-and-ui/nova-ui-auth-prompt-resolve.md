@@ -20,8 +20,8 @@ The agent gets one attempt per origin and session: if the server asks again afte
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `decision` | `string` | Yes | — | `use_vault`, `cancel` | use_vault: sign in with a stored entry for this origin. cancel: decline the challenge and unblock browsing. |
-| `username` | `string` | No | — | ≤ 256 characters | Optional. Selects one vault entry when the origin has several. Ignored for 'cancel'. A name that matches no stored entry fails with 'auth.vault_entry_not_found' rather than falling back to another entry. |
+| `decision` | `string` | Yes | — | `use_vault`, `cancel` | use\_vault: sign in with a stored entry for this origin. cancel: decline the challenge and unblock browsing. |
+| `username` | `string` | No | — | ≤ 256 characters | Optional. Selects one vault entry when the origin has several. Ignored for 'cancel'. A name that matches no stored entry fails with 'auth.vault\_entry\_not\_found' rather than falling back to another entry. |
 
 Capability bundle: `app_shell_recovery` (load it with `nova.tools_bundle(bundle='app_shell_recovery')`).
 Tool category: `high_impact` (highest risk class; Nova's agent permission settings can ask before it runs).

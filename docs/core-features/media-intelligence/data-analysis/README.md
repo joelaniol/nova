@@ -3,7 +3,7 @@
 Nova provides a high-performance, streaming data analysis subsystem for CSV, TSV, and Microsoft Excel (`.xlsx`, `.xlsm`) spreadsheets. It enables autonomous AI agents to inspect schema structures, infer column data types, filter records, compute grouping aggregates, and calculate exact financial totals locally without loading massive files into RAM or relying on external database services.
 
 > [!NOTE]
-> **Upcoming.** Native tabular data analysis tools arrive with 1.0.0-alpha.21, which is not published yet. Installed versions up to 1.0.0-alpha.20 do not have them.
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have the native tabular data analysis tools.
 
 ```mermaid
 flowchart TD

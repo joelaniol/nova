@@ -33,7 +33,7 @@ Types a vault password into a target form field using an ephemeral `SecretRef` t
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | Tab ID or 'active'. |
 | `selector` | `string` | Yes | — | — | CSS selector for the password input field. |
-| `secretRef` | `string` | Yes | — | — | SecretRef token from nova.vault_prepare_fill. |
+| `secretRef` | `string` | Yes | — | — | SecretRef token from nova.vault\_prepare\_fill. |
 | `clear` | `boolean` | No | `true` | — | Clear field before typing. Default: true. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.

@@ -18,7 +18,7 @@ Saves an email draft to the server's Drafts folder without sending.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector_list). |
+| `profileId` | `string` | Yes | — | — | Mail connector id (from nova.connector\_list). |
 | `to` | `array` of `string` | Yes | — | 1–20 items | One to 20 recipient addresses. Duplicate addresses are coalesced; runtime compatibility accepts one string as a one-item list. |
 | `subject` | `string` | No | — | ≤ 500 characters | Optional draft subject, max 500 characters; defaults to empty. |
 | `bodyText` | `string` | No | — | — | Plain-text draft body; max 1024 KiB encoded as UTF-8. Either bodyText or bodyHtml is required. Attachments are not part of drafts. |
@@ -28,9 +28,9 @@ Saves an email draft to the server's Drafts folder without sending.
 | `priority` | `string` | No | — | `high`, `normal`, `low` | Optional priority. 'high'/'low' write X-Priority, Importance and Priority, which Outlook, Thunderbird and Apple Mail show; 'normal' (default) writes nothing. |
 | `requestReadReceipt` | `boolean` | No | `false` | — | Optional: ask for a read receipt (Disposition-Notification-To, RFC 8098) to the sending address. The recipient's program or person decides whether one is sent; it is never guaranteed. |
 | `replyTo` | `string` | No | — | — | Optional Reply-To address, when replies should go somewhere other than the sending account. |
-| `includeSignature` | `boolean` | No | `true` | — | Append the account's signature text block - name/company/phone below the mail, not a cryptographic signature (set with nova.connector_update signatureText/signatureHtml, shown in connector_list). Default true; false leaves it off for this mail. |
+| `includeSignature` | `boolean` | No | `true` | — | Append the account's signature text block - name/company/phone below the mail, not a cryptographic signature (set with nova.connector\_update signatureText/signatureHtml, shown in connector\_list). Default true; false leaves it off for this mail. |
 | `inReplyToMessageId` | `string` | No | — | 1–128 characters | Optional opaque Nova message handle from this same account. On success the draft receives a standards-based In-Reply-To header plus a bounded References chain; the source body and attachments are never fetched. |
-| `replaceDraftId` | `string` | No | — | 1–128 characters | Optional handle of a draft this one replaces (from nova.mail_list/mail_search of the Drafts folder, same account). The new draft is saved first; only after the server confirmed it is the old one moved to Trash (like nova.mail_delete, never expunged). A handle outside the Drafts folder is left untouched. The result reports replacedDraft {status: moved_to_trash \| kept_not_a_draft \| kept_move_failed \| kept_new_draft_not_saved}. An unknown handle fails before anything is saved (unknown_replaceDraftId). |
+| `replaceDraftId` | `string` | No | — | 1–128 characters | Optional handle of a draft this one replaces (from nova.mail\_list/mail\_search of the Drafts folder, same account). The new draft is saved first; only after the server confirmed it is the old one moved to Trash (like nova.mail\_delete, never expunged). A handle outside the Drafts folder is left untouched. The result reports replacedDraft {status: moved\_to\_trash \| kept\_not\_a\_draft \| kept\_move\_failed \| kept\_new\_draft\_not\_saved}. An unknown handle fails before anything is saved (unknown\_replaceDraftId). |
 | `unattended` | `boolean` | No | `false` | — | Optional fail-closed hint for a non-interactive caller. Host-attested scheduled-task sessions are unattended even when omitted and can never be made interactive by this field. |
 | `allowInsecure` | `boolean` | No | `false` | — | Required as true only when this account's IMAP endpoint explicitly uses plaintext or disabled certificate validation, and only after the user enabled insecure connector connections in Settings. |
 

@@ -17,7 +17,7 @@ Renames or moves a remote file or directory over SFTP.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | Existing source path. |
 | `destinationRemotePath` | `string` | Yes | — | ≤ 4096 characters | New remote destination path. |
 | `overwrite` | `boolean` | No | `false` | — | Replace an existing regular-file destination through a bounded sibling recovery stage. An interrupted stage returns stateIndeterminate and paths to inspect. False preserves the destination. |

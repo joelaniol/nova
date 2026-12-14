@@ -87,7 +87,7 @@ Explore how Nova acts, verifies and learns; identify its helper processes; or lo
 | [Crawler and discovery](mcp-reference/tools/crawler-and-discovery/) | Crawling sites and mapping their pages |
 | [PKS and learning](mcp-reference/tools/pks-and-learning/) | Learned site knowledge and its review |
 | [Task memory](mcp-reference/tools/task-memory/) | Task profiles, progress and memory notes |
-| [Fastlanes](mcp-reference/tools/fastlanes/) | Event-driven automations the user approves (upcoming release) |
+| [Fastlanes](mcp-reference/tools/fastlanes/) | Event-driven automations the user approves (since 1.0.0-alpha.21) |
 | [Session recording](mcp-reference/tools/session-recording/) | Recording and replaying a session |
 | [Media and transcription](mcp-reference/tools/media-and-transcription/) | Camera, microphone, capture, speech to text |
 | [Notifications](mcp-reference/tools/notifications/) | Site notifications and their permissions |
@@ -168,7 +168,7 @@ Explore how Nova acts, verifies and learns; identify its helper processes; or lo
 | Page | What it covers |
 |---|---|
 | [Terminal Workspaces & ConPTY Integration](core-features/terminal-workspaces/README.md) | Terminals the agent can use |
-| [Fastlanes: Event-Driven Automation](core-features/fastlanes/README.md) | Work that runs on its own, after you approve it (upcoming release) |
+| [Fastlanes: Event-Driven Automation](core-features/fastlanes/README.md) | Work that runs on its own, after you approve it (since 1.0.0-alpha.21) |
 | [Connectors](core-features/connectors/README.md) | Mail, SSH, SFTP, FTP/FTPS and external MCP servers |
 | [Media Intelligence](core-features/media-intelligence/README.md) | Speech transcription, image viewing, PDFs, playback, capture and media devices |
 | [Agent-Authored Plugins (AAP) & Jint JavaScript Runtime](core-features/plugins/README.md) | Small scripts an agent writes for a site |

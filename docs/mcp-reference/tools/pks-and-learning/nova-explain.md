@@ -30,9 +30,9 @@ The tool explains the decision for the requested phenomenon. Active status is se
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `scope` | `string` | Yes | — | — | Domain scope (e.g. 'spiegel.de'). |
-| `stableId` | `string` | Yes | — | — | Preferred phenomenon stable ID to explain. Must match stable_id if both are provided. |
+| `stableId` | `string` | Yes | — | — | Preferred phenomenon stable ID to explain. Must match stable\_id if both are provided. |
 | `stable_id` | `string` | No | — | — | Legacy alias for stableId. Phenomenon stable ID to explain. |
-| `observedSignals` | `array` of `string` | No | — | — | Preferred alias for observed_signals. Must match observed_signals if both are provided. |
+| `observedSignals` | `array` of `string` | No | — | — | Preferred alias for observed\_signals. Must match observed\_signals if both are provided. |
 | `observed_signals` | `array` of `string` | No | — | — | Legacy alias for observedSignals. Optional DOM/text/vendor/layout signals to compute match breakdown against this phenomenon's fingerprint. |
 
 Capability bundle: `pks_learning` (load it with `nova.tools_bundle(bundle='pks_learning')`).

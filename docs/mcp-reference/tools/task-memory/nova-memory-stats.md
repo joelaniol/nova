@@ -20,9 +20,9 @@ Reports memory engine metrics, commit rates, verification health, and outbox que
 | `windowHours` | `integer` | No | `24` | — | Lookback window in hours for windowed metrics (1-720). Default 24. |
 | `topComponents` | `integer` | No | `8` | — | Top LCJ components to include (1-20). Default 8. |
 | `maxSkipReasons` | `integer` | No | `8` | — | Skip reason buckets to include (1-20). Default 8. |
-| `topRoutes` | `integer` | No | `8` | — | Top scroll_smart routes to include (1-20). Default 8. |
-| `topHosts` | `integer` | No | `8` | — | Top scroll_smart hosts to include (1-20). Default 8. |
-| `topSelectors` | `integer` | No | `8` | — | Top scroll_smart selector candidates to include (1-20). Default 8. |
+| `topRoutes` | `integer` | No | `8` | — | Top scroll\_smart routes to include (1-20). Default 8. |
+| `topHosts` | `integer` | No | `8` | — | Top scroll\_smart hosts to include (1-20). Default 8. |
+| `topSelectors` | `integer` | No | `8` | — | Top scroll\_smart selector candidates to include (1-20). Default 8. |
 | `componentFilter` | `string` | No | — | — | Optional LCJ component filter. When set, LCJ candidate/curation aggregates are scoped to this component only (e.g. 'evm'). |
 
 Capability bundles: `pks_learning`, `task_memory`.

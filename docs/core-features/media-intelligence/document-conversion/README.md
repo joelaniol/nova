@@ -3,7 +3,7 @@
 Nova provides a local document transformation and generation engine. It enables autonomous AI agents to convert diverse local document formats into structured Markdown (`nova.convert_to_markdown`) and generate native Microsoft Word (`nova.docx_create`) and Excel (`nova.xlsx_create`) files directly on the operator's computer without Microsoft Office, Python runtimes, or external cloud dependencies.
 
 > [!NOTE]
-> **Upcoming.** Document conversion and Office file creation arrive with 1.0.0-alpha.21, which is not published yet. Installed versions up to 1.0.0-alpha.20 do not have them.
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have document conversion and Office file creation.
 
 ---
 

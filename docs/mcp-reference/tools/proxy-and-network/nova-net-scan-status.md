@@ -2,7 +2,7 @@
 
 Shows the progress or the result of a `nova.net_scan` job, or lists the scans of this Nova session and the latest stored scans.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -24,7 +24,7 @@ The call only reads; it sends nothing on the network.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `scanId` | `string` | No | — | ≤ 64 characters | The scanId from nova.net_scan. Leave out to list scans. |
+| `scanId` | `string` | No | — | ≤ 64 characters | The scanId from nova.net\_scan. Leave out to list scans. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

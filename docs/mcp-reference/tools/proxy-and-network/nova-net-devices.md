@@ -2,7 +2,7 @@
 
 Reads Nova's network inventory: every device `nova.net_scan` has found, with what it is, its addresses and open ports, and whether it was seen lately. Also compares two stored scans.
 
-> **Upcoming in 1.0.0-alpha.21:** this tool is not in a published setup yet.
+> **Available since 1.0.0-alpha.21.**
 
 ---
 
@@ -23,10 +23,10 @@ Reads Nova's network inventory: every device `nova.net_scan` has found, with wha
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deviceId` | `string` | No | — | ≤ 64 characters | One device by its id (dev_...). |
-| `class` | `string` | No | — | ≤ 40 characters | Only devices of this class, one of router_gateway, access_point, printer_scanner, nas_storage, camera, tv_media, iot, windows_client, server, database, mail, unknown. |
+| `deviceId` | `string` | No | — | ≤ 64 characters | One device by its id (dev\_...). |
+| `class` | `string` | No | — | ≤ 40 characters | Only devices of this class, one of router\_gateway, access\_point, printer\_scanner, nas\_storage, camera, tv\_media, iot, windows\_client, server, database, mail, unknown. |
 | `port` | `integer` | No | — | 1–65535 | Only devices with this TCP port open in their last scan. |
-| `presence` | `string` | No | — | `seen`, `not_seen`, `likely_gone` | seen (in its last scan), not_seen (missing from 1-2 comparable scans), likely_gone (missing from 3 or more). |
+| `presence` | `string` | No | — | `seen`, `not_seen`, `likely_gone` | seen (in its last scan), not\_seen (missing from 1-2 comparable scans), likely\_gone (missing from 3 or more). |
 | `subnet` | `string` | No | — | ≤ 43 characters | Only devices with an address in this IPv4 network, CIDR like '192.168.1.0/24'. |
 | `newSince` | `string` | No | — | ≤ 40 characters | Only devices first seen at or after this ISO date/time, e.g. '2026-11-01T00:00:00Z'. |
 | `query` | `string` | No | — | ≤ 120 characters | Free text matched against label, note, vendor, model, names, addresses and MACs. |

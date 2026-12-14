@@ -17,7 +17,7 @@ Returns the live state, start/expiry timestamps, tab/sandbox binding, and grante
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | Yes | — | — | Recording ID returned from session_record_start. |
+| `recordingId` | `string` | Yes | — | — | Recording ID returned from session\_record\_start. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

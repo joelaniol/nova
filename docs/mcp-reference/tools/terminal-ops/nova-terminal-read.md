@@ -17,7 +17,7 @@ Reads the recent raw output tail of a terminal session scrollback buffer.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `sessionId` | `string` | Yes | — | — | Session id from terminal_open. |
+| `sessionId` | `string` | Yes | — | — | Session id from terminal\_open. |
 | `maxBytes` | `integer` | No | — | 256–200000 | Max bytes from the tail to return. Default 16384. |
 | `agentId` | `string` | No | — | — | Accepted for compatibility and ignored: terminal sessions are addressed by sessionId and are not bound to a tab or a tab claim. |
 

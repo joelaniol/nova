@@ -22,7 +22,7 @@ Recording starts with the first read on a page, so events from before that momen
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
 | `maxEntries` | `integer` | No | `500` | 1–2000 | Maximum number of entries to return. |
-| `sinceId` | `integer` | No | `0` | ≥ 0 | If > 0, only entries with id > sinceId are returned. |
+| `sinceId` | `integer` | No | `0` | ≥ 0 | If \> 0, only entries with id \> sinceId are returned. |
 | `clear` | `boolean` | No | `false` | — | If true, clears the internal buffer after reading. |
 | `includePayloads` | `boolean` | No | `true` | — | If true, include bounded payload previews. If false, return payload summaries only. |
 | `maxPayloadChars` | `integer` | No | `1000` | 0–100000 | Maximum characters per payload preview when includePayloads=true. Use 0 to keep summaries only. |

@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.data_query` answers questions like "the ten best-selling products in September" from a table on disk, and returns only the answer - not the whole file. Your agent describes the question in fixed building blocks; Nova does the arithmetic locally and exactly. There is no query language and no code to run.
 

@@ -24,7 +24,7 @@ Creates a symbolic link on the server over an SFTP connection.
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SFTP connector id from nova.connector\_list. |
 | `remotePath` | `string` | Yes | — | ≤ 4096 characters | The new symbolic link to create. Must not already exist. |
 | `targetPath` | `string` | Yes | — | ≤ 4096 characters | What the link points to. Must be an absolute path (starting with '/'); may point at something that does not exist yet. Relative targets are rejected (they resolve against the connection home, not the link's directory). |
 | `unattended` | `boolean` | No | `false` | — | Fail closed instead of opening account/policy prompts. Scheduled-task hosts enforce unattended mode even when omitted; this flag can only reduce authority. |

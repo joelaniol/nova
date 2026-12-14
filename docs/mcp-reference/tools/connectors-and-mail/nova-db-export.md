@@ -27,11 +27,11 @@ Exports (backs up) a MySQL or MariaDB database that the user set up on an SSH/SF
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector_list. |
-| `databaseId` | `string` | No | — | — | Database entry id from nova.connector_list (connectors[].databases[].id); required to start. The entry must name its database (defaultDatabase). |
-| `exportId` | `string` | No | — | — | Id a previous call returned (dbx_...): read that export's state instead of starting a new one (or the export to delete). |
+| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector\_list. |
+| `databaseId` | `string` | No | — | — | Database entry id from nova.connector\_list (connectors\[\].databases\[\].id); required to start. The entry must name its database (defaultDatabase). |
+| `exportId` | `string` | No | — | — | Id a previous call returned (dbx\_...): read that export's state instead of starting a new one (or the export to delete). |
 | `action` | `string` | No | — | `start`, `status`, `list`, `delete` | start (default without exportId), status (default with exportId), list (all exports on the server) or delete (one export folder, needs exportId). |
-| `tables` | `array` of `string` | No | — | 1–200 items | Export only these tables/views of the database (names of letters, digits, _ and -). Omit for the whole database. |
+| `tables` | `array` of `string` | No | — | 1–200 items | Export only these tables/views of the database (names of letters, digits, \_ and -). Omit for the whole database. |
 | `format` | `string` | No | `"sql.gz"` | `sql.gz`, `sql` | sql.gz (gzip, much smaller) or sql (plain text). phpMyAdmin imports both. |
 | `portable` | `boolean` | No | `true` | — | Drop DEFINER clauses and MariaDB's sandbox line so the dump imports on another server and for a user without SUPER. false keeps the dump exactly as the client wrote it. |
 | `includeRoutines` | `boolean` | No | `false` | — | Also dump stored procedures and functions (needs further privileges; listed in objectsOmitted when off). |

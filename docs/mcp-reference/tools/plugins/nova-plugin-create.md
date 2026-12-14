@@ -19,9 +19,9 @@ Create and install a new agent-authored plugin from a manifest JSON string. Requ
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `manifest` | `string` | Yes | — | — | Full plugin manifest as a JSON string. Must include id, version, name, and entryPoint. |
-| `code` | `string` | No | — | — | Optional initial entry-point JavaScript source. If provided, written immediately after install (equivalent to plugin_create + plugin_update in one call). |
-| `files` | `object` | No | — | — | Optional map of src-relative JavaScript file paths to source strings. Use this for manifest.contentScripts[] files such as {'code/content.js':'...'}; paths must stay inside the plugin src directory. |
-| `deferActivation` | `boolean` | No | `false` | — | If true, create the plugin in Testing state instead of Installed so it cannot auto-activate on matching pages until a passing smoke test promotes it via activateAfterPass=true or plugin_enable. |
+| `code` | `string` | No | — | — | Optional initial entry-point JavaScript source. If provided, written immediately after install (equivalent to plugin\_create + plugin\_update in one call). |
+| `files` | `object` | No | — | — | Optional map of src-relative JavaScript file paths to source strings. Use this for manifest.contentScripts\[\] files such as {'code/content.js':'...'}; paths must stay inside the plugin src directory. |
+| `deferActivation` | `boolean` | No | `false` | — | If true, create the plugin in Testing state instead of Installed so it cannot auto-activate on matching pages until a passing smoke test promotes it via activateAfterPass=true or plugin\_enable. |
 | `agentId` | `string` | No | — | — | Optional agent identifier for tracking which agent created this plugin. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.

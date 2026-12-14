@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 Turns anything an agent, a run or a script can detect into a fastlane trigger. A fastlane with `source: {kind: 'custom', channel: 'orders'}` reacts to every event raised on `orders` whose title and text match its condition: it notifies the user, wakes an agent, starts a run, calls a server or passes the event on with the action `{kind: 'emit', channel}`. The answer is `raised` with the ids of the fastlanes reached, or `no_listener` when no running fastlane listens (nothing is stored). Raising grants nothing: the listening fastlanes do what the user approved for them, and title, text and data reach them as foreign data.
 
@@ -21,7 +21,7 @@ Turns anything an agent, a run or a script can detect into a fastlane trigger. A
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `channel` | `string` | Yes | — | ≤ 128 characters | Channel name, letters, digits, '.', '_' and '-' (e.g. 'vinted', 'orders.new'); the same as the listening fastlane's source.channel (case-insensitive). |
+| `channel` | `string` | Yes | — | ≤ 128 characters | Channel name, letters, digits, '.', '\_' and '-' (e.g. 'vinted', 'orders.new'); the same as the listening fastlane's source.channel (case-insensitive). |
 | `title` | `string` | No | — | ≤ 200 characters | Optional short title; a fastlane's condition titleMatches tests it, notify shows it. |
 | `text` | `string` | No | — | ≤ 2000 characters | Optional text; a fastlane's condition bodyMatches tests it. |
 | `data` | `object` | No | — | — | Optional JSON object handed to the listeners (claim, callback body), at most 8192 bytes. |

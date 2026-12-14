@@ -1,7 +1,7 @@
 # Fastlanes: Event-Driven Automation
 
 > [!NOTE]
-> **Upcoming.** Fastlanes arrive with a coming release, which is not published yet. They replace Nova's earlier scheduled tasks; existing scheduled tasks are not carried over.
+> **Available since 1.0.0-alpha.21.** Fastlanes replace Nova's earlier scheduled tasks; existing scheduled tasks are not carried over.
 
 A fastlane is an automation an agent describes once and Nova then runs on its own. Nova waits for an event (no polling), checks a fixed condition and runs the actions without AI. Only when an event needs thought does a fastlane involve an agent, and then only the one the user approved.
 

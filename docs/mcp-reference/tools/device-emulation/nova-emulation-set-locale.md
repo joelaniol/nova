@@ -19,7 +19,7 @@ Emulates browser locale, timezone, and geolocation coordinates for testing local
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
 | `locale` | `string` | No | — | — | BCP-47 locale, e.g. 'de-DE', 'ja-JP', 'ar-EG'. Sets navigator.language/languages + Accept-Language header (NOT Intl number/date formatting — see tool description). |
-| `timezone` | `string` | No | — | — | IANA timezone id, e.g. 'Europe/Berlin', 'America/New_York', 'Asia/Tokyo'. |
+| `timezone` | `string` | No | — | — | IANA timezone id, e.g. 'Europe/Berlin', 'America/New\_York', 'Asia/Tokyo'. |
 | `latitude` | `number` | No | — | -90–90 | Geolocation latitude. Requires longitude. |
 | `longitude` | `number` | No | — | -180–180 | Geolocation longitude. Requires latitude. |
 | `accuracy` | `number` | No | `1` | ≥ 0 | Geolocation accuracy in meters (default 1). Only used when latitude+longitude are set. |

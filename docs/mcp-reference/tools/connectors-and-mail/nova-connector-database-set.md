@@ -22,12 +22,12 @@ A database entry names a database user and, optionally, the database and where i
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector_list. |
+| `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector\_list. |
 | `databaseId` | `string` | No | — | — | Existing entry to change; omit to create a new one. |
 | `label` | `string` | No | — | ≤ 80 characters | How the user recognizes the database, e.g. 'Shop'. |
-| `username` | `string` | No | — | ≤ 80 characters | Database user (letters, digits, _ . @ % + -). A user that may only read is the safest choice. |
-| `passwordFromVault` | `string` | No | — | — | Id of a Nova vault entry (nova.vault_list) whose password becomes this database's password. The user confirms the copy; 'always' binds that entry to this server and database user. |
-| `defaultDatabase` | `string` | No | — | ≤ 64 characters | Database (schema) selected for queries, e.g. 'shop'. Letters, digits, _ -. |
+| `username` | `string` | No | — | ≤ 80 characters | Database user (letters, digits, \_ . @ % + -). A user that may only read is the safest choice. |
+| `passwordFromVault` | `string` | No | — | — | Id of a Nova vault entry (nova.vault\_list) whose password becomes this database's password. The user confirms the copy; 'always' binds that entry to this server and database user. |
+| `defaultDatabase` | `string` | No | — | ≤ 64 characters | Database (schema) selected for queries, e.g. 'shop'. Letters, digits, \_ -. |
 | `host` | `string` | No | — | ≤ 253 characters | Database host as seen from the SSH server (e.g. 127.0.0.1 or a container name). Omit to use the client's default socket. Not together with socket. |
 | `port` | `integer` | No | — | 0–65535 | Database port with host (default 3306). 0 clears it. |
 | `socket` | `string` | No | — | ≤ 201 characters | Absolute path of the server's database socket, e.g. /run/mysqld/mysqld.sock. Not together with host. |

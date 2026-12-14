@@ -20,9 +20,9 @@
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `scope` | `string` | No | — | — | Domain scope to filter suggestions for (e.g. 'github.com'). If omitted, returns cross-domain opportunities. In scaffold mode the scope comes from the target's page; omit it. |
 | `limit` | `integer` | No | `5` | 1–20 | Maximum number of suggestions to return (1-20). Default 5. In scaffold mode: maximum tabs/buttons scanned. |
-| `mode` | `string` | No | `"observations"` | `observations`, `scaffold` | observations (default): ranked opportunities from accumulated observations. scaffold: draft pks_upsert payloads from the page open in targetId; writes nothing. |
+| `mode` | `string` | No | `"observations"` | `observations`, `scaffold` | observations (default): ranked opportunities from accumulated observations. scaffold: draft pks\_upsert payloads from the page open in targetId; writes nothing. |
 | `targetId` | `string` | No | — | — | Only with mode='scaffold': tab to read, from nova.tabs, or 'active'. |
-| `surfaceType` | `string` | No | — | `chat_composer`, `tabs`, `buttons` | Only with mode='scaffold': chat_composer (input field + send control), tabs (role=tab elements), buttons (visible named buttons). |
+| `surfaceType` | `string` | No | — | `chat_composer`, `tabs`, `buttons` | Only with mode='scaffold': chat\_composer (input field + send control), tabs (role=tab elements), buttons (visible named buttons). |
 
 Capability bundle: `pks_learning` (load it with `nova.tools_bundle(bundle='pks_learning')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

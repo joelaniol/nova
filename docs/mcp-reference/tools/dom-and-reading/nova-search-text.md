@@ -62,7 +62,7 @@ If the matching text lives inside an open shadow root or same-origin iframe:
 | `maxResults` | `integer` | No | `100` | 1–2000 | Maximum number of matching elements to return. |
 | `caseSensitive` | `boolean` | No | `false` | — | If true, text matching is case-sensitive. |
 | `visibleOnly` | `boolean` | No | `true` | — | Only return elements that are visible on the page. |
-| `deep` | `boolean` | No | `false` | — | If true, searches in same-origin iframes and open shadow roots in addition to the top document. Returns full >>> selector chains for shadow-contained elements. |
+| `deep` | `boolean` | No | `false` | — | If true, searches in same-origin iframes and open shadow roots in addition to the top document. Returns full \>\>\> selector chains for shadow-contained elements. |
 
 Capability bundles: `browser_automation`, `form_submission`, `visual_evidence`.
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

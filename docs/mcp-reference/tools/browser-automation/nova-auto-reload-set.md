@@ -23,7 +23,7 @@ The call needs an explicit claim on `targetId`, the current `expectedRevision` f
 | `targetId` | `string` | Yes | — | — | Required stable sandbox ID or browser-tab ID from nova.tabs. The same agentId must already hold an explicit claim; active aliases and auto-claim are not accepted. |
 | `mode` | `string` | Yes | — | `running`, `paused`, `off` | Desired state. running starts or resumes, paused preserves the interval without reloading, and off removes the session schedule. |
 | `intervalSeconds` | `integer` | No | — | 30–86400 | Reload interval in seconds (30-86400). Required to create mode=running; optional when resuming an existing schedule; forbidden for paused/off. |
-| `expectedRevision` | `integer` | Yes | — | 0–2147483647 | Optimistic-concurrency revision from nova.auto_reload_get (0-2147483647). Use 0 only when no schedule exists. |
+| `expectedRevision` | `integer` | Yes | — | 0–2147483647 | Optimistic-concurrency revision from nova.auto\_reload\_get (0-2147483647). Use 0 only when no schedule exists. |
 | `clientRequestId` | `string` | Yes | — | 1–128 characters | Caller-generated idempotency key scoped to this agent and target. Retrying identical arguments is safe; reuse with different arguments for the same target conflicts. |
 | `agentId` | `string` | No | `"default"` | — | Agent identity that already owns the explicit target claim. |
 

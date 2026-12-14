@@ -1,7 +1,7 @@
 # Agent Identification
 
 > [!NOTE]
-> Available from 1.0.0-alpha.21 (not published yet).
+> **Available since 1.0.0-alpha.21.**
 
 Some websites ask software that acts on your behalf to say so in every request. Amazon's conditions of use, for example, ask an AI agent shopping for you to add an agent name to the browser's identification (the *user agent*). Nova can do this for you, but only where you allow it and only when your agent asks for it.
 

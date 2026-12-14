@@ -18,11 +18,11 @@ Reads the chronological interaction timeline (clicks, typing, form submits) from
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | Yes | — | — | Recording ID (the folder name under Recordings in Nova's profile, %LOCALAPPDATA%/nova-cognitive/Nova/Recordings). |
-| `source` | `string` | No | — | `mcp`, `user_dom` | Filter by source: 'mcp' (agent-driven), 'user_dom' (native), or omit for both. |
-| `type` | `string` | No | — | — | Filter by interaction type (e.g. 'click', 'submit', 'nova.click_selector'). Exact match. |
+| `source` | `string` | No | — | `mcp`, `user_dom` | Filter by source: 'mcp' (agent-driven), 'user\_dom' (native), or omit for both. |
+| `type` | `string` | No | — | — | Filter by interaction type (e.g. 'click', 'submit', 'nova.click\_selector'). Exact match. |
 | `targetSelectorMatch` | `string` | No | — | — | Case-insensitive regex applied to targetSelector. Invalid regex disables the filter. |
-| `sinceMs` | `integer` | No | — | — | Filter timestamp >= Unix-ms (ISO-8601 string also accepted). |
-| `untilMs` | `integer` | No | — | — | Filter timestamp <= Unix-ms (ISO-8601 string also accepted). |
+| `sinceMs` | `integer` | No | — | — | Filter timestamp \>= Unix-ms (ISO-8601 string also accepted). |
+| `untilMs` | `integer` | No | — | — | Filter timestamp \<= Unix-ms (ISO-8601 string also accepted). |
 | `limit` | `integer` | No | `200` | 1–5000 | Max events returned. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).

@@ -2,7 +2,7 @@
 
 > **Finds where a key or a value lives in the page's own JavaScript memory and names the path.**
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 

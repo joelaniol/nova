@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.image_transform_stop` ends a folder job of [`nova.image_transform`](nova-image-transform.md). The images being processed at that moment are dropped; every copy already written stays complete in the output folder. [`nova.image_transform_status`](nova-image-transform-status.md) then returns the summary with `status: "stopped"` and `notReached` for the images that were not processed. A job that has already finished is not touched (`status: "not_running"`).
 
@@ -21,7 +21,7 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `jobId` | `string` | Yes | — | — | The jobId nova.image_transform returned for a folder, or nova.image_contact_sheet. |
+| `jobId` | `string` | Yes | — | — | The jobId nova.image\_transform returned for a folder, or nova.image\_contact\_sheet. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

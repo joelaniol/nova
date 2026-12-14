@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.screen_record_status` reports the recording started with [`nova.screen_record_start`](nova-screen-record-start.md): `state` is `recording`, `paused` while Nova is minimized (`reasonCode: "video.source_minimized"`) or another agent's tab is shown (`reasonCode: "video.foreign_claim"`), or `finishing` once the recording has ended and Nova is still writing and checking the file (`stage`; [`nova.screen_record_stop`](nova-screen-record-stop.md) waits for it). While recording it also reports how long it runs (`elapsedMs`), how many frames are written, how many of them repeat the previous picture because the window did not change (`duplicateFrames`), how many were skipped because the computer stalled (`droppedFrames`), and the file size so far.
 

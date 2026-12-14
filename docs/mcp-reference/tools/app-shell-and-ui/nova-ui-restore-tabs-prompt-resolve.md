@@ -18,7 +18,7 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `decision` | `string` | Yes | — | `restore`, `discard`, `not_now` | Decision for the currently open startup restore-tabs prompt. 'restore' reopens the saved session, 'discard' drops the saved session, 'not_now' dismisses the prompt for now without restoring tabs. |
+| `decision` | `string` | Yes | — | `restore`, `discard`, `not_now` | Decision for the currently open startup restore-tabs prompt. 'restore' reopens the saved session, 'discard' drops the saved session, 'not\_now' dismisses the prompt for now without restoring tabs. |
 
 Capability bundle: `app_shell_recovery` (load it with `nova.tools_bundle(bundle='app_shell_recovery')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

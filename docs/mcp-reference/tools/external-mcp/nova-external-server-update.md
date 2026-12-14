@@ -17,7 +17,7 @@ Updates configuration, environment variables, or transport settings of an existi
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external_servers(). |
+| `serverKey` | `string` | Yes | — | — | Stable server identity (8-char hex). Get from nova.external\_servers(). |
 | `displayName` | `string` | No | — | — | New display name. |
 | `command` | `string` | No | — | — | New launch command (stdio). |
 | `args` | `string` | No | — | — | New command-line arguments (stdio). |
@@ -31,7 +31,7 @@ Updates configuration, environment variables, or transport settings of an existi
 | `autoConnect` | `boolean` | No | — | — | Change auto-connect behavior. |
 | `autoStart` | `boolean` | No | — | — | Change auto-start behavior. |
 | `restartOnCrash` | `boolean` | No | — | — | Change restart-on-crash behavior. |
-| `allowedTools` | `array or null` | No | — | — | Change which tools agents may call (exact names). Omit: unchanged. []: none. null: all. Restricting applies at once; widening (adding names or null) asks the user first and fails with -32033/-32036 when they cannot be asked or decline. |
+| `allowedTools` | `array or null` | No | — | — | Change which tools agents may call (exact names). Omit: unchanged. \[\]: none. null: all. Restricting applies at once; widening (adding names or null) asks the user first and fails with -32033/-32036 when they cannot be asked or decline. |
 | `numericRequestIds` | `boolean` | No | — | — | Send request ids as JSON numbers instead of strings (true) or back to strings (false). Takes effect with the next session; omitted keeps the current value. |
 | `startupTimeoutMs` | `integer` | No | — | — | New startup timeout in ms. |
 

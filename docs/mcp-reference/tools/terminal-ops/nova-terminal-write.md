@@ -17,7 +17,7 @@ Writes raw characters to the session stdin without appending an implicit newline
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `sessionId` | `string` | Yes | — | — | Session id from terminal_open. |
+| `sessionId` | `string` | Yes | — | — | Session id from terminal\_open. |
 | `data` | `string` | Yes | — | — | Text to send to stdin verbatim. |
 | `agentId` | `string` | No | — | — | Accepted for compatibility and ignored: terminal sessions are addressed by sessionId and are not bound to a tab or a tab claim. |
 

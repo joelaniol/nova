@@ -2,7 +2,7 @@
 
 > **Lists your init scripts on a tab and whether each one is active.**
 
-> **Upcoming in v1.0.0-alpha.21 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.21.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 

@@ -9,7 +9,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with 1.0.0-alpha.21, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 `nova.run_rows_stop` stops a [`nova.run_rows`](nova-run-rows.md) run. No new step starts. A read or wait under way ends at once; an action under way (a click, a submit) finishes first, so it is never cut in half. Then the run is `stopped` and its tab and claim are free again.
 
@@ -22,7 +22,7 @@ A row that was cut off before any action is pending again. A row cut off after a
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `runId` | `string` | Yes | — | — | The runId nova.run_rows returned. |
+| `runId` | `string` | Yes | — | — | The runId nova.run\_rows returned. |
 
 Capability bundle: `browser_automation` (load it with `nova.tools_bundle(bundle='browser_automation')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

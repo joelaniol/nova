@@ -17,8 +17,8 @@ Executes a single command line in an existing session and waits synchronously fo
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `sessionId` | `string` | Yes | — | — | Session id from terminal_open. |
-| `command` | `string` | Yes | — | — | Command line to run (e.g. 'dir', 'git status'). Single line only — embedded newlines are rejected (command_rejected); use terminal_write for raw multi-line input. |
+| `sessionId` | `string` | Yes | — | — | Session id from terminal\_open. |
+| `command` | `string` | Yes | — | — | Command line to run (e.g. 'dir', 'git status'). Single line only — embedded newlines are rejected (command\_rejected); use terminal\_write for raw multi-line input. |
 | `timeoutSeconds` | `integer` | No | — | 1–3600 | Max seconds to wait for completion. Default 30. |
 | `agentId` | `string` | No | — | — | Accepted for compatibility and ignored: terminal sessions are addressed by sessionId and are not bound to a tab or a tab claim. |
 

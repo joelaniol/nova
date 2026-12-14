@@ -22,7 +22,7 @@ Lists past crawl jobs and high-level summaries from the persistent crawler datab
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `agentId` | `string` | No | `"default"` | — | Optional agent identity. Defaults to 'default'. |
 | `ownerAgentId` | `string` | No | — | — | Optional explicit owner filter. If omitted, history is scoped to the calling agentId. Any different ownerAgentId is rejected. |
-| `scopeKey` | `string` | No | — | — | Filter by persisted crawl scope. Hidden and live_tab crawls both persist origin-style keys like `https://example.com:8443`, so same-host different-port histories stay separate. Accepts only host, host:port, or origin syntax; full page URLs with path/query/fragment are invalid params. |
+| `scopeKey` | `string` | No | — | — | Filter by persisted crawl scope. Hidden and live\_tab crawls both persist origin-style keys like \`https://example.com:8443\`, so same-host different-port histories stay separate. Accepts only host, host:port, or origin syntax; full page URLs with path/query/fragment are invalid params. |
 | `status` | `string` | No | — | `running`, `completed`, `failed`, `cancelled`, `interrupted` | Filter by crawl status. |
 | `taskInstanceId` | `string` | No | — | — | Optional ETM task-instance filter. Returns only crawls bound to this taskInstanceId. |
 | `limit` | `integer` | No | `20` | 1–100 | Maximum number of crawl summaries to return. |

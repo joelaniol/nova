@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool arrives with a coming release, which is not published yet.
+> **Available since 1.0.0-alpha.21.**
 
 A recording started with [`nova.screen_record_start`](nova-screen-record-start.md) keeps a timeline next to the video: every MCP tool call and every change Nova observed in the picture. `nova.screen_record_mark` adds the moments that matter for your claim - "clicked Save", "error banner visible" - so you and anyone checking your work can find them without watching the whole video.
 
@@ -27,13 +27,13 @@ Only the agent that started the recording can mark it. Read the result with [`no
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `label` | `string` | Yes | — | 1–200 characters | What this moment shows. |
 | `capture` | `boolean` | No | `true` | — | Also save a PNG of the frame. |
-| `selector` | `string` | No | — | — | Where this moment's proof is on the shown page (e.g. the table row you checked): Nova measures the element now and keeps its place on the timeline in video pixels (box), for effects that point at it. Not found = the mark is refused (video.element_not_found); nothing is guessed. |
+| `selector` | `string` | No | — | — | Where this moment's proof is on the shown page (e.g. the table row you checked): Nova measures the element now and keeps its place on the timeline in video pixels (box), for effects that point at it. Not found = the mark is refused (video.element\_not\_found); nothing is guessed. |
 | `rect` | `object` | No | — | — | Instead of selector: the place in CSS pixels of the shown page. |
 | `rect.x` | `number` | Yes | — | — | Left coordinate of the rectangle in CSS pixels. |
 | `rect.y` | `number` | Yes | — | — | Top coordinate of the rectangle in CSS pixels. |
 | `rect.width` | `number` | Yes | — | — | Width of the rectangle in CSS pixels. |
 | `rect.height` | `number` | Yes | — | — | Height of the rectangle in CSS pixels. |
-| `check` | `object` | No | — | — | A check this moment shows - Nova compares the two values itself and returns its verdict (ok, reason); only its ok=true may become a tick in a clip. Numbers compare as numbers: spaces and thousands separators ignored, decimal comma or point; a single separator followed by exactly three digits ('17,098', '9.984') is ambiguous without a locale and fails with reason number_ambiguous. Your own ok can only take the tick away (checkMismatch when Nova disagrees). |
+| `check` | `object` | No | — | — | A check this moment shows - Nova compares the two values itself and returns its verdict (ok, reason); only its ok=true may become a tick in a clip. Numbers compare as numbers: spaces and thousands separators ignored, decimal comma or point; a single separator followed by exactly three digits ('17,098', '9.984') is ambiguous without a locale and fails with reason number\_ambiguous. Your own ok can only take the tick away (checkMismatch when Nova disagrees). |
 | `check.item` | `string` | Yes | — | ≤ 120 characters | What is checked, e.g. 'Russia'. |
 | `check.expected` | `string` | Yes | — | ≤ 120 characters | The source value exactly as shown, e.g. '17,098,246'. |
 | `check.actual` | `string` | Yes | — | ≤ 120 characters | The value under test exactly as shown, e.g. '17.098.246'. |
@@ -42,8 +42,8 @@ Only the agent that started the recording can mark it. Read the result with [`no
 | `check.expectedLocale` | `string` | No | — | `de`, `en` | How expected is formatted: 'de' (1.234,5) or 'en' (1,234.5). |
 | `check.actualLocale` | `string` | No | — | `de`, `en` | How actual is formatted. |
 | `check.ok` | `boolean` | No | — | — | Your own verdict (optional); it never overrides Nova's. |
-| `caption` | `string` | No | — | ≤ 80 characters | The clip's text for this moment, two to five words ('Source: Wikipedia'); nova.video_render(captionsFromMarks=true or fromMarks=true) shows it. Without caption a short label (up to 40 characters) serves for captionsFromMarks, not for fromMarks. |
-| `role` | `string` | No | — | `task`, `step`, `check`, `result` | The mark's part in the clip (nova.video_render fromMarks=true): 'task' opens the clip with the task (set it first), 'step' starts a chapter - mark it once its result is on screen; the chapter then begins where that picture appeared (a change of at least a quarter of the picture up to 5 s before the mark, otherwise at the mark) - 'check' is a compared value (needs check and best selector or rect: focus, tick, result card), 'result' starts the closing chapter over the checks before it, green only when Nova found all of them equal. |
+| `caption` | `string` | No | — | ≤ 80 characters | The clip's text for this moment, two to five words ('Source: Wikipedia'); nova.video\_render(captionsFromMarks=true or fromMarks=true) shows it. Without caption a short label (up to 40 characters) serves for captionsFromMarks, not for fromMarks. |
+| `role` | `string` | No | — | `task`, `step`, `check`, `result` | The mark's part in the clip (nova.video\_render fromMarks=true): 'task' opens the clip with the task (set it first), 'step' starts a chapter - mark it once its result is on screen; the chapter then begins where that picture appeared (a change of at least a quarter of the picture up to 5 s before the mark, otherwise at the mark) - 'check' is a compared value (needs check and best selector or rect: focus, tick, result card), 'result' starts the closing chapter over the checks before it, green only when Nova found all of them equal. |
 | `headline` | `string` | No | — | ≤ 80 characters | For role task, step or result: the chapter's headline, about 22 characters ('Excel created.'). Without it a label of up to 40 characters serves. |
 | `kicker` | `string` | No | — | ≤ 32 characters | For role task, step or result: the small line above the headline, one word ('Export'). |
 | `accent` | `string` | No | — | ≤ 80 characters | For role task, step or result: one word of the headline in the accent colour ('Excel'). |
