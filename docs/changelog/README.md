@@ -8,7 +8,7 @@ Only the newest release is offered for [download](https://github.com/joelaniol/n
 
 | Version | Date | Highlights |
 |---|---|---|
-| [1.0.0-alpha.22](v1.0.0-alpha.22.md) | *(Upcoming / in development)* | — |
+| [1.0.0-alpha.22](v1.0.0-alpha.22.md) | 2026-12-15 | Settings rebuilt with the menu on the left and search in the header; Nova's own accent instead of the Windows accent, one scale for text and status colours; plugins stop when switched off and take their page changes back; plugins no longer see private tabs or reach the local network |
 | [1.0.0-alpha.21](v1.0.0-alpha.21.md) | 2026-12-14 | Hard cut: back up before updating, no migration from older versions; no more license key (offline beta license); save streamed video and audio; agents panel with Stop all; History tab and reopening closed tabs; purchases always ask; stronger prompt-injection protection; new agent tools for Word, Excel, PDF, OCR, archives, networks and databases |
 | [1.0.0-alpha.20](v1.0.0-alpha.20.md) | 2026-10-15 | .NET 10 (LTS) runtime, own setting for automatic downloads, agent tabs keep rendering in the background, approval dialogs safe against typing in other programs, SSH first-contact host-key dialog, safe SSH retries with operationId, cross-site frames in deep pages |
 | [1.0.0-alpha.19](v1.0.0-alpha.19.md) | 2026-10-14 | Interactive SSH pseudo-terminal (PTY) with VT screen engine and live watch window, streaming background SSH, granular connector permissions, automated chat reply detection, cross-origin iframe automation, external MCP hub tool allowlisting, SQLite notes database, live settings engine restart, rich notifications with source navigation |

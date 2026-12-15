@@ -19,7 +19,7 @@ Uninstall a plugin. Marks it as uninstalled in the database and optionally delet
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `pluginId` | `string` | Yes | — | — | The plugin ID to uninstall. |
-| `deleteData` | `boolean` | No | `false` | — | If true, also delete plugin files and data directory from disk. |
+| `deleteData` | `boolean` | No | `false` | — | If true, also delete the plugin's files and everything it stored: storage, logs, version history and grants. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
 
