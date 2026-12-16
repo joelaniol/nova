@@ -2,13 +2,14 @@
 
 > **Runs your JavaScript in a tab before the page's own code, in every new document on the origins you name.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.eval` runs once, in the document that is already open - too late for what a page sets up while it loads. `nova.init_script_add` registers a script that runs at the start of every new document of one tab, before the page's scripts: after each navigation and reload on the allowed origins, until it ends.
 

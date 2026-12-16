@@ -2,11 +2,12 @@
 
 Reads Nova's network inventory: every device `nova.net_scan` has found, with what it is, its addresses and open ports, and whether it was seen lately. Also compares two stored scans.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_devices` answers **"which devices do I have, and what changed?"** without sending anything on the network.
 

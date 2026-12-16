@@ -2,11 +2,12 @@
 
 Pauses a network monitor; its measurements stay.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 A stopped monitor sends nothing and costs no probe budget. The paused time appears in later reports as a gap with the reason `paused`, never as an outage. [`nova.net_monitor_start`](nova-net-monitor-start.md) with only the `monitorId` resumes it. The answer is `status: "stopped"`, `"already_stopped"` or `"not_found"`.
 

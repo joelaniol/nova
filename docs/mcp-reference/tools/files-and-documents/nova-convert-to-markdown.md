@@ -2,9 +2,6 @@
 
 > **Converts a local PDF, Word, Excel, PowerPoint, HTML, CSV, JSON or text file into Markdown for an agent, with an honest account of what was read.**
 
-> [!NOTE]
-> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have it.
-
 * **Core Feature Guide:** [Document Conversion](../../../core-features/media-intelligence/document-conversion/README.md)
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 * **Troubleshooting:** [Documents, Word & Excel Troubleshooting](../../../troubleshooting/documents-and-office.md)
@@ -12,6 +9,9 @@
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.** Installed versions up to 1.0.0-alpha.20 do not have it.
 
 ### Supported formats
 

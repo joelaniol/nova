@@ -2,11 +2,12 @@
 
 What a network monitor measured over a window: probe success, reachability and coverage kept apart, percentiles, RTT variation, gaps with their reason, outages and other events with their probable location and, with a route, every hop.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_monitor_report` answers **"how stable was the connection last night?"**, **"how much loss this week?"** or **"when did it drop?"** for a monitor started with [`nova.net_monitor_start`](nova-net-monitor-start.md).
 

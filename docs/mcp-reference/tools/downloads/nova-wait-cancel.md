@@ -2,11 +2,12 @@
 
 Ends a resumable wait that is no longer needed.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 A wait started with `resumable=true` stays open until it finishes, expires or is cancelled. Each MCP session can hold 16 open waits; `nova.wait_cancel` frees a slot when a workflow is abandoned. It changes nothing on the page or in the downloads.
 

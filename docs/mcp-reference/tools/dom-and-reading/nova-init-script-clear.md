@@ -2,13 +2,14 @@
 
 > **Removes your init scripts from a tab, so no new document runs them.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.init_script_clear` removes all of your scripts on a tab, or one by `scriptId`. It takes effect for the next document. The document open now already ran the scripts, so their hooks can still be active there: the answer then says `currentDocument: "potentially_modified"` and `requiresReload: true`. Reload the tab for a clean page.
 

@@ -2,11 +2,12 @@
 
 Shows the progress or the result of a `nova.net_scan` job, or lists the scans of this Nova session and the latest stored scans.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 A scan of a large range can take longer than the call that started it. [`nova.net_scan`](nova-net-scan.md) then answers with `scanId` and `status: "running"`, and `nova.net_scan_status` follows it up.
 

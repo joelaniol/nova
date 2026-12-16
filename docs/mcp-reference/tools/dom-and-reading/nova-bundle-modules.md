@@ -2,13 +2,14 @@
 
 > **Reads the modules of the page's webpack bundle and lists the GraphQL operations the page can send.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.bundle_modules` answers "which module holds this code" and "which GraphQL operations can this page send" without grepping minified bundles for module ids or operation names that change with every deploy.
 

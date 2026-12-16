@@ -2,11 +2,12 @@
 
 Ping, traceroute in rounds (like mtr or PingPlotter), TCP ping and a Path-MTU check from this PC, with findings that say what the numbers mean.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_ping` answers questions such as **"is the server reachable?"**, **"where on the route is the packet loss?"**, **"which hop is slow?"** and **"is the MTU on my VPN or PPPoE line too small?"**. It needs no extra software and no administrator rights.
 

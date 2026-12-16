@@ -2,11 +2,12 @@
 
 Continues a wait that a wait tool started with `resumable=true`, keeping everything the wait already knew.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 A long operation (a large download, a render) does not have to fit into one tool call. Start the wait with `resumable=true` and a short `timeoutMs`; when it runs out while the work is still going, the result carries a `watchId`. `nova.wait_continue(watchId)` resumes exactly that wait: for downloads the window stays anchored at the first call and the downloads it already matched stay covered, so a download that started minutes ago is not lost.
 

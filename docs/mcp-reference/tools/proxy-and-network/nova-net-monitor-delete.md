@@ -2,11 +2,12 @@
 
 Deletes a network monitor with everything it measured.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 Deleting cannot be undone. The answer says how many rounds and summaries were removed (`deletedRounds`, `deletedSummaries`) and about how many bytes that frees (`freedBytesApprox`); an unknown id answers `status: "not_found"`. To keep the data, use [`nova.net_monitor_stop`](nova-net-monitor-stop.md) instead.
 

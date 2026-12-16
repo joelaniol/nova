@@ -2,11 +2,12 @@
 
 Stops a running `nova.net_scan` and returns what it found so far.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 * **Stops at once.** Checks in flight are cancelled; Nova waits a few seconds for the scan to wrap up.
 * **Nothing is lost.** The answer is the result so far with `complete: false` and `incompleteReason: "stopped"`, and it is stored in the inventory like any scan.

@@ -2,11 +2,12 @@
 
 Starts a long-term connection monitor (like PingPlotter or Smokeping) that keeps measuring while Nova runs, or resumes a paused one.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_monitor_start` answers questions such as **"does my connection drop at night?"** or **"watch the server for a few days"**. A one-off [`nova.net_ping`](nova-net-ping.md) shows the connection right now; a monitor keeps measuring and stores the history, so an agent can read it later with [`nova.net_monitor_report`](nova-net-monitor-report.md). There is nothing to poll.
 

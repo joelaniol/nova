@@ -2,11 +2,12 @@
 
 Lists the network monitors with their state, open events, the last 15 minutes, disk size and the free probe budget.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_monitor_list` shows what is being monitored right now. It reads memory and the local file and sends nothing.
 

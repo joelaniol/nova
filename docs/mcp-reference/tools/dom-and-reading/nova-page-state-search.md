@@ -2,13 +2,14 @@
 
 > **Finds where a key or a value lives in the page's own JavaScript memory and names the path.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.page_state_search` answers questions like "where does the page keep `isShadowbanned`" or "which object holds `64186773`" without a hand-written walk through objects in [`nova.eval`](nova-eval.md).
 

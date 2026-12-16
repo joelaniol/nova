@@ -2,13 +2,14 @@
 
 > **Lists your init scripts on a tab and whether each one is active.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.init_script_list` shows the scripts your agent session added with [`nova.init_script_add`](nova-init-script-add.md):
 

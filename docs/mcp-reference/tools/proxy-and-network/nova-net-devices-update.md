@@ -2,11 +2,12 @@
 
 Gives a device of the network inventory a name and a note, or forgets it.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 * **Label and note.** `label` is a short name shown instead of the address (for example "Printer 2nd floor"), `note` a free text such as location or owner. An empty string clears either one; a field that is left out stays as it is.
 * **Forget.** `forget: true` removes the device and its scan history from the inventory. A later scan that finds it adds it again as a new device.

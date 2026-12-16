@@ -2,13 +2,14 @@
 
 > **Compares the page's client state at two moments: stores, localStorage, sessionStorage, cookies, IndexedDB and page globals.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.page_state_diff` answers "what changed in the client" between two moments: which store field flipped, which localStorage key appeared, whether a cookie was rewritten.
 

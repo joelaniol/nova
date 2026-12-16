@@ -2,11 +2,12 @@
 
 Scans a network from this PC: finds the devices in a range, checks which TCP ports answer, and names what each device probably is, with the evidence behind it.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_scan` answers **"what is in this network, and what is open on it?"** It works without administrator rights and without extra software, and every device it finds goes into Nova's network inventory ([`nova.net_devices`](nova-net-devices.md)).
 

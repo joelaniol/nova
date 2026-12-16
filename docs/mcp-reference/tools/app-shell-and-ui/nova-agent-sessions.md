@@ -2,13 +2,14 @@
 
 > **Lists the agent sessions connected to Nova and whether each one is still working.**
 
-> **Available since 1.0.0-alpha.21.**
-
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.agent_sessions` shows which agent sessions (Claude Code, Codex and other MCP clients that connect through Nova's connector) talk to Nova, and in which state:
 

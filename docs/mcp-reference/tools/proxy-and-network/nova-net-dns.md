@@ -2,11 +2,12 @@
 
 Looks up DNS records like `dig` or `nslookup`, compares several resolvers, and says what the answers mean.
 
-> **Available since 1.0.0-alpha.21.**
-
 ---
 
 ## 1. Overview
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.21.**
 
 `nova.net_dns` answers questions such as **"are the DNS records of my domain right?"**, **"did my DNS change propagate?"**, **"why does this name not resolve?"** and **"which name does this IP have?"**. It needs no extra software and no administrator rights.
 
