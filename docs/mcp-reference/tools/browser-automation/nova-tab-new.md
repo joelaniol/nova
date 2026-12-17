@@ -65,6 +65,7 @@ By passing `claim: true`, Nova assigns the new tab's write lease directly to you
 | `claim.agentId` | `string` | No | `"default"` | — | Agent identifier for the claim. Optional — if omitted, nova.tab\_new reuses the top-level agentId when present and otherwise falls back to 'default'. Recommended: pass explicitly for non-default ownership. |
 | `claim.ttlMs` | `integer` | No | `120000` | 5000–1800000 | Lease duration in ms. Defaults to 120s. Must be between 5s and 30min; out-of-range values fail with -32602 before the tab is created. |
 | `claim.debugLabel` | `string` | No | — | — | A readable name for this tab, e.g. 'checkout' or 'old-account'. While the claim lives, every tool takes it as targetId, so parallel tabs need no hex ids. A label several tabs carry is refused with both ids. |
+| `claim.tabName` | `string` | No | — | — | **Upcoming release, not published yet.** A fixed name for the new tab, e.g. 'vinted': it works as targetId and stays after Nova restarts, updates and when the claim ends (see nova.tab\_claim tabName). A name already in use opens no tab. |
 
 **`_meta.intent` is required for certain arguments.** Passing a short reason in `_meta.intent` is always safe; a rejected call names the argument that made it required.
 
