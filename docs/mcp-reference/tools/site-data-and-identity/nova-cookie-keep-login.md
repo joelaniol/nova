@@ -29,6 +29,9 @@ Rules apply per profile: a rule set in a sandbox does not cover ordinary browser
 | `domain` | `string` | No | — | — | Site domain, e.g. 'example.com' (covers its subdomains). Default: the domain of the target's current page. |
 | `keep` | `boolean` | No | — | — | true keeps the sign-in, false stops keeping it. Omit to read the state only. |
 | `reason` | `string` | No | — | — | Short note stored with the rule, e.g. which task needs the sign-in. |
+| `keepAlive` | `boolean` | No | — | — | **Upcoming release, not published yet.** true keeps the session awake while Nova runs (implies keep=true); false stops only that, the rule stays. |
+| `keepAliveMinutes` | `integer` | No | — | 5–120 | **Upcoming release, not published yet.** Minutes between two asks; a little less than the site's idle sign-out. Default 15. Implies keepAlive=true. |
+| `keepAlivePath` | `string` | No | — | — | **Upcoming release, not published yet.** Path on the site that is asked, beginning with '/', e.g. '/account'. Default '/'. Pick a page that only reads: it is fetched again and again. Implies keepAlive=true. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
