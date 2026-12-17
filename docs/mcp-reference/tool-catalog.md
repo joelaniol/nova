@@ -768,7 +768,7 @@ Event-driven automation an agent proposes and the user approves: Nova waits for 
 | **[`nova.fastlane_get`](tools/fastlanes/nova-fastlane-get.md)** | `fastlaneId` | Shows one fastlane: whether it runs, its revisions in plain words and what it did lately. |
 | **[`nova.fastlane_set_state`](tools/fastlanes/nova-fastlane-set-state.md)** | `fastlaneId`, `state` | Pauses or resumes an approved fastlane. |
 | **[`nova.fastlane_delete`](tools/fastlanes/nova-fastlane-delete.md)** | `fastlaneId` | Deletes a fastlane; it stops reacting at once. |
-| **[`nova.fastlane_subscribe`](tools/fastlanes/nova-fastlane-subscribe.md)** | `fastlaneId` | Tells the agent session a fastlane wakes whether events wait for it. |
+| **[`nova.fastlane_subscribe`](tools/fastlanes/nova-fastlane-subscribe.md)** | `fastlaneId?`, `fastlaneIds?` *(upcoming, not published yet)* | Tells the agent session a fastlane wakes whether events wait for it. |
 | **[`nova.fastlane_claim`](tools/fastlanes/nova-fastlane-claim.md)** | `deliveryId?`, `interactionId?` | Takes the events of a delivery, with an epoch for the acknowledgement. |
 | **[`nova.fastlane_ack`](tools/fastlanes/nova-fastlane-ack.md)** | `epoch`, `result`, `deliveryId?`, `interactionId?`, `summary?` | Closes a claimed delivery with the agent's result. |
 | **[`nova.fastlane_memory_get`](tools/fastlanes/nova-fastlane-memory-get.md)** | `deliveryId`, `epoch`, `keys?`, `prefix?` | Reads the notes earlier wake-ups of a fastlane kept for the next one. |
