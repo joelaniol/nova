@@ -25,7 +25,7 @@ Entries are marked `contentTrust: "agent_notes"`: an earlier wake-up wrote them,
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. |
+| `deliveryId` | `integer` | No | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. A run Nova started for a fastlane may leave it out: Nova takes the delivery the run was started for. |
 | `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane\_claim that took this delivery. |
 | `keys` | `array` of `string` | No | — | ≤ 50 items | Optional: the entries to read, by exact key. Not together with prefix. |
 | `prefix` | `string` | No | — | ≤ 128 characters | Optional: read every entry whose key starts with this (e.g. 'item:4711/'). Not together with keys. |

@@ -771,8 +771,8 @@ Event-driven automation an agent proposes and the user approves: Nova waits for 
 | **[`nova.fastlane_subscribe`](tools/fastlanes/nova-fastlane-subscribe.md)** | `fastlaneId?`, `fastlaneIds?` *(upcoming, not published yet)* | Tells the agent session a fastlane wakes whether events wait for it. |
 | **[`nova.fastlane_claim`](tools/fastlanes/nova-fastlane-claim.md)** | `deliveryId?`, `interactionId?` | Takes the events of a delivery, with an epoch for the acknowledgement. |
 | **[`nova.fastlane_ack`](tools/fastlanes/nova-fastlane-ack.md)** | `epoch`, `result`, `deliveryId?`, `interactionId?`, `summary?` | Closes a claimed delivery with the agent's result. |
-| **[`nova.fastlane_memory_get`](tools/fastlanes/nova-fastlane-memory-get.md)** | `deliveryId`, `epoch`, `keys?`, `prefix?` | Reads the notes earlier wake-ups of a fastlane kept for the next one. |
-| **[`nova.fastlane_memory_set`](tools/fastlanes/nova-fastlane-memory-set.md)** | `deliveryId`, `epoch`, `key`, `expectedVersion`, `text?`, `delete?` | Writes or deletes a note a fastlane's agent keeps for its next wake-up. |
+| **[`nova.fastlane_memory_get`](tools/fastlanes/nova-fastlane-memory-get.md)** | `epoch`, `deliveryId?`, `keys?`, `prefix?` | Reads the notes earlier wake-ups of a fastlane kept for the next one. |
+| **[`nova.fastlane_memory_set`](tools/fastlanes/nova-fastlane-memory-set.md)** | `epoch`, `key`, `expectedVersion`, `deliveryId?`, `text?`, `delete?` | Writes or deletes a note a fastlane's agent keeps for its next wake-up. |
 | **[`nova.fastlane_emit`](tools/fastlanes/nova-fastlane-emit.md)** | `channel`, `title?`, `text?`, `data?` | Raises your own event on a channel; every fastlane listening there acts on it. |
 
 ---

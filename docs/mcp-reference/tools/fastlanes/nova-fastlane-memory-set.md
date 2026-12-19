@@ -25,7 +25,7 @@ The user sees and deletes the entries in Nova's agents panel. They stay on this 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `deliveryId` | `integer` | Yes | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. |
+| `deliveryId` | `integer` | No | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. A run Nova started for a fastlane may leave it out: Nova takes the delivery the run was started for. |
 | `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane\_claim that took this delivery. |
 | `key` | `string` | Yes | — | 1–128 characters | The entry's key, one per matter, no line breaks or surrounding spaces. |
 | `text` | `string` | No | — | 1–16000 characters | The entry's whole new content. Exactly one of text and delete. |
