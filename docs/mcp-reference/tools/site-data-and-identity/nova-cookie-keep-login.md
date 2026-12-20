@@ -32,6 +32,7 @@ Rules apply per profile: a rule set in a sandbox does not cover ordinary browser
 | `keepAlive` | `boolean` | No | — | — | **Upcoming release, not published yet.** true keeps the session awake while Nova runs (implies keep=true); false stops only that, the rule stays. |
 | `keepAliveMinutes` | `integer` | No | — | 5–120 | **Upcoming release, not published yet.** Minutes between two asks; a little less than the site's idle sign-out. Default 15. Implies keepAlive=true. |
 | `keepAlivePath` | `string` | No | — | — | **Upcoming release, not published yet.** Path on the site that is asked, beginning with '/', e.g. '/account'. Default '/'. Pick a page that only reads: it is fetched again and again. Implies keepAlive=true. |
+| `keepAliveSignedOutText` | `string` | No | — | ≤ 200 characters | **Upcoming release, not published yet.** Text only a signed-out answer of keepAlivePath contains, e.g. 'name="password"' (case-insensitive). Many sites answer signed out with 200 too; with it, such an answer reports lastStatus 'signed\_out' instead of 'ok'. Implies keepAlive=true. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
