@@ -14,7 +14,7 @@ Capability bundles of these tools: `browser_automation`, `form_submission`, `pag
 
 | Tool | What it does |
 | :--- | :--- |
-| **[`nova.bundle_modules`](nova-bundle-modules.md)** | Reads the modules of the page's webpack bundle and lists the GraphQL operations the page can send. |
+| **[`nova.bundle_modules`](nova-bundle-modules.md)** | Reads the modules of the page's webpack bundle, lists the GraphQL operations the page can send and (upcoming release) debugs its GraphQL endpoint: schema by introspection, validation, running a query. |
 | **[`nova.console_read`](nova-console-read.md)** | Reads recent JavaScript console log messages (log, info, warn, error) from the page. |
 | **[`nova.dom_extract`](nova-dom-extract.md)** | Extracts a bounded set of fixed, strongly-typed DOM properties and bounding geometry for all elements matching a CSS selector, without executing arbitrary JavaScript. |
 | **[`nova.eval`](nova-eval.md)** | Evaluates an arbitrary JavaScript expression in the main page world or isolated world. |

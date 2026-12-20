@@ -1,6 +1,6 @@
 # `nova.bundle_modules`
 
-> **Reads the modules of the page's webpack bundle and lists the GraphQL operations the page can send.**
+> **Reads the modules of the page's webpack bundle, lists the GraphQL operations the page can send and (upcoming release) debugs its GraphQL endpoint: schema by introspection, validation, running a query.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
@@ -11,18 +11,24 @@
 > [!NOTE]
 > **Available since 1.0.0-alpha.21.**
 
-`nova.bundle_modules` answers "which module holds this code" and "which GraphQL operations can this page send" without grepping minified bundles for module ids or operation names that change with every deploy.
+`nova.bundle_modules` answers "which module holds this code" and "which GraphQL operations can this page send" without grepping minified bundles for module ids or operation names that change with every deploy. The GraphQL actions go further and ask the page's GraphQL endpoint itself: which operations and types exist, whether a query matches them, and what the server answers.
 
 | Action | What it returns |
 | :--- | :--- |
 | `list` | Module ids with their chunk ids, size and a content hash, page by page (`offset`, `limit`). |
 | `search` | Matches of a text or a regular expression in the module sources, each with module id and surrounding code - module boundaries that [`nova.grep_resources`](../app-shell-and-ui/nova-grep-resources.md) does not have. |
 | `source` | The source of one module, paged with `charOffset` and `maxChars`. |
-| `graphql` | Each operation (query, mutation, subscription) with its variables and their types and its top-level fields. |
+| `graphql` | Each operation (query, mutation, subscription) with its variables and their types and its top-level fields. *Upcoming release, not published yet:* the endpoints the page uses or names (`endpointCandidates`), and per operation a `schemaCheck` once a schema of that endpoint was read. |
+| `graphql_schema` | *Upcoming release, not published yet.* The server's schema by introspection: root queries, mutations and subscriptions as signatures, type counts, custom scalars and directives, and `pageCheck` - which of the page's own operations fail against the schema. `typeName` shows one type with every place that uses it, `query` searches names and descriptions, `format: "sdl"` returns the schema as SDL text. |
+| `graphql_validate` | *Upcoming release, not published yet.* Checks a GraphQL `document` against the schema without sending it: unknown fields and types with suggestions, arguments, variables, fragments, deprecated use. |
+| `graphql_query` | *Upcoming release, not published yet.* Runs one query from the tab and returns `data`, `errors` with `path` and `code`, the HTTP status and timing. Mutations and subscriptions are refused. |
 
 What to know before you rely on an answer:
 
-* **Passive.** Nova reads the chunk arrays the page already holds; no module is executed and nothing is loaded. A chunk array is recognized by its structure, not by its name.
+* **Passive: `list`, `search`, `source`, `graphql`.** Nova reads the chunk arrays the page already holds; no module is executed and nothing is loaded. A chunk array is recognized by its structure, not by its name.
+* **The GraphQL endpoint actions send real requests** from the tab, with its cookies and under its origin, like the page's own GraphQL client. If the API wants a token the page keeps outside its cookies, pass it in `headers` (values are sent, never returned). The endpoint is taken from `endpoint`, otherwise from the one endpoint the page was seen calling or naming; with several or none, the answer lists `endpointCandidates` and sends nothing.
+* **A server can hide its schema.** `introspection_disabled` and `persisted_queries_only` say so; the operations the page sends (`graphql`) and running a query (`graphql_query`) still work. A server behind a query depth limit (common with a CDN in front of the API) is read type by type instead of in one query. The schema is kept for 15 minutes per tab, endpoint and headers; `refresh: true` reads it again.
+* **Writes are not sent from here.** `graphql_query` refuses a document with a mutation or subscription; send such a request deliberately with [`nova.network_replay`](../proxy-and-network/nova-network-replay.md).
 * **Module ids change with every deploy.** Find a module with `search`; the `hash` recognizes the same module content again.
 * **Not every module is listed.** Modules compiled into the webpack runtime or entry file are not in a chunk array; search that file with [`nova.grep_resources`](../app-shell-and-ui/nova-grep-resources.md).
 * **No webpack, `bundler: "unknown"`.** Vite/ESM and other bundlers load their code as separate script files: list them with [`nova.list_resources`](../app-shell-and-ui/nova-list-resources.md) and search them with `nova.grep_resources`. `graphql` still reads inline scripts and observed requests.
@@ -36,20 +42,27 @@ What to know before you rely on an answer:
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active'. Reads the top document. |
-| `action` | `string` | Yes | — | `list`, `search`, `source`, `graphql` | list \| search \| source \| graphql. |
+| `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active'. Reads the top document; the GraphQL actions send from it with its cookies. |
+| `action` | `string` | Yes | — | `list`, `search`, `source`, `graphql`, `graphql_schema`, `graphql_validate`, `graphql_query` | list \| search \| source \| graphql (passive reads) \| graphql\_schema (introspection and its views) \| graphql\_validate (check document against the schema) \| graphql\_query (run one query). |
 | `runtime` | `string` | No | — | — | source: the chunk array's global name when the same module id exists in several runtimes (answer status 'ambiguous'). |
 | `moduleId` | `string` | No | — | — | source: the module id from action='list' or 'search'. |
-| `offset` | `integer` | No | `0` | 0–1000000 | list: first module to return (nextOffset of the previous page). |
-| `limit` | `integer` | No | `100` | 1–1000 | list: modules per page. |
-| `query` | `string` | No | — | 1–500 characters | search: the text or regex to find in module sources. |
-| `match` | `string` | No | `"contains"` | `contains`, `regex` | search: contains = substring, case-insensitive; regex = JavaScript regular expression, case-sensitive, at most 200 characters. |
-| `maxResults` | `integer` | No | `50` | 1–500 | search: stop after this many matches (at most 3 per module). |
+| `offset` | `integer` | No | `0` | 0–1000000 | list: first module to return (nextOffset of the previous page). graphql\_schema: first entry of the type list (typesNextOffset of the previous page). |
+| `limit` | `integer` | No | `100` | 1–1000 | list: modules per page. graphql\_schema: types per page of the type list. |
+| `query` | `string` | No | — | 1–500 characters | search: the text or regex to find in module sources. graphql\_schema: search the schema's type, field, argument, input field and enum value names and descriptions (name hits first). Not the GraphQL text - that goes in document. |
+| `match` | `string` | No | `"contains"` | `contains`, `regex` | search and graphql\_schema query: contains = substring, case-insensitive; regex = regular expression, case-sensitive, at most 200 characters. |
+| `maxResults` | `integer` | No | `50` | 1–500 | search: stop after this many matches (at most 3 per module). graphql\_schema query: at most this many schema hits. |
 | `contextChars` | `integer` | No | `80` | 0–500 | search: characters of source shown before and after each match. |
-| `charOffset` | `integer` | No | `0` | ≥ 0 | source: first character to return (nextCharOffset of the previous read). |
-| `maxChars` | `integer` | No | `20000` | 100–200000 | source: characters to return. |
-| `operation` | `string` | No | — | — | graphql: keep only operations whose name contains this text (case-insensitive). |
-| `timeoutMs` | `integer` | No | `5000` | 500–20000 | Time budget inside the page; a read that runs out says timedOut. |
+| `charOffset` | `integer` | No | `0` | ≥ 0 | source: first character to return (nextCharOffset of the previous read). graphql\_schema format='sdl': first character of the SDL text. |
+| `maxChars` | `integer` | No | `20000` | 100–200000 | source and graphql\_schema format='sdl': characters to return. graphql\_query: largest data answer returned as JSON; a larger one comes back as dataPreview with dataTruncated=true. |
+| `operation` | `string` | No | — | — | graphql: keep only operations whose name contains this text (case-insensitive). graphql\_validate / graphql\_query: the exact name of the operation to check or run when document holds several. |
+| `endpoint` | `string` | No | — | — | **Upcoming release, not published yet.** graphql\_schema / graphql\_validate / graphql\_query: the GraphQL endpoint, an absolute http(s) URL or a path on the page's origin such as '/graphql'. Omitted: the one endpoint the page was seen calling (network\_observed), else the one its code names (source\_literal); several or none answer endpoint\_ambiguous / endpoint\_unknown with endpointCandidates. |
+| `headers` | `object` | No | — | — | **Upcoming release, not published yet.** graphql\_schema / graphql\_validate / graphql\_query: extra request headers, e.g. {"authorization": "Bearer ..."} when the API wants a token the page keeps outside its cookies. The tab's cookies are always sent; cookie, host, origin and referer cannot be set. At most 20. Values are sent, never returned; the schema cache keys on their hash. |
+| `typeName` | `string` | No | — | — | **Upcoming release, not published yet.** graphql\_schema: show this one type in full - fields with argument and return types, input fields, enum values, interfaces, members or implementations - and referencedBy, every place in the schema that uses it. Case-sensitive; an unknown name answers type\_not\_found with didYouMean. |
+| `format` | `string` | No | `"summary"` | `summary`, `sdl` | **Upcoming release, not published yet.** graphql\_schema: summary = root operations, type counts, type list and pageCheck; sdl = the whole schema as SDL text (built-in scalars, introspection types and spec directives left out), paged with charOffset/maxChars. |
+| `document` | `string` | No | — | ≤ 100000 characters | **Upcoming release, not published yet.** graphql\_validate / graphql\_query: the GraphQL document text (operations and fragments). graphql\_query refuses a document that holds a mutation or subscription. |
+| `variables` | `object` | No | — | — | **Upcoming release, not published yet.** graphql\_query: the variables of the operation, as a JSON object. |
+| `refresh` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** graphql\_schema / graphql\_validate: read the schema again instead of the copy Nova kept (15 min per tab, endpoint and headers). |
+| `timeoutMs` | `integer` | No | `5000` | 500–20000 | Time budget inside the page; a read that runs out says timedOut. The default is 5000 for list/search/source/graphql and 15000 for graphql\_schema/graphql\_validate/graphql\_query, where it also bounds each request. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).
@@ -114,10 +127,71 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 }
 ```
 
+### Schema of the page's endpoint (upcoming release, not published yet)
+
+```json
+{
+  "name": "nova.bundle_modules",
+  "arguments": { "targetId": "tab-1", "action": "graphql_schema" }
+}
+```
+
+```json
+{
+  "structuredContent": {
+    "ok": true,
+    "endpoint": "https://shop.example.com/graphql",
+    "endpointFrom": "network_observed",
+    "schema": { "from": "fetched", "introspectionVariant": "modern", "types": 214 },
+    "rootTypes": { "query": "Query", "mutation": "Mutation", "subscription": null },
+    "operations": {
+      "query": ["cart(id: ID!): Cart", "viewer: User", "search(term: String!, first: Int = 20): SearchConnection!"],
+      "mutation": ["addItem(cartId: ID!, item: ItemInput!): Cart"]
+    },
+    "typeCounts": { "ENUM": 31, "INPUT_OBJECT": 40, "INTERFACE": 6, "OBJECT": 120, "SCALAR": 12, "UNION": 5 },
+    "customScalars": ["DateTime", "Money"],
+    "pageCheck": {
+      "operationsFound": 18,
+      "operationsChecked": 15,
+      "notCheckable": 3,
+      "operationsWithErrors": 1,
+      "withErrors": [
+        {
+          "type": "query",
+          "name": "OldCart",
+          "errors": 1,
+          "issues": [
+            { "severity": "error", "code": "unknown_field", "message": "Field 'itemz' does not exist on type 'Cart'.", "path": "query OldCart > cart > itemz", "didYouMean": ["items"] }
+          ]
+        }
+      ],
+      "rootFieldsUsedByPage": ["query.cart", "query.viewer", "mutation.addItem"]
+    }
+  }
+}
+```
+
+### Running a query (upcoming release, not published yet)
+
+```json
+{
+  "name": "nova.bundle_modules",
+  "arguments": {
+    "targetId": "tab-1",
+    "action": "graphql_query",
+    "document": "query Cart($id: ID!) { cart(id: $id) { id items { sku } } }",
+    "variables": { "id": "c-1" }
+  }
+}
+```
+
+The answer carries `status` (`data`, `partial` or `errors`), `data`, `errors[]` with `message`, `code`, `path` and `locations`, and `request` with the HTTP status, timing and debugging response headers.
+
 ---
 
 ## 4. Related Tools
 
 * [`nova.grep_resources`](../app-shell-and-ui/nova-grep-resources.md)
 * [`nova.network_read`](nova-network-read.md)
+* [`nova.network_replay`](../proxy-and-network/nova-network-replay.md)
 * [`nova.page_state_search`](nova-page-state-search.md)
