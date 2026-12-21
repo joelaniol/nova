@@ -36,6 +36,7 @@ Queries the complete CDP network stream of a finalized recording with rich filte
 | `compareSinceMs` | `integer` | No | — | — | **Upcoming release, not published yet.** Window start (Unix ms or ISO-8601) for the compareWith recording; sinceMs/untilMs set this recording's window. |
 | `compareUntilMs` | `integer` | No | — | — | **Upcoming release, not published yet.** Window end (Unix ms or ISO-8601) for the compareWith recording. |
 | `baseline` | `array` of `string` | No | — | 1–10 items | **Upcoming release, not published yet.** Analysis: recordingIds of 1-10 earlier recordings of the same flow; this recording is held against their range (rate, error share, median duration, missing and new operations). |
+| `includeValues` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** With groupBy='site': each of sharedIdentifiers also carries its value, not only the fingerprint - to debug which id a page or a tracker handed on. Needs \_meta.intent (the values are ids, e-mail addresses and tokens of the person recorded). |
 | `operationParams` | `array` of `string` | No | — | ≤ 10 items | **Upcoming release, not published yet.** Query parameter names whose values split an operation (e.g. \['action'\] for /api?action=list vs ?action=save); used by groupBy='operation', compareWith and baseline. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
