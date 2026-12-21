@@ -22,6 +22,8 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
+| `logLimit` | `integer` | No | — | 0–200 | **Upcoming release, not published yet.** How many log lines, newest first (default 20; 0 leaves the log out). The log keeps 14 days. |
+| `logSince` | `string` | No | — | — | **Upcoming release, not published yet.** Only lines that changed after this time (ISO 8601), e.g. the newest atUtc or lastUtc of your last read. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
