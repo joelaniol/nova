@@ -330,7 +330,7 @@ Native OS notification dispatch, unread inbox management, and per-origin notific
 
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
-| **[`nova.notifications_send`](tools/notifications/nova-notifications-send.md)** | `sourceKind`, `title`, `body?`, `tag?`, `targetId?`, `sandboxId?`, `urgent?`, `iconPath?`, `imagePath?`, `actionButtonLabel?`, `reply?`, `wake?`, `checkpoint?`, `followUpOf?` | Dispatches a host-authored Windows toast notification and persists it to the Nova notification inbox. |
+| **[`nova.notifications_send`](tools/notifications/nova-notifications-send.md)** | `sourceKind`, `title`, `body?`, `tag?`, `targetId?`, `sandboxId?`, `urgent?`, `iconPath?`, `imagePath?`, `actionButtonLabel?`, `reply?`, `wake?`, `checkpoint?`, `context?` *(upcoming, not published yet)*, `followUpOf?` | Dispatches a host-authored Windows toast notification and persists it to the Nova notification inbox. |
 | **[`nova.notifications_list`](tools/notifications/nova-notifications-list.md)** | `sourceKind?`, `origin?`, `unreadOnly?`, `includeDismissed?`, `limit?`, `offset?`, `tag?`, `targetId?` | Queries the Nova notification inbox with filtering by source, website origin, and read status. |
 | **[`nova.notifications_get`](tools/notifications/nova-notifications-get.md)** | `notificationId` | Retrieves complete metadata and payload for a single notification by ID. |
 | **[`nova.notifications_unread_count`](tools/notifications/nova-notifications-unread-count.md)** | *(none)* | Returns the count of unread, non-dismissed notifications currently in the inbox. |
@@ -762,7 +762,7 @@ Event-driven automation an agent proposes and the user approves: Nova waits for 
 | :--- | :--- | :--- |
 | **[`nova.fastlane_catalog`](tools/fastlanes/nova-fastlane-catalog.md)** | *(none)* | Lists what a fastlane can react to and do: event sources with their conditions, the instances that exist, actions, defaults and limits. |
 | **[`nova.fastlane_preview`](tools/fastlanes/nova-fastlane-preview.md)** | `contract` | Checks a fastlane contract without storing it and shows what the user will be asked to approve. |
-| **[`nova.fastlane_create`](tools/fastlanes/nova-fastlane-create.md)** | `name`, `contract` | Sets up a fastlane; one that starts a run or calls the internet asks the user first. |
+| **[`nova.fastlane_create`](tools/fastlanes/nova-fastlane-create.md)** | `name?`, `contract?`, `fastlanes?` *(upcoming, not published yet)*, `group?` *(upcoming, not published yet)* | Sets up a fastlane; one that starts a run or calls the internet asks the user first. |
 | **[`nova.fastlane_update`](tools/fastlanes/nova-fastlane-update.md)** | `fastlaneId`, `contract`, `baseRevision?` | Changes a fastlane by a new revision; one that needs the user's answer waits while the running one goes on. |
 | **[`nova.fastlane_list`](tools/fastlanes/nova-fastlane-list.md)** | *(none)* | Lists the fastlanes of this Nova profile with their state. |
 | **[`nova.fastlane_get`](tools/fastlanes/nova-fastlane-get.md)** | `fastlaneId`, `logLimit?` *(upcoming, not published yet)*, `logSince?` *(upcoming, not published yet)* | Shows one fastlane: whether it runs, its revisions in plain words and what it did lately. |
