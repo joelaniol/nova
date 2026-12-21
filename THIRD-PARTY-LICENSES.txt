@@ -938,3 +938,17 @@ Source:  https://standards-oui.ieee.org/oui/oui.csv (shipped reduced to prefix a
 The assignments are published by the IEEE Registration Authority (https://standards.ieee.org/products-programs/regauth/).
 Nova ships only the two factual columns needed to name a device's manufacturer from its MAC address;
 addresses and other contact details of the assignees are not included.
+
+
+----------------------------------------------------------------------
+Public Suffix List (version 2026-12-18_13-31-53_UTC; used to group network traffic by website)
+License: Mozilla Public License 2.0
+Source:  https://publicsuffix.org/list/public_suffix_list.dat (embedded inside NovaAIWorkspace.dll as
+         Resources/Network/public_suffix_list.dat; comment lines with contributor contacts removed, rules unchanged)
+----------------------------------------------------------------------
+
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+The list is maintained by the Mozilla Foundation and its contributors (https://publicsuffix.org/).
+Nova uses the list as published and does not modify its rules; the source of the file as shipped is the
+embedded resource itself.

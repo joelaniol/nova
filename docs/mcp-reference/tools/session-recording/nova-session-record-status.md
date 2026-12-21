@@ -17,7 +17,7 @@ Returns the live state, start/expiry timestamps, tab/sandbox binding, and grante
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `recordingId` | `string` | No | — | — | Recording ID returned from session\_record\_start. Omit to list running and interrupted continuous recordings. |
+| `recordingId` | `string` | No | — | — | Recording ID returned from session\_record\_start, or a continuous recording's chainId. Omit to list running recordings and open continuous recordings. |
 | `verify` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Check the stopped recording's files and records against its seal (needs recordingId). Reads every record once: seconds for a large recording. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
