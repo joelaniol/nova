@@ -29,6 +29,14 @@ Queries the complete CDP network stream of a finalized recording with rich filte
 | `hasBody` | `boolean` | No | — | — | Filter entries with/without a captured body (request or response). |
 | `vaultMatched` | `boolean` | No | — | — | Filter entries where the redaction pipeline matched a vault fingerprint in the body. |
 | `limit` | `integer` | No | `50` | 1–1000 | Max entries returned (totalMatchCount reports the full match count). |
+| `outcome` | `string` | No | — | `finished`, `failed`, `canceled`, `blocked`, `in_flight_at_stop`, `started_before_recording`, `not_finished` | **Upcoming release, not published yet.** Only requests that ended this way; not\_finished = everything except finished. |
+| `search` | `string` | No | — | 2–200 characters | **Upcoming release, not published yet.** Analysis: follow this value through the recording (URLs, decoded parameters, headers, bodies with their JSON path): first and last sighting, endpoints, and whether it was sent on after it was received. |
+| `groupBy` | `string` | No | — | `site`, `operation` | **Upcoming release, not published yet.** Analysis: 'site' = every contacted site with what reached it (transmitted / only attempted); 'operation' = one profile per endpoint or GraphQL operation. |
+| `compareWith` | `string` | No | — | — | **Upcoming release, not published yet.** Analysis: recordingId of a second recording; the answer lists what differs between the two (filters apply to both). |
+| `compareSinceMs` | `integer` | No | — | — | **Upcoming release, not published yet.** Window start (Unix ms or ISO-8601) for the compareWith recording; sinceMs/untilMs set this recording's window. |
+| `compareUntilMs` | `integer` | No | — | — | **Upcoming release, not published yet.** Window end (Unix ms or ISO-8601) for the compareWith recording. |
+| `baseline` | `array` of `string` | No | — | 1–10 items | **Upcoming release, not published yet.** Analysis: recordingIds of 1-10 earlier recordings of the same flow; this recording is held against their range (rate, error share, median duration, missing and new operations). |
+| `operationParams` | `array` of `string` | No | — | ≤ 10 items | **Upcoming release, not published yet.** Query parameter names whose values split an operation (e.g. \['action'\] for /api?action=list vs ?action=save); used by groupBy='operation', compareWith and baseline. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

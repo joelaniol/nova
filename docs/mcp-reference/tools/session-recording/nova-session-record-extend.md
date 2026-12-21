@@ -18,7 +18,8 @@ Extends an active recording’s time-to-live (TTL) to prevent premature expirati
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | Yes | — | — | Recording ID returned from session\_record\_start. |
-| `additionalMs` | `integer` | Yes | — | 1000–259200000 | Additional time to add to the recording's expiry, in milliseconds. |
+| `additionalMs` | `integer` | No | — | 1000–259200000 | Additional time to add to the recording's expiry, in milliseconds. Exactly one of additionalMs and additionalDays. |
+| `additionalDays` | `integer` | No | — | 1–30 | **Upcoming release, not published yet.** Continuous recordings only: days to add to the end (capped at 30 days from the chain's start). |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

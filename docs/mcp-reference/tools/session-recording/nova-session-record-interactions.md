@@ -24,6 +24,8 @@ Reads the chronological interaction timeline (clicks, typing, form submits) from
 | `sinceMs` | `integer` | No | — | — | Filter timestamp \>= Unix-ms (ISO-8601 string also accepted). |
 | `untilMs` | `integer` | No | — | — | Filter timestamp \<= Unix-ms (ISO-8601 string also accepted). |
 | `limit` | `integer` | No | `200` | 1–5000 | Max events returned. |
+| `includeRequests` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Add requests\[\] to each returned interaction: the network requests near it, with evidence (inside\_action\_span, document\_of\_navigation, initiator\_script, ...) and counter-evidence. |
+| `windowMs` | `integer` | No | `2000` | 0–60000 | **Upcoming release, not published yet.** With includeRequests: how long after an interaction's end a request still counts as near it (default 2000). |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).
