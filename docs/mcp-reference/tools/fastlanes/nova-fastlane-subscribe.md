@@ -25,6 +25,7 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `fastlaneId` | `string` | No | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 | `fastlaneIds` | `array` of `string` | No | — | 1–20 items | **Upcoming release, not published yet.** Instead of fastlaneId: several fastlanes that wake this session, one waiter for all (1-20 ids from nova.fastlane\_list). Not together with fastlaneId. If your client refuses the array, send the ids as text: "fl\_a,fl\_b". |
+| `takeOver` | `boolean` | No | — | — | **Upcoming release, not published yet.** Take over fastlanes that wake another session: from an ended session of this project at once (with the events that waited), otherwise the user decides in the agents panel. Default false. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
