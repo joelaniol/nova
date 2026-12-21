@@ -24,7 +24,7 @@
 | `deliveryId` | `integer` | No | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. A run Nova started for a fastlane may leave it out: Nova takes the delivery the run was started for. |
 | `interactionId` | `string` | No | — | ≤ 64 characters | Instead of deliveryId: the interactionId of your toast question asked with nova.notifications\_send(reply, wake='session') (structuredContent.reply.interactionId). |
 | `epoch` | `integer` | Yes | — | ≥ 1 | epoch from the nova.fastlane\_claim that took this delivery. |
-| `result` | `string` | Yes | — | `done`, `failed` | 'done' (handled as approved) or 'failed' (could not handle it; say why in summary). |
+| `result` | `string` | Yes | — | `done`, `noise`, `failed` | 'done' (handled as approved), 'noise' (looked, nothing to do: the event did not need you; say what it was in summary - nova.fastlane\_get counts these per fastlane so it can be sharpened) or 'failed' (could not handle it; say why in summary). |
 | `summary` | `string` | No | — | ≤ 500 characters | Optional: what you did or why it failed, in one or two sentences for the user. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
