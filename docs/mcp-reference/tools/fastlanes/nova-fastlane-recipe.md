@@ -1,0 +1,72 @@
+# `nova.fastlane_recipe`
+
+> **Fastlane recipes: small JavaScript programs an agent writes once and keeps in Nova, for fastlanes to run without an agent.**
+
+* **Area:** [Fastlanes](README.md)
+* **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
+
+---
+
+## 1. Overview
+
+> [!NOTE]
+> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+
+A recipe holds logic a fastlane condition cannot express: parse a price and compare it with a limit, look at the page before waking anyone, decide whether an event is worth the agent's time. It is real JavaScript with `async`/`await`, and it defines top-level functions: `onEvent(event, ctx)` returns `{verdict: 'wake' | 'quiet' | 'drop', summary}`, `run(input, ctx)` does a job, `onTrouble(trouble, ctx)` repairs a trouble. `ctx.call(toolName, args)` calls a Nova tool and returns its result, or throws an Error with `.code` that the script can catch; `ctx.log(...)` and `ctx.now()` complete it.
+
+Agents look before they write: `list` shows the recipes of the agent's project, global ones and Nova's examples; `search` finds them by words of name and description; `get` reads one with its code. `save` keeps a new recipe or the next revision of one - a revision never changes afterwards, and `delete` only hides a recipe, its revisions stay readable. A recipe is seen only by sessions of the same repository unless it is saved with `visibility: 'global'`. Nova's examples are read-only; an agent copies one with `save` under its own name.
+
+`test` runs a draft (`code`) or a saved recipe against example `input`. Nothing reaches a page or a tool: each `ctx.call` is checked like a real one, recorded, and answered from `mocks`. The answer carries `status` (`completed`, `script_error`, `syntax_error`, `timeout`, `memory_limit`, `missing_entry`, `result_too_large`), the `result`, the `error` with its line, the `logs` and every call the script made.
+
+Every run is bounded: a fresh engine without access to .NET, files or the shell, one deadline for the whole run (20 s by default, at most 60) that also ends a call the script waits for, 256 MB of allocations, 50 tool calls, 50 log lines, a result of at most 16 KB. A recipe can never change fastlanes, recipes, plugins, settings or permissions, and never starts local programs.
+
+---
+
+## 2. Parameter Reference
+
+<!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
+| Parameter | Type | Required | Default | Allowed | Description |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| `action` | `string` | Yes | — | `list`, `search`, `get`, `save`, `delete`, `test` | list: what this project sees plus Nova's examples. search: by words of name and description (query). get: one recipe with its code (recipeId, optional revision). save: create (name, description, code) or revise (recipeId plus what changes). delete: hide (recipeId). test: run code or recipeId against input with mocks. |
+| `recipeId` | `string` | No | — | ≤ 64 characters | Id from list/search: 'rcp\_...' for an agent's recipe, 'example....' for one of Nova's examples (read-only). |
+| `query` | `string` | No | — | ≤ 200 characters | search: words of the name or the task, e.g. 'price below limit'. |
+| `name` | `string` | No | — | ≤ 80 characters | save: short name others find it by; unique among the recipes this project sees. |
+| `description` | `string` | No | — | ≤ 600 characters | save: what it does, for which event or site, which function it defines. |
+| `code` | `string` | No | — | ≤ 65536 characters | save/test: JavaScript defining top-level functions: async function onEvent(event, ctx) returning {verdict: 'wake'\|'quiet'\|'drop', summary} (no tools); run(input, ctx); onTrouble(trouble, ctx). In run/onTrouble ctx.call(toolName, args) returns the tool's result or throws an Error with .code. |
+| `visibility` | `string` | No | — | `project`, `global` | save, new recipe only: 'project' (default when Nova knows this session's project folder: seen only by sessions of that repository) or 'global' (seen in every project). |
+| `note` | `string` | No | — | ≤ 300 characters | save: what changed in this revision. |
+| `baseRevision` | `integer` | No | — | ≥ 1 | save: the revision your change starts from; refused with revision\_conflict when the recipe changed since. |
+| `revision` | `integer` | No | — | ≥ 1 | get/test: an older revision instead of the newest. |
+| `entry` | `string` | No | — | `onEvent`, `run`, `onTrouble` | test: which function runs (default onEvent). |
+| `input` | `any` | No | — | — | test: the first argument of the function. For onEvent the event as the fastlane's source writes it, e.g. a page watcher's new\_items: {url, newItems, items: \[{key, item}\]} with item the picked fields as JSON text. |
+| `mocks` | `object` | No | — | — | test, run/onTrouble only: a result per tool name, e.g. {"nova.read\_text": {"text": "..."}}. Each ctx.call of that tool gets the result; a list answers the calls in order, the last one repeats (wrap a list result: \[\[...\]\]). A call without a mock throws an Error with code 'not\_mocked'. |
+| `timeoutSeconds` | `integer` | No | — | 1–60 | test: deadline of the whole run, default 20. |
+
+The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
+
+Capability bundle: `fastlanes` (load it with `nova.tools_bundle(bundle='fastlanes')`).
+Tool category: `normal` (standard risk class in Nova's agent permission settings).
+<!-- /generated:parameters -->
+
+---
+
+## 3. Protocol Usage
+
+### JSON-RPC Request
+```json
+{
+  "name": "nova.fastlane_recipe",
+  "arguments": {
+    "action": "test",
+    "code": "async function onEvent(event, ctx) { const price = parseFloat(event.item.price); return price < 50 ? { verdict: 'wake', summary: 'price ' + price } : { verdict: 'drop' }; }",
+    "input": { "item": { "price": "42.00" } }
+  }
+}
+```
+
+---
+
+## 4. Related Tools
+
+* [`nova.fastlane_preview`](nova-fastlane-preview.md) - checks a fastlane contract before it is proposed.
+* [`nova.fastlane_claim`](nova-fastlane-claim.md) - shows the events a fastlane delivers, the input a recipe's `onEvent` gets.

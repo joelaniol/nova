@@ -11,7 +11,7 @@ A fastlane is an automation an agent describes once and Nova then runs on its ow
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (16 Tools)
+## Tool Inventory (17 Tools)
 
 Capability bundles of these tools: `fastlanes`.
 
@@ -28,6 +28,7 @@ Capability bundles of these tools: `fastlanes`.
 | **[`nova.fastlane_memory_get`](nova-fastlane-memory-get.md)** | Reads the notes earlier wake-ups of a fastlane kept for the next one. |
 | **[`nova.fastlane_memory_set`](nova-fastlane-memory-set.md)** | Writes or deletes a note a fastlane's agent keeps for its next wake-up. |
 | **[`nova.fastlane_preview`](nova-fastlane-preview.md)** | Checks a fastlane contract without storing it and shows what the user will be asked to approve. |
+| **[`nova.fastlane_recipe`](nova-fastlane-recipe.md)** | Fastlane recipes: small JavaScript programs an agent writes once and keeps in Nova, for fastlanes to run without an agent. |
 | **[`nova.fastlane_report_miss`](nova-fastlane-report-miss.md)** | Tells Nova that a fastlane missed an event; Nova counts it and suggests what would have caught it. |
 | **[`nova.fastlane_run_command`](nova-fastlane-run-command.md)** | Inside a fastlane run: starts one of the programs the user approved for this fastlane and waits for it. |
 | **[`nova.fastlane_set_state`](nova-fastlane-set-state.md)** | Pauses or resumes an approved fastlane. |
