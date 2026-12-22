@@ -32,7 +32,7 @@ Every run is bounded: a fresh engine without access to .NET, files or the shell,
 | `query` | `string` | No | — | ≤ 200 characters | search: words of the name or the task, e.g. 'price below limit'. |
 | `name` | `string` | No | — | ≤ 80 characters | save: short name others find it by; unique among the recipes this project sees. |
 | `description` | `string` | No | — | ≤ 600 characters | save: what it does, for which event or site, which function it defines. |
-| `code` | `string` | No | — | ≤ 65536 characters | save/test: JavaScript defining top-level functions: async function onEvent(event, ctx) returning {verdict: 'wake'\|'quiet'\|'drop', summary} (no tools); run(input, ctx); onTrouble(trouble, ctx). In run/onTrouble ctx.call(toolName, args) returns the tool's result or throws an Error with .code. |
+| `code` | `string` | No | — | ≤ 65536 characters | save/test: JavaScript defining top-level functions: async function onEvent(event, ctx) returning {verdict: 'wake'\|'quiet'\|'drop', summary} (no tools); run(input, ctx); onTrouble(trouble, ctx). In run/onTrouble ctx.call(toolName, args) returns the tool's result or throws an Error with .code; onTrouble also has ctx.submitCredentials({targetId, passwordSelector, submitSelector, usernameSelector}). |
 | `visibility` | `string` | No | — | `project`, `global` | save, new recipe only: 'project' (default when Nova knows this session's project folder: seen only by sessions of that repository) or 'global' (seen in every project). |
 | `note` | `string` | No | — | ≤ 300 characters | save: what changed in this revision. |
 | `baseRevision` | `integer` | No | — | ≥ 1 | save: the revision your change starts from; refused with revision\_conflict when the recipe changed since. |
