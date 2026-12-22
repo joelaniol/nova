@@ -44,14 +44,14 @@ What to know before you rely on an answer:
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active'. Reads the top document; the GraphQL actions send from it with its cookies. |
-| `action` | `string` | Yes | — | `list`, `search`, `source`, `graphql`, `graphql_document`, `graphql_schema`, `graphql_validate`, `graphql_query` | list \| search \| source \| graphql \| graphql\_document (passive reads) \| graphql\_schema (introspection and its views) \| graphql\_validate (check document against the schema) \| graphql\_query (run one query). |
+| `action` | `string` | Yes | — | `list`, `search`, `source`, `api`, `graphql`, `graphql_document`, `graphql_schema`, `graphql_validate`, `graphql_query` | list \| search \| source \| api \| graphql \| graphql\_document (passive reads) \| graphql\_schema (introspection and its views) \| graphql\_validate (check document against the schema) \| graphql\_query (run one query). |
 | `runtime` | `string` | No | — | — | source: the chunk array's global name when the same module id exists in several runtimes (answer status 'ambiguous'). |
 | `moduleId` | `string` | No | — | — | source: the module id from action='list' or 'search'. |
 | `offset` | `integer` | No | `0` | 0–1000000 | list: first module to return (nextOffset of the previous page). graphql\_schema: first entry of the type list (typesNextOffset of the previous page). |
 | `limit` | `integer` | No | `100` | 1–1000 | list: modules per page. graphql\_schema: types per page of the type list. |
-| `query` | `string` | No | — | 1–500 characters | search: the text or regex to find in module sources. graphql\_schema: search the schema's type, field, argument, input field and enum value names and descriptions (name hits first). Not the GraphQL text - that goes in document. |
+| `query` | `string` | No | — | 1–500 characters | search: the text or regex to find in module sources. api: keep only targets whose path, origin, action name or observed operation contains it. graphql\_schema: search the schema's type, field, argument, input field and enum value names and descriptions (name hits first). Not the GraphQL text - that goes in document. |
 | `match` | `string` | No | `"contains"` | `contains`, `regex` | search and graphql\_schema query: contains = substring, case-insensitive; regex = regular expression, case-sensitive, at most 200 characters. |
-| `maxResults` | `integer` | No | `50` | 1–500 | search: stop after this many matches (at most 3 per module). graphql\_schema query: at most this many schema hits. |
+| `maxResults` | `integer` | No | `50` | 1–500 | search: stop after this many matches (at most 3 per module). api: most targets listed in endpoints and in observedOnly each. graphql\_schema query: at most this many schema hits. |
 | `contextChars` | `integer` | No | `80` | 0–500 | search: characters of source shown before and after each match. |
 | `charOffset` | `integer` | No | `0` | ≥ 0 | source: first character to return (nextCharOffset of the previous read). graphql\_schema format='sdl': first character of the SDL text. |
 | `maxChars` | `integer` | No | `20000` | 100–200000 | source and graphql\_schema format='sdl': characters to return. graphql\_query: largest data answer returned as JSON; a larger one comes back as dataPreview with dataTruncated=true. |
@@ -65,7 +65,7 @@ What to know before you rely on an answer:
 | `document` | `string` | No | — | ≤ 100000 characters | **Upcoming release, not published yet.** graphql\_document / graphql\_validate / graphql\_query: the GraphQL document text (operations and fragments). graphql\_query refuses a document that holds a mutation or subscription. |
 | `variables` | `object` | No | — | — | **Upcoming release, not published yet.** graphql\_query: the variables of the operation, as a JSON object. |
 | `refresh` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** graphql\_schema / graphql\_validate: read the schema again instead of the copy Nova kept (15 min per tab, endpoint and headers). |
-| `timeoutMs` | `integer` | No | `5000` | 500–20000 | Time budget inside the page; a read that runs out says timedOut. The default is 5000 for list/search/source/graphql and 15000 for graphql\_schema/graphql\_validate/graphql\_query, where it also bounds each request. |
+| `timeoutMs` | `integer` | No | `5000` | 500–20000 | Time budget inside the page; a read that runs out says timedOut. The default is 5000 for list/search/source/graphql and 15000 for api (where it also bounds reading the scripts) and graphql\_schema/graphql\_validate/graphql\_query, where it also bounds each request. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).
