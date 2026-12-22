@@ -21,7 +21,7 @@ It searches breadth-first, so shallow hits come first:
 | `stores` | Data stores found below those globals - Redux-style `getState()`, an Apollo client cache, TanStack Query, Relay - read through their own read API, then searched. |
 | `localStorage`, `sessionStorage` | Keys and values; values that are JSON are parsed and searched inside. |
 
-Each hit names a readable `path` (for example `window.store -> redux state.cart.cartId`), structured `segments`, the `type`, a short `value` preview and the `store` it lies in.
+Each hit names a readable `path` (for example `window.store -> redux state.cart.cartId`), the `type`, a short `value` preview and the `store` it lies in. With `includeSegments=true` it also carries the path as structured `segments`.
 
 What to know before you rely on an answer:
 
@@ -53,6 +53,7 @@ What to know before you rely on an answer:
 | `maxStringChars` | `integer` | No | `10000` | 100–100000 | Longer texts are matched on their first maxStringChars characters only (coverage.stringsCut). |
 | `timeoutMs` | `integer` | No | `3000` | 500–20000 | Time budget of the walk inside the page; it stops itself with stopReason timeout. |
 | `redact` | `boolean` | No | `true` | — | true masks values whose path contains a secret-looking key name. false returns the values as the page holds them. |
+| `includeSegments` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Also return each hit's path as structured segments (kind global, prop, symbol, index, mapEntry, setItem, store, storage, json, embedded), for a key the readable path cannot spell unambiguously. Off by default: they repeat the path and grow with its depth. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).
@@ -93,12 +94,6 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
     "hits": [
       {
         "path": "window.store -> redux state.cart.cartId",
-        "segments": [
-          { "kind": "global", "name": "store" },
-          { "kind": "store", "store": "redux" },
-          { "kind": "prop", "name": "cart" },
-          { "kind": "prop", "name": "cartId" }
-        ],
         "type": "string",
         "value": "C-9",
         "depth": 3,
