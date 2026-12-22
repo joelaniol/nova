@@ -776,7 +776,7 @@ Event-driven automation an agent proposes and the user approves: Nova waits for 
 | **[`nova.fastlane_report_miss`](tools/fastlanes/nova-fastlane-report-miss.md)** | `fastlaneId`, `what` | Tells Nova that a fastlane missed an event; Nova counts it and suggests what would have caught it. |
 | **[`nova.fastlane_emit`](tools/fastlanes/nova-fastlane-emit.md)** | `channel`, `title?`, `text?`, `data?` | Raises your own event on a channel; every fastlane listening there acts on it. |
 | **[`nova.fastlane_run_command`](tools/fastlanes/nova-fastlane-run-command.md)** | `commandId`, `parameters?`, `timeoutSeconds?` | Inside a fastlane run: starts one of the programs the user approved for this fastlane and waits for it. |
-| **[`nova.fastlane_recipe`](tools/fastlanes/nova-fastlane-recipe.md)** | `action`, `recipeId?`, `query?`, `name?`, `description?`, `code?`, `visibility?`, `note?`, `baseRevision?`, `revision?`, `entry?`, `input?`, `mocks?`, `timeoutSeconds?` | Fastlane recipes: small JavaScript programs an agent writes once and keeps in Nova, for fastlanes to run without an agent. |
+| **[`nova.fastlane_recipe`](tools/fastlanes/nova-fastlane-recipe.md)** | `action`, `recipeId?`, `query?`, `name?`, `category?`, `description?`, `code?`, `visibility?`, `note?`, `baseRevision?`, `revision?`, `entry?`, `input?`, `mocks?`, `timeoutSeconds?` | Fastlane recipes: small JavaScript programs an agent writes once and keeps in Nova, for fastlanes to run without an agent. |
 
 ---
 
