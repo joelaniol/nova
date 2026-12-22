@@ -33,7 +33,8 @@ What to know before you rely on an answer:
 * **Module ids change with every deploy.** Find a module with `search`; the `hash` recognizes the same module content again.
 * **Not every module is listed.** Modules compiled into the webpack runtime or entry file are not in a chunk array; search that file with [`nova.grep_resources`](../app-shell-and-ui/nova-grep-resources.md).
 * **No webpack, `bundler: "unknown"`.** Vite/ESM and other bundlers load their code as separate script files: list them with [`nova.list_resources`](../app-shell-and-ui/nova-list-resources.md) and search them with `nova.grep_resources`. `graphql` still reads inline scripts and observed requests.
-* **Evidence per operation.** `parsed_document` means its text was found and parsed (variables and fields come from there); `network_observed` means Nova's network capture saw the page send it; `source_candidate` means only a keyword or a document literal was found, without variables.
+* **Evidence per operation.** `parsed_document` means its text was found and parsed (variables and fields come from there); `network_observed` means Nova's network capture saw the page send it; `source_candidate` means only a name was found, without variables. Precompiled documents (the `{kind: "Document", ...}` objects that graphql-tag build plugins and code generators put into bundles) are read as data, never run, and printed back to GraphQL text, so they count as `parsed_document`.
+* **Candidate budget.** `coverage.candidatesCut` above 0 means documents were left out; raise `maxCandidates` or `maxCandidateTotalChars` and read again before concluding an operation is missing.
 * **Persisted queries** send only a hash. They appear only when [`nova.network_read`](nova-network-read.md) was armed before the request was sent. Observed requests contribute name, type, hash and endpoint, never their variables.
 
 ---
@@ -65,6 +66,8 @@ What to know before you rely on an answer:
 | `document` | `string` | No | — | ≤ 100000 characters | **Upcoming release, not published yet.** graphql\_document / graphql\_validate / graphql\_query: the GraphQL document text (operations and fragments). graphql\_query refuses a document that holds a mutation or subscription. |
 | `variables` | `object` | No | — | — | **Upcoming release, not published yet.** graphql\_query: the variables of the operation, as a JSON object. |
 | `refresh` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** graphql\_schema / graphql\_validate: read the schema again instead of the copy Nova kept (15 min per tab, endpoint and headers). |
+| `maxCandidates` | `integer` | No | `500` | 1–5000 | **Upcoming release, not published yet.** graphql / graphql\_document / graphql\_schema: how many GraphQL documents (operations and fragments, each) the page read collects. When coverage.candidatesCut is above 0, raise it. |
+| `maxCandidateTotalChars` | `integer` | No | `2000000` | 10000–20000000 | **Upcoming release, not published yet.** graphql / graphql\_document / graphql\_schema: total characters of GraphQL text the page read collects. When coverage.candidatesCut is above 0, raise it. |
 | `timeoutMs` | `integer` | No | `5000` | 500–20000 | Time budget inside the page; a read that runs out says timedOut. The default is 5000 for list/search/source/graphql and 15000 for api (where it also bounds reading the scripts) and graphql\_schema/graphql\_validate/graphql\_query, where it also bounds each request. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
