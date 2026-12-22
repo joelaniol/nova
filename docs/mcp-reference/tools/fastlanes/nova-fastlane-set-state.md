@@ -12,7 +12,7 @@
 > [!NOTE]
 > **Available since 1.0.0-alpha.21.**
 
-Pausing is always allowed and needs no approval; events while paused are not caught up later. Resuming works only for a fastlane an agent paused: one the user paused answers `paused_by_user` and stays paused until the user resumes it. A fastlane without an approved revision answers `not_approved`.
+Pausing is always allowed and needs no approval; events while paused are not caught up later. Resuming works only for a fastlane an agent paused: one the user paused answers `paused_by_user` and stays paused until the user resumes it. One Nova paused answers `paused_for_overload` (its hourly limit reached three hours in a row) or `paused_for_refusal` (its recipe made a call that was refused); only the user resumes those too. A fastlane without an approved revision answers `not_approved`.
 
 ---
 
