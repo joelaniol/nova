@@ -21,7 +21,8 @@ If the screenshot step fails, the dump is still written and the result reports `
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
-| `mode` | `string` | No | `"full"` | `full`, `fast` | Dump depth. 'full': screenshot + DOM + MHTML + inline scripts + resources. 'fast': screenshot + DOM only (no network fetches, much faster). |
+| `mode` | `string` | No | `"full"` | `full`, `fast` | Dump depth. 'full': screenshot + page info + full DOM + MHTML + inline scripts + resource files. 'fast': screenshot + page info + resource list + DOM capped at 120,000 characters (no resource fetches, much faster). |
+| `location` | `string` | No | `"profile"` | `profile`, `snapshot_folder` | **Upcoming release, not published yet.** Where the dump folder is written. 'profile': the Dumps folder in Nova's profile. 'snapshot\_folder': the person's page snapshot folder (set under Settings \> Appearance & performance \> Page snapshot; default 'Nova Snapshots' in the download folder) - use it when the person should open the snapshot themselves. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).
