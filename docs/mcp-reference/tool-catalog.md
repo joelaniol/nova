@@ -27,7 +27,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [18. Connectors, Mail & File Transfer](#18-connectors-mail--file-transfer) (62)
 - [19. Media Intelligence & Whisper Speech-to-Text](#19-media-intelligence--whisper-speech-to-text) (24)
 - [20. Site Data, Fingerprinting & Sandboxes](#20-site-data-fingerprinting--sandboxes) (22)
-- [21. Episodic Task Memory & Guidance](#21-episodic-task-memory--guidance) (33)
+- [21. Episodic Task Memory & Guidance](#21-episodic-task-memory--guidance) (37)
 - [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (67)
 - [23. Agent-Authored Plugins](#23-agent-authored-plugins) (22)
 - [24. Fastlanes: Events, Conditions & Actions](#24-fastlanes-events-conditions--actions) (17)
@@ -624,6 +624,10 @@ Task instance tracking, guidance logs, coverage scans, surface exploration, and 
 | **[`nova.memory_note`](tools/task-memory/nova-memory-note.md)** | `content`, `memoryType?`, `domain?`, `urlPattern?` | Saves a persistent browsing memory (user preference, workflow hint, domain context). |
 | **[`nova.memory_recall`](tools/task-memory/nova-memory-recall.md)** | `domain?`, `query?`, `memoryType?`, `limit?`, `includeExpired?` | Recalls browsing memories and stored preferences for a domain or across all sites. |
 | **[`nova.memory_stats`](tools/task-memory/nova-memory-stats.md)** | `windowHours?`, `topComponents?`, `maxSkipReasons?`, `topRoutes?`, `topHosts?`, `topSelectors?`, `componentFilter?` | Reports memory engine metrics, commit rates, verification health, and outbox queues. |
+| **[`nova.notes_delete`](tools/task-memory/nova-notes-delete.md)** | `path`, `folder?` | Moves one of the user's notes, or a folder, into the notes trash. |
+| **[`nova.notes_read`](tools/task-memory/nova-notes-read.md)** | `path` | Reads one of the user's notes. |
+| **[`nova.notes_search`](tools/task-memory/nova-notes-search.md)** | `query?`, `tag?`, `folder?`, `limit?` | Finds the user's notes by title, tag or text. |
+| **[`nova.notes_write`](tools/task-memory/nova-notes-write.md)** | `path`, `content`, `tags?` | Creates or replaces one of the user's notes. |
 | **[`nova.operator_notes_delete`](tools/task-memory/nova-operator-notes-delete.md)** | `id` | Deletes an operator note by unique ID. |
 | **[`nova.operator_notes_list`](tools/task-memory/nova-operator-notes-list.md)** | `offset?`, `limit?`, `scope?`, `sandboxId?`, `sandboxRef?` | Lists all persistent operator notes with tags and sandbox scopes. |
 | **[`nova.operator_notes_query`](tools/task-memory/nova-operator-notes-query.md)** | `keywords`, `minScore?`, `limit?`, `scope?`, `sandboxId?`, `sandboxRef?` | Queries operator notes by keywords with tag-intersection and TF-IDF relevance scoring. |

@@ -8,7 +8,7 @@ Task instance tracking, guidance logs, coverage scans, and operator domain notes
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (33 Tools)
+## Tool Inventory (37 Tools)
 
 Capability bundles of these tools: `pks_learning`, `system_tools`, `task_memory`.
 
@@ -27,6 +27,10 @@ Capability bundles of these tools: `pks_learning`, `system_tools`, `task_memory`
 | **[`nova.memory_note`](nova-memory-note.md)** | Saves a persistent browsing memory (user preference, workflow hint, domain context). |
 | **[`nova.memory_recall`](nova-memory-recall.md)** | Recalls browsing memories and stored preferences for a domain or across all sites. |
 | **[`nova.memory_stats`](nova-memory-stats.md)** | Reports memory engine metrics, commit rates, verification health, and outbox queues. |
+| **[`nova.notes_delete`](nova-notes-delete.md)** | Moves one of the user's notes, or a folder, into the notes trash. |
+| **[`nova.notes_read`](nova-notes-read.md)** | Reads one of the user's notes. |
+| **[`nova.notes_search`](nova-notes-search.md)** | Finds the user's notes by title, tag or text. |
+| **[`nova.notes_write`](nova-notes-write.md)** | Creates or replaces one of the user's notes. |
 | **[`nova.operator_notes_delete`](nova-operator-notes-delete.md)** | Deletes an operator note by unique ID. |
 | **[`nova.operator_notes_list`](nova-operator-notes-list.md)** | Lists all persistent operator notes with tags and sandbox scopes. |
 | **[`nova.operator_notes_query`](nova-operator-notes-query.md)** | Queries operator notes by keywords with tag-intersection and TF-IDF relevance scoring. |
