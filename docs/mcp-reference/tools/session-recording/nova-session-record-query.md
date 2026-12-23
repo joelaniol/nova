@@ -37,6 +37,12 @@ Queries the complete CDP network stream of a finalized recording with rich filte
 | `compareUntilMs` | `integer` | No | — | — | **Upcoming release, not published yet.** Window end (Unix ms or ISO-8601) for the compareWith recording. |
 | `baseline` | `array` of `string` | No | — | 1–10 items | **Upcoming release, not published yet.** Analysis: recordingIds of 1-10 earlier recordings of the same flow; this recording is held against their range (rate, error share, median duration, missing and new operations). |
 | `includeValues` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** With groupBy='site': each of sharedIdentifiers also carries its value, not only the fingerprint - to debug which id a page or a tracker handed on. Needs \_meta.intent (the values are ids, e-mail addresses and tokens of the person recorded). |
+| `timeline` | `string` | No | — | `errors` | **Upcoming release, not published yet.** Read a store kept over days instead of one recording: 'errors' = the error timeline of site. Takes site, sandbox, days, format, kind, limit; no recordingId. |
+| `site` | `string` | No | — | — | **Upcoming release, not published yet.** timeline: the website ('example.com', or any http(s) address on it). |
+| `sandbox` | `string` | No | — | — | **Upcoming release, not published yet.** timeline: the sandbox id as nova.tabs names it; omitted or 'browser' = the normal tabs. |
+| `days` | `integer` | No | `7` | 1–182 | **Upcoming release, not published yet.** timeline: length of the period read (diff: of each of the two periods). |
+| `format` | `string` | No | `"summary"` | `summary`, `series`, `diff` | **Upcoming release, not published yet.** timeline: summary \| series \| diff. |
+| `kind` | `string` | No | — | `runtime_exception`, `unhandled_rejection`, `console_error`, `browser_message`, `http_error_response`, `transport_failure`, `cancelled`, `policy_blocked`, `graphql_error` | **Upcoming release, not published yet.** timeline: only this error kind. |
 | `operationParams` | `array` of `string` | No | — | ≤ 10 items | **Upcoming release, not published yet.** Query parameter names whose values split an operation (e.g. \['action'\] for /api?action=list vs ?action=save); used by groupBy='operation', compareWith and baseline. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
