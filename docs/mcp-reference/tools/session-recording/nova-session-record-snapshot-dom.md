@@ -18,7 +18,7 @@ Triggers a fresh encrypted DOM snapshot on an active live recording bound to a t
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | No | — | — | Recording ID returned from session\_record\_start. Mutually exclusive with tabId — provide one or the other. |
-| `tabId` | `string` | No | — | — | Browser tab ID. The active recording on that tab is used. Mutually exclusive with recordingId. |
+| `tabId` | `string` | No | — | — | Browser tab ID, or the tab's name (tab\_claim tabName) or claim debugLabel. The active recording on that tab is used. Mutually exclusive with recordingId. |
 | `selector` | `string` | No | — | — | Optional CSS selector. When omitted, captures document.activeElement (falling back to document.body). |
 | `fullPage` | `boolean` | No | `false` | — | When true, capture document.documentElement instead of a single node. |
 

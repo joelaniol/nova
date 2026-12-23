@@ -19,7 +19,7 @@ All sensitive data (passwords, auth tokens, session cookies, DPAPI vault secrets
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `tabId` | `string` | Yes | — | — | Browser tab ID from nova.tabs. The tab must be bound to a WebView. |
+| `tabId` | `string` | Yes | — | — | Browser tab ID from nova.tabs, or the tab's name (tab\_claim tabName) or claim debugLabel. The tab must be bound to a WebView. |
 | `ttlMs` | `integer` | No | — | 5000–259200000 | Recording TTL in milliseconds. Defaults to SessionRecordingDefaultTtlMs (5 min). Hard cap 72 h (259200000), e.g. 86400000 for a day. A Nova restart or update ends a running recording early. Not with continuousDays. |
 | `continuousDays` | `integer` | No | — | 1–30 | **Upcoming release, not published yet.** Continuous recording: ends after this many days (1-30; move it with session\_record\_extend additionalDays, at most 30 days from the start). Needs purpose. The user is notified at setup, on each extension, a day before the end and at the end. |
 | `purpose` | `string` | No | — | 3–300 characters | **Upcoming release, not published yet.** Required with continuousDays: what the recording is for, in one sentence the user reads in the notifications (e.g. 'Keep evidence of failed checkouts on the shop'). |
