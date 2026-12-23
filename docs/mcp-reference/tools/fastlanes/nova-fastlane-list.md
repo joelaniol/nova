@@ -19,7 +19,11 @@ Each fastlane with its state (`pending_user_approval`, `active`, `paused`, `reje
 ## 2. Parameter Reference
 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-This tool takes no parameters.
+| Parameter | Type | Required | Default | Allowed | Description |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| `query` | `string` | No | — | ≤ 200 characters | **Upcoming release, not published yet.** Words to find, e.g. 'vinted 401' or a site; any of them is enough. |
+| `state` | `string` | No | — | `pending_user_approval`, `active`, `paused`, `rejected` | **Upcoming release, not published yet.** Only fastlanes in this state. |
+| `project` | `string` | No | — | — | **Upcoming release, not published yet.** Only fastlanes of this project (the folder name of the session they wake, e.g. 'card\_manager'; case does not matter). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

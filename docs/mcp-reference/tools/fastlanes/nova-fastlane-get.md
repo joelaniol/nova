@@ -24,6 +24,8 @@
 | `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 | `logLimit` | `integer` | No | — | 0–200 | **Upcoming release, not published yet.** How many log lines, newest first (default 20; 0 leaves the log out). The log keeps 14 days. |
 | `logSince` | `string` | No | — | — | **Upcoming release, not published yet.** Only lines that changed after this time (ISO 8601), e.g. the newest atUtc or lastUtc of your last read. |
+| `diffFrom` | `integer` | No | — | ≥ 1 | **Upcoming release, not published yet.** Compare the contract of this revision (from 'revisions') with diffTo; the answer's diff has '+ ' and '- ' lines. |
+| `diffTo` | `integer` | No | — | ≥ 1 | **Upcoming release, not published yet.** The revision diffFrom is compared with; default the newest (waiting, else running). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
