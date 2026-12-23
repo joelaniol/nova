@@ -17,7 +17,11 @@ Destructively deletes finalized session recordings older than a specified day th
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `olderThanDays` | `integer` | Yes | — | 1–3650 | Required threshold in days — recordings older than this are deleted. |
+| `target` | `string` | No | `"recordings"` | `recordings`, `api_shapes` | **Upcoming release, not published yet.** recordings = whole recording folders by age; api\_shapes = the API shape store. |
+| `olderThanDays` | `integer` | No | — | 1–3650 | recordings: required, recordings older than this are deleted. api\_shapes: optional, days older than this (at most 365) are deleted. |
+| `sandbox` | `string` | No | — | — | **Upcoming release, not published yet.** api\_shapes: only this sandbox, as nova.session\_record\_status lists it ('browser' = the normal tabs, else the sandbox id). |
+| `site` | `string` | No | — | — | **Upcoming release, not published yet.** api\_shapes: only this website ('example.com', or any http(s) address on it), in every sandbox unless sandbox is given. |
+| `all` | `boolean` | No | — | — | **Upcoming release, not published yet.** api\_shapes: delete every API shape. Not combined with sandbox, site or olderThanDays. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
 

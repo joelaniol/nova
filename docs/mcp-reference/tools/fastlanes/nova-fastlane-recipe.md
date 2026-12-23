@@ -27,7 +27,7 @@ Every run is bounded: a fresh engine without access to .NET, files or the shell,
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `action` | `string` | Yes | — | `list`, `search`, `get`, `save`, `delete`, `test` | list: what this project sees plus Nova's examples and the categories there are. search: by words of name and description (query). get: one recipe with its code (recipeId, optional revision). save: create (name, description, category, code) or revise (recipeId plus what changes: also a new name or category). delete: hide (recipeId). test: run code or recipeId against input with mocks. |
+| `action` | `string` | Yes | — | `list`, `search`, `get`, `save`, `delete`, `test`, `prune` | list: what this project sees plus Nova's examples and the categories there are. search: by words of name and description (query). get: one recipe with its code (recipeId, optional revision). save: create (name, description, category, code) or revise (recipeId plus what changes: also a new name or category). delete: hide (recipeId). test: run code or recipeId against input with mocks, or with fastlaneId against that fastlane's recorded events. prune: remove old revisions (recipeId with keepNewest or revisions). |
 | `recipeId` | `string` | No | — | ≤ 64 characters | Id from list/search: 'rcp\_...' for an agent's recipe, 'example....' for one of Nova's examples (read-only). |
 | `query` | `string` | No | — | ≤ 200 characters | search: words of the name or the task, e.g. 'price below limit'. |
 | `name` | `string` | No | — | ≤ 80 characters | save: short name in words that a person and other agents understand, e.g. 'Wake only below a price'; unique among the recipes this project sees. A name that reads like an id (rcp\_..., a hash, a random suffix) is refused. |
@@ -42,6 +42,9 @@ Every run is bounded: a fresh engine without access to .NET, files or the shell,
 | `input` | `any` | No | — | — | test: the first argument of the function. For onEvent the event as the fastlane's source writes it, e.g. a page watcher's new\_items: {url, newItems, items: \[{key, item}\]} with item the picked fields as JSON text. |
 | `mocks` | `object` | No | — | — | test, run/onTrouble only: a result per tool name, e.g. {"nova.read\_text": {"text": "..."}}. Each ctx.call of that tool gets the result; a list answers the calls in order, the last one repeats (wrap a list result: \[\[...\]\]). A call without a mock throws an Error with code 'not\_mocked'. |
 | `timeoutSeconds` | `integer` | No | — | 1–60 | test: deadline of the whole run, default 20. |
+| `fastlaneId` | `string` | No | — | ≤ 64 characters | test, onEvent only: run the saved recipe (recipeId, optional revision) against the events this fastlane's filter got in the last two days (at most 25), each with what was decided then. Takes no code, input or mocks. |
+| `keepNewest` | `integer` | No | — | ≥ 1 | prune: how many of the newest revisions stay; older ones go unless a fastlane runs or waits to run them. |
+| `revisions` | `array` of `integer` | No | — | — | prune: the revision numbers to remove instead of keepNewest; protected ones stay and are listed in kept. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

@@ -17,7 +17,7 @@ Returns detailed identity, cookie jar bounds, and context metadata for a specifi
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `targetId` | `string` | Yes | — | — | Sandbox target ID from nova.tabs (e.g. 'A', 'B'). |
+| `targetId` | `string` | Yes | — | — | Sandbox target ID from nova.tabs (e.g. 'A', 'B'); with checkAuth=true a browser tab's targetId too. |
 | `checkAuth` | `boolean` | No | `false` | — | Also check now whether the sandbox is logged in on the page it shows (auth block). Reads the page, changes nothing. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
