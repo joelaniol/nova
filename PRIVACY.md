@@ -1,6 +1,6 @@
 # Privacy Policy / Datenschutzerklärung
 
-*Last updated: December 23, 2026*
+*Last updated: December 24, 2026*
 
 ---
 
@@ -152,6 +152,7 @@ Apart from the license and crash-report requests above, Nova itself contacts the
 - **Proxy check — ipify** (`api.ipify.org`). Only if you use a proxy: while it is active, Nova asks this service about every 30 seconds, and whenever you or an agent tests a proxy, which public IP address the proxy shows. The request goes through the proxy, so ipify sees the proxy's address.
 - **WebView2 runtime — Microsoft.** Only if the browser engine is missing or damaged does Nova download it from Microsoft.
 - **Favorite icons — the sites of your favorites.** For a favorite without an icon, Nova asks that favorite's own site for its icon (its start page and `/favicon.ico`): after you import bookmarks, at most once a day for favorites still without an icon, and when you choose **Refresh favicons** in the favorites panel. The request goes through your proxy, without cookies; the icon is stored on your computer. When you import from Chrome or Edge, Nova first takes the icons that browser already stored on your computer, without any request. Turn the automatic loading off with the gear in the favorites panel (**Load missing favicons**).
+- **Recording timestamps — a timestamp authority** (from version 1.0.0-alpha.23, not yet released). Only if you switch it on (an agent can ask for it; Nova shows you the request to approve): when a session recording ends, Nova sends the recording's fingerprint (a 32-byte hash, nothing of its content) to a public RFC 3161 timestamp authority — DigiCert (`timestamp.digicert.com`) unless you or an agent chose Sectigo (`timestamp.sectigo.com`) or FreeTSA (`freetsa.org`) — and stores its signed answer next to the recording, so third parties can check when the recording existed. The request goes through your proxy, without cookies. Off by default.
 
 The websites you open in Nova are contacted by the browser engine as in any browser; that traffic is not covered by this list.
 
@@ -480,6 +481,7 @@ Neben den oben beschriebenen Anfragen für Lizenz und Absturzberichte kontaktier
 - **Proxy-Prüfung — ipify** (`api.ipify.org`). Nur wenn du einen Proxy nutzt: Solange er aktiv ist, fragt Nova diesen Dienst etwa alle 30 Sekunden, und bei jedem Test durch dich oder einen Agenten, welche öffentliche IP-Adresse der Proxy zeigt. Die Anfrage läuft über den Proxy, ipify sieht also dessen Adresse.
 - **WebView2-Laufzeit — Microsoft.** Nur wenn die Browser-Engine fehlt oder beschädigt ist, lädt Nova sie von Microsoft.
 - **Favoriten-Symbole — die Websites deiner Favoriten.** Für einen Favoriten ohne Symbol fragt Nova die Website dieses Favoriten nach ihrem Symbol (Startseite und `/favicon.ico`): nach einem Lesezeichen-Import, höchstens einmal am Tag für Favoriten, die noch keins haben, und wenn du im Favoriten-Panel **Favicons erneuern** wählst. Die Anfrage läuft über deinen Proxy, ohne Cookies; das Symbol wird auf deinem Computer gespeichert. Beim Import aus Chrome oder Edge übernimmt Nova zuerst die Symbole, die dieser Browser schon auf deinem Computer gespeichert hat, ohne jede Anfrage. Das automatische Laden schaltest du über das Zahnrad im Favoriten-Panel ab (**Fehlende Favicons laden**).
+- **Zeitstempel für Aufnahmen — ein Zeitstempeldienst** (ab Version 1.0.0-alpha.23, noch nicht veröffentlicht). Nur wenn du es einschaltest (ein Agent kann darum bitten; Nova zeigt dir die Anfrage zur Freigabe): Endet eine Sitzungsaufzeichnung, sendet Nova deren Fingerabdruck (einen 32-Byte-Hash, nichts von ihrem Inhalt) an einen öffentlichen Zeitstempeldienst nach RFC 3161 — DigiCert (`timestamp.digicert.com`), sofern du oder ein Agent nicht Sectigo (`timestamp.sectigo.com`) oder FreeTSA (`freetsa.org`) gewählt hat — und legt dessen signierte Antwort neben die Aufnahme, damit Dritte prüfen können, wann es die Aufnahme gab. Die Anfrage läuft über deinen Proxy, ohne Cookies. Standardmäßig aus.
 
 Die Websites, die du in Nova öffnest, kontaktiert die Browser-Engine wie in jedem Browser; dieser Verkehr ist von dieser Liste nicht erfasst.
 
