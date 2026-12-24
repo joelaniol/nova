@@ -30,7 +30,7 @@ Capability bundles of these tools: `app_shell_recovery`, `onboarding`, `page_rea
 | **[`nova.cdp`](nova-cdp.md)** | Executes a raw Chrome DevTools Protocol (CDP) method directly on the target WebView2 instance. |
 | **[`nova.clipboard_read`](nova-clipboard-read.md)** | Reads the current plain text contents from the Windows OS system clipboard. |
 | **[`nova.clipboard_write`](nova-clipboard-write.md)** | Writes plain text to the Windows OS system clipboard. |
-| **[`nova.create_dump`](nova-create-dump.md)** | Writes a diagnostic dump of a browser tab (screenshot, DOM, page info, and in full mode MHTML and resources) to a folder on disk. |
+| **[`nova.create_dump`](nova-create-dump.md)** | Writes a diagnostic dump of a browser tab (screenshot, DOM, page info, and in full mode a picture of the whole page, MHTML, scripts, stylesheets, images and fonts) to a folder on disk. |
 | **[`nova.devtools_open`](nova-devtools-open.md)** | Opens the Chromium DevTools inspection window for a specified browser tab. |
 | **[`nova.devtools_select_panel`](nova-devtools-select-panel.md)** | Dispatches the keyboard shortcut for a DevTools panel (Console, Elements, Network, Sources, ...) in an already-open DevTools window. |
 | **[`nova.favorites_add`](nova-favorites-add.md)** | Adds a URL to the browser favorites collection with optional title and target folder. |

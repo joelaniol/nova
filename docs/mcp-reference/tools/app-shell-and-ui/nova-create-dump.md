@@ -1,6 +1,6 @@
 # `nova.create_dump`
 
-> **Writes a diagnostic dump of a browser tab (screenshot, DOM, page info, and in full mode MHTML and resources) to a folder on disk.**
+> **Writes a diagnostic dump of a browser tab (screenshot, DOM, page info, and in full mode a picture of the whole page, MHTML, scripts, stylesheets, images and fonts) to a folder on disk.**
 
 * **Core Feature Guide:** [Native Dialogs & UI Prompts](../../../core-features/native-dialogs-and-prompts/README.md)
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
@@ -9,7 +9,7 @@
 
 ## 1. Overview
 
-`nova.create_dump` captures a tab's state for offline debugging. Each call creates its own folder under `%LOCALAPPDATA%\nova-cognitive\Nova\Dumps\` (named `<UTC timestamp>_<target>_<short id>`) with an `index.html` overview and a `manifest.json` that lists every capture step and whether it succeeded. `mode: "fast"` stores only the screenshot and the DOM and skips network fetches; `mode: "full"` (the default) also stores MHTML, inline scripts and resources. Dump folders older than 180 days are removed automatically.
+`nova.create_dump` captures a tab's state for offline debugging. Each call creates its own folder under `%LOCALAPPDATA%\nova-cognitive\Nova\Dumps\` (named `<UTC timestamp>_<target>_<short id>`) with an `index.html` overview and a `manifest.json` that lists every capture step and whether it succeeded. `mode: "fast"` stores only the screenshot and the DOM and skips network fetches; `mode: "full"` (the default) also stores MHTML, inline scripts, scripts and stylesheets, images (`resources/images/`), fonts (`resources/fonts/`) and `screenshot-full.png`, a picture of the whole page including the part below the visible area. For it the page is scrolled through once and then returned to where it was, so it runs last (a very long page is cut from the top, and the manifest says how much is shown; when the page fits the window, `screenshot.png` already shows all of it). Audio and video are not stored. Dump folders older than 180 days are removed automatically.
 
 If the screenshot step fails, the dump is still written and the result reports `status: "degraded"` with a `reasonCode`.
 

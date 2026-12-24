@@ -19,7 +19,7 @@ Decodes a finalized encrypted recording to plaintext files on disk for debugging
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | Yes | — | — | Recording ID (the folder name under Recordings in Nova's profile, %LOCALAPPDATA%/nova-cognitive/Nova/Recordings). |
 | `redact` | `boolean` | No | `true` | — | true (default) masks tokens, cookies, Authorization and session/password-like values in the exported files; ids, names and messages stay readable. false exports the raw recorded values - only for your own debugging, never for a folder you hand over. |
-| `format` | `string` | No | `"jsonl"` | `jsonl`, `har` | **Upcoming release, not published yet.** 'jsonl' (default) = every stream as plaintext JSONL; 'har' = the network traffic as decoded/network.har for HAR viewers and other tools. |
+| `format` | `string` | No | `"jsonl"` | `jsonl`, `har`, `evidence` | **Upcoming release, not published yet.** 'jsonl' (default) = every stream as plaintext JSONL; 'har' = the network traffic as decoded/network.har for HAR viewers and other tools; 'evidence' = a package a third party can verify without Nova (decoded/evidence). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
