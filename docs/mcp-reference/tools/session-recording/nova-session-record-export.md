@@ -19,7 +19,12 @@ Decodes a finalized encrypted recording to plaintext files on disk for debugging
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | Yes | — | — | Recording ID (the folder name under Recordings in Nova's profile, %LOCALAPPDATA%/nova-cognitive/Nova/Recordings). |
 | `redact` | `boolean` | No | `true` | — | true (default) masks tokens, cookies, Authorization and session/password-like values in the exported files; ids, names and messages stay readable. false exports the raw recorded values - only for your own debugging, never for a folder you hand over. |
-| `format` | `string` | No | `"jsonl"` | `jsonl`, `har`, `evidence` | **Upcoming release, not published yet.** 'jsonl' (default) = every stream as plaintext JSONL; 'har' = the network traffic as decoded/network.har for HAR viewers and other tools; 'evidence' = a package a third party can verify without Nova (decoded/evidence). |
+| `format` | `string` | No | `"jsonl"` | `jsonl`, `har`, `evidence`, `websocket`, `case` | **Upcoming release, not published yet.** 'jsonl' (default) = every stream as plaintext JSONL; 'har' = the network traffic as decoded/network.har for HAR viewers and other tools; 'evidence' = a package a third party can verify without Nova (decoded/evidence); 'websocket' = the WebSocket frames as decoded/websocket-frames.jsonl; 'case' = a case file of several recordings with report (title, note, moreRecordingIds, sinceMs/untilMs). |
+| `moreRecordingIds` | `array` of `string` | No | — | ≤ 19 items | **Upcoming release, not published yet.** format='case': further recordings of the case besides recordingId. |
+| `title` | `string` | No | — | 1–120 characters | **Upcoming release, not published yet.** format='case' (required there): the case's title, also the folder name. |
+| `note` | `string` | No | — | ≤ 4000 characters | **Upcoming release, not published yet.** format='case': free text for the report (what happened, why it matters). |
+| `sinceMs` | `integer` | No | — | — | **Upcoming release, not published yet.** format='case': the timeline starts here (Unix ms or ISO-8601). |
+| `untilMs` | `integer` | No | — | — | **Upcoming release, not published yet.** format='case': the timeline ends here (Unix ms or ISO-8601). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
