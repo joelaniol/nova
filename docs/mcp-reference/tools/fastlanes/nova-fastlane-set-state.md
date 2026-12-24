@@ -24,6 +24,7 @@ Pausing is always allowed and needs no approval; events while paused are not cau
 | `fastlaneId` | `string` | Yes | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 | `state` | `string` | No | — | `paused`, `active` | 'paused' (stop reacting; events that began and ended while paused are not caught up) or 'active' (react again; a disturbance still open counts once). Not together with action. |
 | `action` | `string` | No | — | `recheck_now`, `reload_surface`, `reset_baseline` | **Upcoming release, not published yet.** Instead of state: recheck\_now, reload\_surface or reset\_baseline (see the description). |
+| `sourceId` | `string` | No | — | ≤ 40 characters | **Upcoming release, not published yet.** One source of a fastlane with sources (its key in 'sources'; nova.fastlane\_get lists them): state or action then acts on that source only. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
