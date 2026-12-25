@@ -8,7 +8,7 @@ Proxy profile management, authentication, traffic redirection, and CDP network r
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (29 Tools)
+## Tool Inventory (30 Tools)
 
 Capability bundles of these tools: `connector_ops`, `page_read_debug`, `proxy_management`.
 
@@ -42,6 +42,7 @@ Capability bundles of these tools: `connector_ops`, `page_read_debug`, `proxy_ma
 | **[`nova.proxy_switch`](nova-proxy-switch.md)** | Dynamically switches the active proxy for global tabs or a specific sandbox without restarting Nova. |
 | **[`nova.proxy_test`](nova-proxy-test.md)** | Executes an active network diagnostic probe through a proxy profile to verify connectivity and external IP. |
 | **[`nova.proxy_update`](nova-proxy-update.md)** | Updates host, port, protocol, or bypass list of an existing proxy profile. |
+| **[`nova.tab_protect`](nova-tab-protect.md)** | Write protection for one tab: click through a live page without changing anything. |
 | **[`nova.tls_inspect`](nova-tls-inspect.md)** | Inspects the TLS certificate and server configuration of one host in depth: full chain, names, purpose, validation level, protocol and cipher support, HSTS and Certificate Transparency subdomains. |
 <!-- /generated:tool-list -->
 
