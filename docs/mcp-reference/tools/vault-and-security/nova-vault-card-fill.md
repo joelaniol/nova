@@ -21,6 +21,8 @@ The answer names the roles that were filled and a `status` (`completed`, `partia
 
 ## 2. Parameter Reference
 
+**Upcoming in 1.0.0-alpha.23, not published yet:** without `approvalWaitMinutes` the dialog waits as the user set it. Up to 1.0.0-alpha.22 it waits 10 minutes.
+
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
@@ -31,7 +33,7 @@ The answer names the roles that were filled and a `status` (`completed`, `partia
 | `submit.selector` | `string` | Yes | — | — | CSS selector of the pay button (button, input type=submit, or link). |
 | `submit.frameId` | `string` | No | — | — | Frame of the button, when it sits in a frame. |
 | `submit.label` | `string` | No | — | — | The button's visible text, shown to the user in the dialog (e.g. 'Jetzt kaufen'). |
-| `approvalWaitMinutes` | `integer` | No | `10` | 1–240 | How long Nova's dialog waits for the user before it gives up, in minutes. Raise it when the user may be away. Inside run\_sequence the sequence's totalTimeoutMs (at most 30 min) still ends the wait; for a longer one call the tool directly and wait with nova.wait\_continue. |
+| `approvalWaitMinutes` | `integer` | No | — | 1–240 | How long Nova's dialog waits for the user before it gives up, in minutes. Leave it out: then it waits as the user set it (normally until answered, at most a day), else 10. Inside run\_sequence the sequence's totalTimeoutMs (at most 30 min) still ends the wait; for a longer one call the tool directly and wait with nova.wait\_continue. |
 | `agentId` | `string` | No | — | — | Optional agent identity for claim authorization at the MCP entry point. Defaults to 'default'. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
