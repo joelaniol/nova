@@ -41,7 +41,17 @@ Long files are shown up to 5,000 lines or 512 KB. Nova tells you when a file goe
 
 ---
 
-## 4. What Nova leaves out
+## 4. The terminal below
+
+While the explorer is in front, the [terminal](terminal.md) sits at its bottom instead of floating over the page. It is the same terminal with the same sessions: whatever runs in it keeps running when you change tabs.
+
+* Show or hide it with the **Terminal** button in the toolbar. The explorer remembers this for itself.
+* Drag its upper edge to change the height.
+* On a web page, the folder button in the terminal's header brings you to the project the terminal works in. Right-click it to open the folder in Windows Explorer instead.
+
+---
+
+## 5. What Nova leaves out
 
 * **Technical entries** such as `.git` or `node_modules`, and what Windows hides. A line says how many there are; click it to see them.
 * **Links to other places** are shown, but Nova does not follow them.

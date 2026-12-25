@@ -8,6 +8,8 @@ Reads the presentation state of the visible terminal dock in the Nova applicatio
 
 `nova.terminal_dock_get_state` inspects the visual state of the interactive terminal dock inside the Nova desktop window. This is purely UI chrome inspection and does not alter or inspect terminal content.
 
+From 1.0.0-alpha.23 (not published yet), `place` says where the terminal is: `floating` over the page, or `explorer` while the `nova://explorer` tab is in front and the terminal is docked at its bottom. Each place keeps its own state.
+
 * **Architecture Guide:** [Terminal Workspaces & ConPTY Integration](../../../core-features/terminal-workspaces/README.md)
 
 ---
@@ -39,7 +41,7 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
   "content": [
     {
       "type": "text",
-      "text": "Terminal dock state: expanded (enabled=True, agentControlAllowed=True)."
+      "text": "Terminal dock state: expanded (place=floating, enabled=True, agentControlAllowed=True)."
     }
   ],
   "structuredContent": {
@@ -50,6 +52,7 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
     "collapsed": false,
     "sessionCount": 1,
     "hasActiveSession": true,
+    "place": "floating",
     "agentControlAllowed": true,
     "sessionsPreservedByHidden": true
   }

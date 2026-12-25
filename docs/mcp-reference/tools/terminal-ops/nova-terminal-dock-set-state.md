@@ -65,6 +65,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 ## 4. Operational Best Practices
 
 * **Permission Gate:** Agent control must be enabled in Settings > Terminal. If disabled, the call fails with `terminal_dock_agent_control_disabled`.
+* **Place:** The state applies to the place the terminal is in now, floating over the page or docked in the explorer (from 1.0.0-alpha.23, not published yet).
 * **No Data Loss:** Hiding the dock does NOT kill user sessions.
 
 ---
