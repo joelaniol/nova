@@ -26,6 +26,7 @@ A fastlane that only notifies, wakes the calling session or calls an address on 
 | `fastlanes` | `array` of `object` | No | — | 2–10 items | **Upcoming release, not published yet.** Instead of name + contract: several fastlanes approved with one answer, each {name, contract}. |
 | `group` | `string` | No | — | ≤ 60 characters | **Upcoming release, not published yet.** With fastlanes: a label shown with each of them, e.g. 'Sales platforms'. Grants nothing. |
 | `replaces` | `array` of `string` | No | — | 1–12 items | **Upcoming release, not published yet.** With name + contract: the fastlanes this one takes over (merged into its sources). They end when it is approved, never before. |
+| `restore` | `string` | No | — | ≤ 32 characters | **Upcoming release, not published yet.** Instead of contract: the id of a deleted or merged fastlane to set up again (nova.fastlane\_list(state='deleted') lists them). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

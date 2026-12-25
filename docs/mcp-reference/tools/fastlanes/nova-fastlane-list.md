@@ -22,7 +22,7 @@ Each fastlane with its state (`pending_user_approval`, `active`, `paused`, `reje
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `query` | `string` | No | — | ≤ 200 characters | **Upcoming release, not published yet.** Words to find, e.g. 'vinted 401' or a site; any of them is enough. |
-| `state` | `string` | No | — | `pending_user_approval`, `active`, `paused`, `rejected` | **Upcoming release, not published yet.** Only fastlanes in this state. |
+| `state` | `string` | No | — | `pending_user_approval`, `active`, `paused`, `rejected`, `deleted` | **Upcoming release, not published yet.** Only fastlanes in this state; 'deleted' lists the ones deleted or merged lately, which nova.fastlane\_create(restore) brings back. |
 | `project` | `string` | No | — | — | **Upcoming release, not published yet.** Only fastlanes of this project (the folder name of the session they wake, e.g. 'card\_manager'; case does not matter). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).

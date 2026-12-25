@@ -64,6 +64,8 @@ The original file is never changed and no existing file is overwritten. Without 
 | `crop.y` | `integer` | Yes | — | ≥ 0 | Top pixel coordinate of the crop box. |
 | `crop.width` | `integer` | Yes | — | ≥ 1 | Width of the crop box in pixels. |
 | `crop.height` | `integer` | Yes | — | ≥ 1 | Height of the crop box in pixels. |
+| `annotate` | `array` of `object` | No | — | 1–20 items | **Upcoming release, not published yet.** Marks to draw on the picture, e.g. for a proof: boxes around or lines under places, with a label. Not with folder. |
+| `caption` | `string` | No | — | ≤ 500 characters | **Upcoming release, not published yet.** Text in a white band under the picture; wraps, \\n starts a new line. Not with folder. |
 | `rotate` | `integer` | No | — | `90`, `180`, `270` | Degrees clockwise. |
 | `flip` | `string` | No | — | `horizontal`, `vertical` | Mirror direction: horizontal or vertical. |
 | `resize` | `object` | No | — | — | Target size; fit needs width or height, fill and stretch need both. |
