@@ -1,6 +1,6 @@
 # Acceptable Use Policy / Nutzungsrichtlinie
 
-*Last updated: December 23, 2026*
+*Last updated: December 25, 2026*
 
 ---
 
@@ -25,7 +25,7 @@ Authorized testing requires express permission from a person or organization ent
 - Checking the TLS certificate and TLS configuration of a server (`nova.tls_inspect`) — what every server presents to every client that connects. The check covers one host per call, stays within a fixed handshake budget and does not attack the server
 - Scanning networks you run (`nova.net_scan`, from version 1.0.0-alpha.21) — your home or office network, your VPN, your own servers — to see which devices are there and which ports answer. Other networks only with the permission of whoever runs them
 - Paying with your own payment cards, or cards you are allowed to use, through an agent (`nova.vault_card_fill`, from version 1.0.0-alpha.21). You approve each fill with your Nova PIN, and the click on the pay button only when you tick it in the same dialog, which names the card, the shop and the payment provider. Whether automated purchases are allowed in a shop is decided by its terms
-  - Within a purchase budget you set in Nova's settings and switch on (from version 1.0.0-alpha.21), an agent's purchase that the remaining budget covers, in the budget's currency, goes ahead without the dialog and without your PIN. Anything the budget does not cover, and every purchase while it is off, asks you as before. Only you set and refill the budget. It is a limit Nova keeps, not a limit of your card or your bank
+  - Within a purchase budget you set in Nova's settings and switch on (from version 1.0.0-alpha.21), an agent's purchase that the remaining budget covers, in the budget's currency, goes ahead without the dialog and without your PIN. Anything the budget does not cover, and every purchase while it is off, asks you as before. Only you set and refill the budget; if you choose a monthly budget (from version 1.0.0-alpha.23), Nova sets the same amount up again at the start of each month until you change that or switch it off. It is a limit Nova keeps, not a limit of your card or your bank
 
 ### Prohibited Use
 
@@ -93,7 +93,7 @@ Autorisierte Prüfungen setzen die ausdrückliche Genehmigung einer dazu befugte
 - Prüfen des TLS-Zertifikats und der TLS-Konfiguration eines Servers (`nova.tls_inspect`) — das, was jeder Server jedem Client zeigt, der sich verbindet. Die Prüfung umfasst einen Host pro Aufruf, bleibt in einem festen Handshake-Budget und greift den Server nicht an
 - Scannen eigener Netze (`nova.net_scan`, ab Version 1.0.0-alpha.21) — Heim- oder Büronetz, eigenes VPN, eigene Server —, um zu sehen, welche Geräte dort sind und welche Ports antworten. Fremde Netze nur mit Erlaubnis dessen, der sie betreibt
 - Bezahlen mit deinen eigenen Zahlungskarten oder Karten, die du nutzen darfst, über einen Agenten (`nova.vault_card_fill`, ab Version 1.0.0-alpha.21). Du gibst jede Füllung mit deiner Nova-PIN frei und den Klick auf den Bezahlknopf nur, wenn du ihn im selben Dialog ankreuzt; der Dialog nennt Karte, Shop und Zahlungsanbieter. Ob automatisierte Käufe in einem Shop erlaubt sind, entscheiden dessen Bedingungen
-  - Innerhalb eines Einkaufsbudgets, das du in Novas Einstellungen festlegst und einschaltest (ab Version 1.0.0-alpha.21), läuft ein Kauf eines Agenten, den das verbleibende Budget in seiner Währung deckt, ohne Dialog und ohne deine PIN. Was das Budget nicht deckt, und jeder Kauf, solange es aus ist, fragt dich wie bisher. Festlegen und auffüllen kannst nur du. Es ist eine Grenze, die Nova einhält, kein Limit deiner Karte oder deiner Bank
+  - Innerhalb eines Einkaufsbudgets, das du in Novas Einstellungen festlegst und einschaltest (ab Version 1.0.0-alpha.21), läuft ein Kauf eines Agenten, den das verbleibende Budget in seiner Währung deckt, ohne Dialog und ohne deine PIN. Was das Budget nicht deckt, und jeder Kauf, solange es aus ist, fragt dich wie bisher. Festlegen und auffüllen kannst nur du; wählst du ein Monatsbudget (ab Version 1.0.0-alpha.23), stellt Nova denselben Betrag zu Beginn jedes Monats neu bereit, bis du das änderst oder abschaltest. Es ist eine Grenze, die Nova einhält, kein Limit deiner Karte oder deiner Bank
 
 ### Verbotene Nutzung
 
