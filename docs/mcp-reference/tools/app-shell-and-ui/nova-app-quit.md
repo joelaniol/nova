@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-`nova.app_quit` requests a shutdown of the Nova host application. The response is returned to the caller before the process actually exits, so a dropped connection right after this call is expected. This programmatic close skips the "Close Nova?" confirmation prompt that a human closing the window would see; it does not restore tabs on the next launch.
+`nova.app_quit` requests a shutdown of the Nova host application. The response is returned to the caller before the process actually exits, so a dropped connection right after this call is expected. Steps of other agents that are under way may finish first, for at most 30 seconds: the answer names them in `openSteps` and `maxWaitSeconds`, new calls are refused with `app.restart_pending`, and a `nova.run_rows` run stops after its current row and can be resumed. `force=true` skips the wait. This programmatic close skips the "Close Nova?" confirmation prompt that a human closing the window would see; it does not restore tabs on the next launch.
 
 ---
 
