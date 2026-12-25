@@ -3,6 +3,8 @@
 > [!NOTE]
 > Domain Notes (referred to as **Site notes** in Nova's desktop UI) allow human operators to attach persistent, site-scoped instructions, constraints, and business rules to specific web domains. Nova's **Agent Awareness Gates (AAG)** enforce these rules across all connected AI agents, preventing unauthorized actions and ensuring adherence to portal-specific protocols.
 
+**In short:** a domain note is a sticky note on a website, written for your agent. "Never delete customer records here." "Always choose the EU address." Nova shows it to every agent that works on that website, so you do not have to repeat it in each chat. You decide whether it is a hint, a warning, or something the agent must read before it may do anything there.
+
 ---
 
 ## 1. Overview & Behavioral Guardrails
@@ -46,7 +48,7 @@ You can inspect and create Domain Notes directly from the browser window:
      * **Warn the agent:** Injects a prominent warning banner into subsequent tool results on this origin.
      * **MUST read (AAG Gate):** Hard gate. Blocks all write actions (clicks, typing, navigation) on the origin until the agent explicitly acknowledges the note via MCP.
    * **Sandbox Scope:** Select **For all sandboxes** or restrict the directive to a specific profile (**Only for [sandbox]**).
-4. **Global Management:** Review and edit notes across all domains in **Settings → AI & agents → Access & rules → Site notes**.
+4. **Global Management:** Review and edit notes across all domains in **Settings → AI & agents → Access & rules → Site notes**. *Upcoming in 1.0.0-alpha.23, not published yet:* the notes of all websites are in Nova's explorer (folder button in the toolbar) under **Domain Notes**; the settings link there.
 
 ---
 

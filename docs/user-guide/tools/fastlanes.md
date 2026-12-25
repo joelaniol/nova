@@ -53,6 +53,16 @@ Open the agents panel to see your fastlanes, what they did lately and their stat
 * The **Emergency stop** halts all automations. See [Emergency stop](../../getting-started/emergency-stop.md).
 * Events that happen while a fastlane is paused are not caught up later.
 
+### In the explorer
+
+> **Upcoming in 1.0.0-alpha.23, not published yet.**
+
+Open the explorer with the folder button in Nova's toolbar and choose **Fastlanes**. What needs you stands on top, then what runs, sorted by project, then what you paused. Click a fastlane to see in plain words what it does, what it watches and what happened last; its log has a tab of its own.
+
+**Fastlane recipes** below the list are the small scripts your agent wrote as filters, for example "wake me only below this price". You can read them and see which fastlanes use them.
+
+---
+
 The Settings card **Agent runs** now only holds the paths of the Claude and Codex programs.
 
 ---
@@ -60,5 +70,6 @@ The Settings card **Agent runs** now only holds the paths of the Claude and Code
 ## Related Documentation
 
 * [Fastlanes (technical)](../../core-features/fastlanes/README.md)
+* [Notes](notes.md)
 * [Tools Overview](README.md)
 * [Network Diagnostics & Discovery](network-and-diagnostics.md)
