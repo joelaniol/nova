@@ -48,7 +48,7 @@ When uploading documents, passing `previewPdf: true` renders page 1 of each atta
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
-| `filePaths` | `array` of `string` | No | — | ≥ 1 items | Preferred array of absolute local file paths to upload in one call. Use this even for new single-file callers. |
+| `filePaths` | `array` of `string` | No | — | ≥ 1 items | Preferred array of absolute local file paths to upload in one call. Use this even for new single-file callers. An entry 'testimage:WIDTHxHEIGHT.png' (or .jpg) is a test picture Nova makes, up to 6000 pixels per side. |
 | `filePath` | `string` | No | — | — | Legacy alias for a single absolute local file path. Prefer filePaths for new callers. If both filePaths and filePath are provided, filePaths must contain exactly one matching entry. |
 | `selector` | `string` | No | `"input[type=file]"` | — | CSS selector for the file input. Default: auto-detect first input\[type=file\]. |
 | `frameId` | `string` | No | — | — | Optional frame ID (from perceive frames\[\]). When set, the selector is resolved inside that iframe's isolated world and the file is set on the element there. Omit for top-document uploads. A frame of another site (perceive opaqueFrames\[\].frameId) works too, unless the user turned off 'Let agents click and type in embedded content from other websites' (on by default); then the call is refused with reasonCode frame.cross\_origin\_interaction\_off. |
@@ -73,6 +73,7 @@ When uploading documents, passing `previewPdf: true` renders page 1 of each atta
 | `expect.count` | `integer` | No | — | 0–500 | With selector (then required): total previews the page should show after this upload. Without selector: new pictures expected; default the number of files of this call. |
 | `expect.waitMs` | `integer` | No | `5000` | 0–30000 | Longest wait for the count. |
 | `expect.stableMs` | `integer` | No | `750` | 0–10000 | How long the count must hold still before it counts. |
+| `nextDialog` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Do not set the files now: hand them to the next file dialog this tab opens within 60 s, as Playwright's filechooser does. Then click what opens it; no native dialog appears. fileDialog in the answer of that click (or of the next call for the tab) says status set, accept\_mismatch, multiple\_not\_allowed, unsupported (showOpenFilePicker), failed or expired. Works for the page and its same-site frames; not together with selector, frameId, expect, previewPdf, observe or waitForChange. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
 
