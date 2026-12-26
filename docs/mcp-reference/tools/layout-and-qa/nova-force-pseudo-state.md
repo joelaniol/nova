@@ -22,6 +22,7 @@ The state stays on that DOM node until cleared or until a navigation replaces th
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
 | `selector` | `string` | Yes | — | — | CSS selector for the element whose state should be held. |
+| `all` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** true: every element the selector matches (at most 500), not only the first; also for clearing them again. matchedCount and forcedCount say how many. |
 | `states` | `array` of `string` | No | — | — | Pseudo-classes to force. Omit or pass an empty array to clear the element's forced state and return it to normal. An unsupported name is rejected rather than ignored, because a silently ignored state looks like a page that does not style it. |
 
 Capability bundle: `visual_evidence` (load it with `nova.tools_bundle(bundle='visual_evidence')`).

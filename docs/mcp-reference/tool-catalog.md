@@ -115,7 +115,7 @@ Inspect CSS layouts, find clipped elements, and perform accessibility audits wit
 | **[`nova.measure_web_vitals`](tools/layout-and-qa/nova-measure-web-vitals.md)** | `targetId?`, `durationMs?`, `reset?` | Measures Core Web Vitals (LCP, a simplified CLS, INP, FCP, plus TTFB and load timings) for the active page, rating LCP/CLS/INP/FCP as `good`, `needs-improvement`, or `poor` for automated performance gating. |
 | **[`nova.composer_state`](tools/layout-and-qa/nova-composer-state.md)** | `targetId?`, `selector?`, `frameId?` | Reads what is currently sitting in a chat composer: its text, its attachments, and whether the send control looks ready. |
 | **[`nova.page_smoke_click`](tools/layout-and-qa/nova-page-smoke-click.md)** | `targetId?`, `runId?`, `selector?`, `includeLinks?`, `skipSelectors?`, `skipTexts?`, `maxClicks?`, `settleMs?`, `budgetMs?`, `listAll?` | Clicks every button of a page once and reports script errors, HTTP errors and buttons without effect. |
-| **[`nova.force_pseudo_state`](tools/layout-and-qa/nova-force-pseudo-state.md)** | `selector`, `targetId?`, `states?` | Forces CSS pseudo-class states (:hover, :focus, :active, :visited) on an element. |
+| **[`nova.force_pseudo_state`](tools/layout-and-qa/nova-force-pseudo-state.md)** | `selector`, `targetId?`, `all?` *(upcoming, not published yet)*, `states?` | Forces CSS pseudo-class states (:hover, :focus, :active, :visited) on an element. |
 
 ---
 
@@ -394,7 +394,7 @@ Proxy profile management, authentication, traffic redirection, and CDP network r
 
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
-| **[`nova.network_intercept_add`](tools/proxy-and-network/nova-network-intercept-add.md)** | `urlPattern`, `targetId?`, `methods?`, `action?`, `errorReason?`, `status?`, `body?`, `contentType?`, `headers?`, `requestHeaders?`, `removeRequestHeaders?`, `rewriteUrl?`, `setMethod?`, `setBody?`, `responseHeaders?`, `removeResponseHeaders?`, `setResponseStatus?`, `setResponseBody?`, `delayMs?`, `ttlMs?`, `maxHits?`, `note?` | Deposits a CDP network interception rule to mock responses, inject delays, modify headers, or fail requests. |
+| **[`nova.network_intercept_add`](tools/proxy-and-network/nova-network-intercept-add.md)** | `urlPattern`, `targetId?`, `methods?`, `action?`, `errorReason?`, `status?`, `body?`, `bodyPath?` *(upcoming, not published yet)*, `contentType?`, `headers?`, `requestHeaders?`, `removeRequestHeaders?`, `rewriteUrl?`, `setMethod?`, `setBody?`, `responseHeaders?`, `removeResponseHeaders?`, `setResponseStatus?`, `setResponseBody?`, `delayMs?`, `ttlMs?`, `maxHits?`, `note?` | Deposits a CDP network interception rule to mock responses, inject delays, modify headers, or fail requests. |
 | **[`nova.network_intercept_clear`](tools/proxy-and-network/nova-network-intercept-clear.md)** | `targetId?`, `ruleId?` | Disarms network interception rules: by rule ID, by tab ID, or globally across the entire browser. |
 | **[`nova.network_intercept_list`](tools/proxy-and-network/nova-network-intercept-list.md)** | `targetId?` | Lists currently armed network interception rules with remaining hit budgets and expiration timers. |
 | **[`nova.tab_protect`](tools/proxy-and-network/nova-tab-protect.md)** | `mode`, `targetId?`, `blockUrls?`, `maxBlocked?` | Write protection for one tab: click through a live page without changing anything. |
