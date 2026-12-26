@@ -50,7 +50,7 @@ Allows capturing a visual proof crop in the exact same round-trip. If screenshot
 | `settlementReadiness.notSelector` | `string` | No | — | 1–2048 characters | Optional CSS selector of what must be gone first (a spinner or skeleton, e.g. '.spinner, .skeleton'): readiness waits while it matches a visible element. A hidden element does not count. |
 | `settlementReadiness.textContains` | `string` | No | — | 1–2048 characters | Optional text a selector match must contain (case-insensitive) to count, for a container that exists while it still says 'Loading'. |
 | `includeScreenshot` | `boolean` | No | `false` | — | If true, attempt a screenshot after navigation. Capture failure does not change the navigation ok/status; inspect screenshotStatus, screenshotReasonCode, screenshotRetryable, and screenshotError. |
-| `screenshotMaxWidth` | `integer` | No | — | — | Max screenshot width in pixels. |
+| `screenshotMaxWidth` | `integer` | No | — | — | Max screenshot width px. Above 512 (or screenshotMaxHeight above 320) the screenshot comes inline at that size instead of as a 512 px preview plus resource link. |
 | `screenshotMaxHeight` | `integer` | No | — | — | Max screenshot height in pixels. |
 | `screenshotFormat` | `string` | No | `"png"` | `png`, `jpeg`, `auto` | Screenshot format; 'auto' picks PNG or JPEG per region. |
 | `screenshotQuality` | `integer` | No | `80` | 1–100 | JPEG quality (1-100). Only used when screenshotFormat is 'jpeg'. |

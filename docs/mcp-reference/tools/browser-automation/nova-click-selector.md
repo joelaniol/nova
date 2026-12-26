@@ -82,7 +82,7 @@ If multiple visible elements match the selector and `strict: true` is passed, No
 | `waitForNavigationTimeoutMs` | `integer` | No | `5000` | 0–30000 | Max ms to wait for navigation (0-30000). |
 | `includeScreenshot` | `boolean` | No | `false` | — | Add a screenshot after navigation. Optional sidecar: if only the capture fails (screenshotStatus/screenshotReasonCode), the click result still stands - do not repeat the click. |
 | `screenshotPolicy` | `string` | No | `"smart"` | `smart`, `always`, `on_failure`, `on_partial_or_failure`, `off` | With includeScreenshot: smart (failures always, successes sampled) \| always \| on\_failure \| on\_partial\_or\_failure \| off. |
-| `screenshotMaxWidth` | `integer` | No | — | — | Max screenshot width px. Above 512 (or screenshotMaxHeight above 320) the screenshot comes inline at that size instead of as a 512 px thumbnail plus resource link. |
+| `screenshotMaxWidth` | `integer` | No | — | — | Max screenshot width px. Above 512 (or screenshotMaxHeight above 320) the screenshot comes inline at that size instead of as a 512 px preview plus resource link. |
 | `screenshotMaxHeight` | `integer` | No | — | — | Max screenshot height px. |
 | `screenshotFormat` | `string` | No | `"png"` | `png`, `jpeg`, `auto` | png (default) \| jpeg \| auto. |
 | `screenshotQuality` | `integer` | No | `80` | 1–100 | JPEG quality 1-100. |

@@ -44,12 +44,13 @@ What to know before you rely on an answer:
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `action` | `string` | Yes | — | `snapshot`, `diff` | snapshot \| diff. |
-| `targetId` | `string` | No | `"active"` | — | snapshot: target ID from nova.tabs, or 'active'. diff: optional, must be the snapshot's target. |
+| `targetId` | `string` | No | `"active"` | — | snapshot: target ID from nova.tabs, or 'active'. diff: optional, the snapshot's target; for a snapshot of styles and layout alone also another tab to compare with. |
 | `snapshotId` | `string` | No | — | — | diff: the id from action='snapshot' or the nextSnapshotId of an earlier diff. |
-| `sources` | `array` of `string` | No | — | — | snapshot: what to capture; default all. A diff uses the snapshot's sources. |
-| `maxEntries` | `integer` | No | `10000` | 100–200000 | snapshot: entries captured over all sources; a source that hits it is incomplete. |
+| `sources` | `array` of `string` | No | — | — | snapshot: what to capture; default all client state, or styles and layout when selector is given. A diff uses the snapshot's sources. |
+| `selector` | `string` | No | — | — | **Upcoming release, not published yet.** snapshot: CSS selector of the part whose look is compared (sources styles and layout), e.g. 'main'; its matches and everything inside them. Hover and focus styles: nova.force\_pseudo\_state(all=true) before the snapshot and before the diff. |
+| `maxEntries` | `integer` | No | `10000` | 100–200000 | snapshot: entries captured over all sources; a source that hits it is incomplete. With selector: elements. |
 | `maxDepth` | `integer` | No | `12` | 1–30 | snapshot: nesting levels followed inside a store or a JSON value. |
-| `timeoutMs` | `integer` | No | `3000` | 500–20000 | snapshot: time budget of one capture inside the page; the diff's capture uses it too. |
+| `timeoutMs` | `integer` | No | `3000` | 500–20000 | snapshot: time budget of one capture inside the page; the diff's capture uses it too. Default 10000 with selector. |
 | `maxChanges` | `integer` | No | `100` | 1–1000 | diff: most changes listed; changesOmitted counts the rest. |
 | `redact` | `boolean` | No | `true` | — | diff: mask values under secret-looking keys (token, password, secret, api key, credential, session id, cookie, authorization). Cookie values are never shown. |
 
