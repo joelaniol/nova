@@ -67,6 +67,25 @@ The Settings card **Agent runs** now only holds the paths of the Claude and Code
 
 ---
 
+## 5. Keep an agent always reachable
+
+> **Upcoming in 1.0.0-alpha.23, not published yet.**
+
+A fastlane can wake an agent only while its session is open. If an agent should be there at any time, keep it always reachable:
+
+* **Ask the agent.** Type "Make yourself persistent" in its conversation. Nova confirms it with a notification, where you can undo it.
+* **Or set it yourself.** Open the agents panel, click the agent and set **Reachable** to **Always**.
+
+If its session is closed and something waits for it, Nova opens it again in its terminal, in the background, and the agent goes on in the same conversation. Nova never opens a conversation that is still open somewhere, and it opens nothing while the **Emergency stop** is on.
+
+After a long rest, every wake-up costs many tokens, because the agent reads its whole conversation again. Set **Reachable** back to **Normal** when you no longer need it.
+
+This works with Claude Code, Codex and Antigravity. Antigravity tells Nova which conversation it is only once the agent waits for its fastlanes; after that you can set it.
+
+If a session that fastlanes wake is closed and not always reachable, Nova tells you once what waits for it. From that notification you can open the session, or choose to always open it.
+
+---
+
 ## Related Documentation
 
 * [Fastlanes (technical)](../../core-features/fastlanes/README.md)

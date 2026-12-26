@@ -57,6 +57,7 @@ To prevent rogue automation from interfering with your active work, Nova provide
   * **Browser-only (Recommended):** Restricts the agent strictly to web browsing, tab navigation, and DOM interaction. Local shell commands and filesystem access through Nova's terminal dock are disabled.
   * **Filesystem Access:** Allows the agent to read and write files within designated working directories.
   * **Full Terminal Access:** Enables agent execution of CLI commands and terminal runners.
+  * **Upcoming in 1.0.0-alpha.23, not published yet:** Until you choose a mode here, a Claude Code session that is opened again keeps the access it already had. A mode you chose applies to it as well.
 * **Approval Timeout:** Configures how long Nova waits for you to respond to an interactive confirmation prompt:
   * `0` (Default): Waits indefinitely until you click **Allow** or **Deny**.
   * `5 – 3600 seconds`: Automatically denies and cancels the action if you do not respond within the designated window, preventing unattended workflows from hanging indefinitely.

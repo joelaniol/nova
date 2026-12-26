@@ -36,6 +36,15 @@
 | `exited` | The agent session has ended. |
 | `unknown` | Nova cannot check this session, for example an older connector (`relay: "legacy_unverified"`). |
 
+**Upcoming in 1.0.0-alpha.23, not published yet:** two more fields say whether an event can reach a session.
+
+| Field | Meaning |
+| :--- | :--- |
+| `reachable` | `always`: the user keeps this agent reachable at any time, so Nova opens its closed session again when something waits for it. `normal`: events wake it only while its session is open. |
+| `wakeable` | Whether an event can wake the session right now, which needs its background waiter. `null` when the session is closed. |
+
+An agent that is always reachable stays in the list after its session ended, also after a Nova restart.
+
 Nova checks each session's processes itself instead of trusting what the session reports. Sessions appear as soon as their connector talks to Nova; after a Nova restart a session shows up again with its next call.
 
 Your own session (`isCaller: true`) comes with its folder, conversation id and process details. Other sessions are only summarized: name, `work`, state, client and folder name.

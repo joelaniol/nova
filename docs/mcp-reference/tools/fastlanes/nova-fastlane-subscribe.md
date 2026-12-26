@@ -16,6 +16,13 @@ A fastlane whose contract has `delivery: {wake: 'session'}` keeps its events for
 
 The answer also carries `wait`: a background waiter the agent starts as its own command (`command` plus `args`, i.e. `NovaAIWorkspace.McpProxy.exe --wait <ticket>`). It uses no tokens while it waits and ends with exactly one JSON line on stdout: `event_available` (with `deliveryId` - call `nova.fastlane_claim`), `timeout` (start it again), `transport_error` (Nova was unreachable for a minute), `subscription_revoked`, `binding_lost` or `update_required` (call `nova.fastlane_subscribe` to learn why). The ticket only asks whether a delivery waits for this session; it grants no tool call. Each call issues a new ticket and ends an older waiter of the same session.
 
+**Upcoming in 1.0.0-alpha.23, not published yet:**
+
+* Without ids the call covers everything that wakes this session: all its fastlanes and the answers to its toast questions asked with `wake: "session"`. Status `nothing_to_wait_for` means that nothing wakes it.
+* One waiter per session is enough. It also hears a fastlane added later, and a further call does not end it: `wait.running: true` means Nova hears it already. It no longer ends with `timeout` on its own, keeps waiting while Nova is closed or restarts, and ends when there is something for the agent.
+* When the client reconnects to Nova or the conversation is opened again, its fastlanes, the events that waited and its questions come to the new session by themselves (`rebound`). `takeOver: true` moves the fastlanes of another session here.
+* `reachable: "always"` keeps the calling session reachable at any time, when the user asked for it: if the session is closed and something waits for it, Nova opens it again in its terminal. `reachable: "normal"` ends that. The user is told about both and can undo them. If Nova refuses, the answer is `status: "reachable_refused"` with `reasonCode` and `hint`, and nothing has changed.
+
 ---
 
 ## 2. Parameter Reference
@@ -24,8 +31,9 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `fastlaneId` | `string` | No | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
-| `fastlaneIds` | `array` of `string` | No | — | 1–20 items | **Upcoming release, not published yet.** Instead of fastlaneId: several fastlanes that wake this session, one waiter for all (1-20 ids from nova.fastlane\_list). Not together with fastlaneId. If your client refuses the array, send the ids as text: "fl\_a,fl\_b". |
-| `takeOver` | `boolean` | No | — | — | **Upcoming release, not published yet.** Take over fastlanes that wake another session: from an ended session of this project at once (with the events that waited), otherwise the user decides in the agents panel. Default false. |
+| `fastlaneIds` | `array` of `string` | No | — | 1–20 items | **Upcoming release, not published yet.** Instead of fastlaneId: only these fastlanes (1-20 ids from nova.fastlane\_list). Leave both out for everything that wakes this session. Not together with fastlaneId. If your client refuses the array, send the ids as text: "fl\_a,fl\_b". |
+| `takeOver` | `boolean` | No | — | — | **Upcoming release, not published yet.** With fastlaneId or fastlaneIds: take over fastlanes that wake another session - from an ended session of this project at once (with the events that waited), otherwise the user decides in the agents panel. Default false. |
+| `reachable` | `string` | No | — | `always`, `normal` | **Upcoming release, not published yet.** Only when the user asked for it: 'always' keeps this session reachable at any time (persistent) - Nova opens it again when it is closed and something waits for it; 'normal' ends that. Leave out to change nothing. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
