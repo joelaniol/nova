@@ -20,6 +20,8 @@ You do not need to install .NET: Nova ships with its own runtime. The setup inst
 
 ## 2. Download and Install
 
+**Export and sanctions.** Nova may not be downloaded or used to the extent EU or German sanctions law prohibits it. Nova is not offered to the government of Russia, to companies and organizations established in Russia, or for Crimea, Sevastopol and the Russian-occupied territories of Ukraine.
+
 1. Open [Releases](https://github.com/joelaniol/nova/releases) and download the **Windows x64 setup (.exe)** under **Assets**. It is named `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation. To compare the two, run this in PowerShell in your download folder; it prints `True` when the file matches the published checksum:
 
    ```powershell
@@ -67,6 +69,8 @@ If installation or connection fails, use [Troubleshooting](../troubleshooting/RE
 .NET musst du nicht installieren, Nova bringt seine Laufzeit selbst mit.
 
 ## Installation
+
+**Export und Sanktionen.** Nova darf nicht heruntergeladen oder genutzt werden, soweit EU- oder deutsches Sanktionsrecht das verbietet. Nova wird nicht für die Regierung Russlands, für in Russland niedergelassene Unternehmen und Organisationen sowie für die Krim, Sewastopol und die russisch besetzten Gebiete der Ukraine angeboten.
 
 1. Unter [Releases](https://github.com/joelaniol/nova/releases) das **Windows-x64-Setup (.exe)** bei **Assets** herunterladen. Es heißt `NovaAIWorkspace-x64-Setup-<version>.exe`. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation. Zum Vergleich in PowerShell im Download-Ordner ausführen; bei passender Datei erscheint `True`:
 

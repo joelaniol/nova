@@ -40,6 +40,8 @@ You need **Windows 10 / 11 (x64)** and an installed AI program such as Claude Co
 2. **Start Nova.** No key, no sign-in, no registration: every setup brings a free beta license that Nova checks offline.
 3. **[Connect your AI program](docs/getting-started/quickstart.md).** Nova detects supported AI programs. Follow **Easy setup**, click **Connect** if offered, and restart your AI program. The quickstart has a short test task; then try [your first verified task](#-your-first-verified-task).
 
+**Export and sanctions.** Nova may not be downloaded or used to the extent EU or German sanctions law prohibits it. Nova is not offered to the government of Russia, to companies and organizations established in Russia, or for Crimea, Sevastopol and the Russian-occupied territories of Ukraine.
+
 > [!NOTE]
 > **Windows SmartScreen:** early alpha builds may show **"Windows protected your PC"**. Before you continue, make sure you downloaded the installer from this repository's release page; you can compare its SHA-256 checksum with the matching `.sha256` file ([how](docs/getting-started/installation.md#2-download-and-install)). Then choose **"More info" → "Run anyway"**.
 
@@ -169,6 +171,8 @@ Du brauchst **Windows 10 / 11 (x64)** und ein installiertes KI-Programm wie Clau
 1. **[Nova herunterladen](https://github.com/joelaniol/nova/releases):** Unter **Assets** den Windows-x64-Installer `NovaAIWorkspace-x64-Setup-<version>.exe` wählen. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation.
 2. **Nova starten:** Kein Schlüssel, keine Anmeldung, keine Registrierung: Jedes Setup bringt eine kostenlose Beta-Lizenz mit, die Nova offline prüft.
 3. **[KI-Programm verbinden](docs/getting-started/quickstart.md):** Nova erkennt unterstützte KI-Programme. Folge der einfachen Einrichtung, klicke bei Bedarf **Verbinden** und starte dein KI-Programm neu.
+
+**Export und Sanktionen.** Nova darf nicht heruntergeladen oder genutzt werden, soweit EU- oder deutsches Sanktionsrecht das verbietet. Nova wird nicht für die Regierung Russlands, für in Russland niedergelassene Unternehmen und Organisationen sowie für die Krim, Sewastopol und die russisch besetzten Gebiete der Ukraine angeboten.
 
 **Windows SmartScreen:** Frühe Alpha-Versionen können **„Der Computer wurde durch Windows geschützt“** zeigen. Prüfe vorher, dass du den Installer von der Release-Seite dieses Repositorys geladen hast; seine SHA-256-Prüfsumme kannst du mit der passenden `.sha256`-Datei vergleichen ([so geht's](docs/getting-started/installation.md#installation)). Dann **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
