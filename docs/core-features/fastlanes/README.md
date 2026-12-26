@@ -19,7 +19,7 @@ flowchart LR
 
 * **Event sources:**
   * **Network monitor:** events of Nova's long-term network monitors (`nova.net_monitor_*`), for example an outage, loss, latency or a route change. Conditions: react when an event starts, when it still persists after a given time, or when it recovers.
-  * **Time:** a schedule such as `weekdays 07:30` or `every 15m` in a chosen time zone. Appointments missed while Nova was off or the PC asleep can be caught up once or skipped.
+  * **Time:** a schedule such as `weekdays 07:30` or `every 15m` in a chosen time zone, or a single time such as `once 2026-12-28 09:00`, after which the fastlane deletes itself. Appointments missed while Nova was off or the PC asleep can be caught up once or skipped.
   * **Folder:** files created, changed, deleted or renamed in a folder. Nova reads names, sizes and change times only and never opens the files.
 * **Actions without AI:** a Nova and Windows notification, or a web call (`http_callback`). The web call sends a fixed message; the agent cannot add its own text.
 * **Optional agent involvement:** Nova can wake the agent session that proposed the fastlane, or start a windowless Claude run with an approved task and the Nova tools the agent listed.
