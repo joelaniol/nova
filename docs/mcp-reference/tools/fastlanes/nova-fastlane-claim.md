@@ -23,6 +23,7 @@ Only the session the running, approved contract binds may claim; the binding is 
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `deliveryId` | `integer` | No | — | ≥ 1 | Delivery id from nova.fastlane\_subscribe (invitation.deliveryId) or nova.fastlane\_claim. A run Nova started for a fastlane may leave it out: Nova takes the delivery the run was started for. |
 | `interactionId` | `string` | No | — | ≤ 64 characters | Instead of deliveryId: the interactionId of your toast question asked with nova.notifications\_send(reply, wake='session') (structuredContent.reply.interactionId). |
+| `include` | `array` of `string` | No | — | ≤ 4 items | **Upcoming release, not published yet.** Only with deliveryId: exactly these standing parts, e.g. \['briefing'\]; events, epoch and times always come. Leave out 'briefing' only while you still have it in front of you: it holds the user's rules. Without include: all of them, the confirmation only when it is new to your session. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
