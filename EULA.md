@@ -1,11 +1,11 @@
 # End User License Agreement / Endnutzer-Lizenzvereinbarung
 
-*Version 1.4-alpha · Revision: November 29, 2026 / Stand: 29. November 2026*
+*Version 1.5-alpha · Revision: December 26, 2026 / Stand: 26. Dezember 2026*
 
 > [!IMPORTANT]
-> **Current revision, shipped from setup 1.0.0-alpha.21.** Setups 1.0.0-alpha.20 and earlier show revision 1.3-alpha. This revision is shown and accepted in the setup wizard from the version that ships it. An update installed silently by Nova's built-in updater is not an acceptance of it, and it does not retrospectively change contracts concluded earlier; the validly agreed version governs. This is a working revision without completed legal review.
+> **Upcoming revision, planned for setup 1.0.0-alpha.23, not published yet.** Setups 1.0.0-alpha.21 and 1.0.0-alpha.22 show revision 1.4-alpha, setup 1.0.0-alpha.20 shows revision 1.3-alpha. New in 1.5-alpha: section 6 excludes use for the Russian state and its war. This revision is shown and accepted in the setup wizard from the version that ships it. An update installed silently by Nova's built-in updater is not an acceptance of it, and it does not retrospectively change contracts concluded earlier; the validly agreed version governs. This is a working revision without completed legal review.
 >
-> **Aktuelle Fassung, ausgeliefert ab Setup 1.0.0-alpha.21.** Setups bis einschließlich 1.0.0-alpha.20 zeigen Fassung 1.3-alpha. Diese Fassung wird ab der ausliefernden Version im Setup-Assistenten angezeigt und angenommen. Ein vom eingebauten Updater still installiertes Update ist keine Annahme, und früher geschlossene Verträge ändert sie nicht rückwirkend; maßgeblich ist die wirksam vereinbarte Fassung. Es handelt sich um eine Arbeitsfassung ohne abgeschlossene anwaltliche Prüfung.
+> **Kommende Fassung, vorgesehen für Setup 1.0.0-alpha.23, noch nicht veröffentlicht.** Die Setups 1.0.0-alpha.21 und 1.0.0-alpha.22 zeigen Fassung 1.4-alpha, Setup 1.0.0-alpha.20 zeigt Fassung 1.3-alpha. Neu in 1.5-alpha: Abschnitt 6 schließt die Nutzung für den russischen Staat und seinen Krieg aus. Diese Fassung wird ab der ausliefernden Version im Setup-Assistenten angezeigt und angenommen. Ein vom eingebauten Updater still installiertes Update ist keine Annahme, und früher geschlossene Verträge ändert sie nicht rückwirkend; maßgeblich ist die wirksam vereinbarte Fassung. Es handelt sich um eine Arbeitsfassung ohne abgeschlossene anwaltliche Prüfung.
 
 [English](#english) · [Deutsch](#deutsch) · [Contact / Kontakt](#contact)
 
@@ -28,7 +28,7 @@ An accessible text version of the contact details can be requested through the [
 
 ## English
 
-NOVA AI WORKSPACE — END USER LICENSE AGREEMENT (EULA) Version 1.4-alpha · Revision date: November 29, 2026
+NOVA AI WORKSPACE — END USER LICENSE AGREEMENT (EULA) Version 1.5-alpha · Revision date: December 26, 2026
 
 ### 1. PARTIES AND SCOPE
 
@@ -73,6 +73,12 @@ The Acceptable Use Policy explains these restrictions. Its publication or subseq
 The tools for reading, intercepting, modifying and replaying network traffic are additionally subject to the following: the User applies them to third-party services only to the extent their operator has authorized it. It is in particular prohibited to use them to bypass payment, licensing, quotas, client-side validation, consent dialogs or security mechanisms of a third-party service, or to replay recorded requests without authorization; the technical ability to reuse an existing session is not authorization from the service. Where the User thereby records personal data of third parties, the User is responsible for handling it lawfully; which data Nova AI Workspace itself processes is set out in the privacy notice.
 
 The network scanner is additionally subject to the following: the User scans only networks and addresses the User operates or for which an authorization under paragraph 1 exists. In networks of others, such as at a workplace, in a hotel or on public Wi-Fi, this requires the authorization of the network operator. Authorizing a scan in Nova AI Workspace only confirms that the scan should run; it does not replace that authorization. It is prohibited to use the scanner to prepare unauthorized access or to disrupt third-party systems.
+
+No use for the Russian state and its war: Nova AI Workspace may not be used (a) by the government, public authorities, armed forces or intelligence services of the Russian Federation, or by companies and institutions that the Russian state majority-owns or controls, (b) by others to the extent they act on behalf of or at the direction of these bodies, (c) for projects and activities that these bodies finance or fund, or (d) to plan, conduct or support Russia's war of aggression against Ukraine or an armed attack by Russia on another state, including procurement, espionage, sabotage, cyberattacks and state-directed disinformation. This applies to paid, free, trial and evaluation use.
+
+Independently of this, Nova AI Workspace may not be used or passed on to the extent sanctions law of the European Union or the Federal Republic of Germany prohibits it, in particular not by or for persons and organizations to whom it may not be made available under that law.
+
+This exclusion does not depend on nationality, origin, language or place of residence. Private use unrelated to items (a) to (d) remains permitted, even if a person is employed by a state institution or receives general state benefits such as a pension, social benefits or student aid. Independent journalism, research, human rights work and humanitarian aid are not excluded solely because they concern Russia or the war.
 
 The Licensor does not guarantee that third-party sites keep their surfaces or terms unchanged. This clause does not remove the Licensor's responsibility for secure product design and the agreed core features.
 
@@ -126,7 +132,7 @@ A copy of this EULA is installed together with Nova AI Workspace. Questions and 
 
 ## Deutsch
 
-NOVA AI WORKSPACE — ENDNUTZER-LIZENZVEREINBARUNG (EULA) Version 1.4-alpha · Stand: 29. November 2026
+NOVA AI WORKSPACE — ENDNUTZER-LIZENZVEREINBARUNG (EULA) Version 1.5-alpha · Stand: 26. Dezember 2026
 
 ### 1. VERTRAGSPARTNER UND GELTUNG
 
@@ -171,6 +177,12 @@ Die Nutzungsrichtlinie erläutert diese Grenzen. Ihre Veröffentlichung oder sp�
 Für die Werkzeuge zum Mitlesen, Abfangen, Verändern und erneuten Senden von Netzwerkverkehr gilt zusätzlich: Der Nutzer setzt sie gegen fremde Dienste nur ein, soweit deren Betreiber dies genehmigt hat. Untersagt ist insbesondere, damit Bezahlung, Lizenzierung, Kontingente, clientseitige Prüfungen, Zustimmungsdialoge oder Sicherheitsmechanismen eines fremden Dienstes zu umgehen sowie aufgezeichnete Anfragen ohne Genehmigung erneut zu senden; die technische Möglichkeit, eine bestehende Sitzung wiederzuverwenden, ersetzt keine Genehmigung des Dienstes. Zeichnet der Nutzer dabei personenbezogene Daten Dritter auf, ist er für den zulässigen Umgang damit verantwortlich; welche Daten Nova AI Workspace selbst verarbeitet, steht in der Datenschutzerklärung.
 
 Für den Netzwerk-Scanner gilt zusätzlich: Der Nutzer scannt nur Netze und Adressen, die er selbst betreibt oder für die eine Genehmigung nach Absatz 1 vorliegt. In Netzen anderer, etwa am Arbeitsplatz, in einem Hotel oder einem öffentlichen WLAN, ist dafür die Genehmigung des Netzbetreibers erforderlich. Die Freigabe in Nova AI Workspace bestätigt nur, dass der Scan ausgeführt werden soll; sie ersetzt diese Genehmigung nicht. Untersagt ist, den Scanner zur Vorbereitung eines unbefugten Zugriffs oder zur Störung fremder Systeme einzusetzen.
+
+Kein Einsatz für den russischen Staat und seinen Krieg: Nova AI Workspace darf nicht genutzt werden (a) durch die Regierung, Behörden, Streitkräfte oder Nachrichtendienste der Russischen Föderation oder durch Unternehmen und Einrichtungen, die der russische Staat mehrheitlich besitzt oder kontrolliert, (b) durch andere, soweit sie im Auftrag oder auf Weisung dieser Stellen tätig werden, (c) für Vorhaben und Tätigkeiten, die diese Stellen finanzieren oder fördern, oder (d) zur Planung, Durchführung oder Unterstützung des russischen Angriffskriegs gegen die Ukraine oder eines bewaffneten Angriffs Russlands auf einen anderen Staat, einschließlich Beschaffung, Spionage, Sabotage, Cyberangriffen und staatlich gesteuerter Desinformation. Dies gilt für bezahlte, kostenlose, Test- und Evaluierungsnutzung.
+
+Unabhängig davon darf Nova AI Workspace nicht genutzt oder weitergegeben werden, soweit Sanktionsrecht der Europäischen Union oder der Bundesrepublik Deutschland dies verbietet, insbesondere nicht durch oder für Personen und Organisationen, denen es danach nicht bereitgestellt werden darf.
+
+Dieser Ausschluss knüpft nicht an Staatsangehörigkeit, Herkunft, Sprache oder Wohnort an. Eine private Nutzung ohne Bezug zu den Buchstaben (a) bis (d) bleibt erlaubt, auch wenn jemand bei einer staatlichen Einrichtung beschäftigt ist oder allgemeine staatliche Leistungen wie Rente, Sozialleistungen oder Ausbildungsförderung erhält. Unabhängiger Journalismus, Forschung, Menschenrechtsarbeit und humanitäre Hilfe sind nicht allein deshalb ausgeschlossen, weil sie Russland oder den Krieg betreffen.
 
 Der Lizenzgeber garantiert nicht, dass Drittseiten ihre Oberflächen oder Bedingungen unverändert lassen. Diese Regelung beseitigt nicht die Verantwortung des Lizenzgebers für sichere Produktgestaltung und vereinbarte Kernfunktionen.
 

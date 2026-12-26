@@ -1,6 +1,6 @@
 # Acceptable Use Policy / Nutzungsrichtlinie
 
-*Last updated: December 25, 2026*
+*Last updated: December 26, 2026*
 
 ---
 
@@ -53,6 +53,16 @@ You may **not** use Nova AI Workspace to:
 - **Recording people without a legal basis** — use screen recording to record video calls, meetings or other people shown on a page without their consent or another legal basis. Nova silences the sound while a page uses the microphone, but the picture of a call and its participants is still recorded
 - **Scanning networks without permission** — scan a network or address range you neither run nor are authorized to test, for example at your workplace without the IT department's consent, in a hotel or on public Wi-Fi, or use a scan to prepare access to systems that are not yours. Approving the scan in Nova only confirms that it should run; it is not permission from the network's operator
 - **Illegal commerce** — facilitate transactions involving illegal goods or services
+
+### Russian State and Sanctions
+
+**No use for the Russian state and its war:** Nova AI Workspace may not be used (a) by the government, public authorities, armed forces or intelligence services of the Russian Federation, or by companies and institutions that the Russian state majority-owns or controls, (b) by others to the extent they act on behalf of or at the direction of these bodies, (c) for projects and activities that these bodies finance or fund, or (d) to plan, conduct or support Russia's war of aggression against Ukraine or an armed attack by Russia on another state, including procurement, espionage, sabotage, cyberattacks and state-directed disinformation. This applies to paid, free, trial and evaluation use.
+
+Independently of this, Nova AI Workspace may not be used or passed on to the extent sanctions law of the European Union or the Federal Republic of Germany prohibits it, in particular not by or for persons and organizations to whom it may not be made available under that law.
+
+This exclusion does not depend on nationality, origin, language or place of residence. Private use unrelated to items (a) to (d) remains permitted, even if a person is employed by a state institution or receives general state benefits such as a pension, social benefits or student aid. Independent journalism, research, human rights work and humanitarian aid are not excluded solely because they concern Russia or the war.
+
+These terms are part of the [EULA](EULA.md) from revision 1.5-alpha, section 6.
 
 ### Your Responsibility
 
@@ -121,6 +131,16 @@ Du darfst Nova AI Workspace **nicht** verwenden für:
 - **Scannen fremder Netze ohne Erlaubnis** — ein Netz oder einen Adressbereich scannen, den du weder betreibst noch prüfen darfst, etwa am Arbeitsplatz ohne Zustimmung der IT, im Hotel oder in einem öffentlichen WLAN, oder einen Scan nutzen, um den Zugriff auf fremde Systeme vorzubereiten. Die Freigabe in Nova bestätigt nur, dass der Scan laufen soll; sie ist keine Erlaubnis des Netzbetreibers
 - **Aufzeichnen fremder Daten** — Erfassen von Anfrage- oder Antwortinhalten mit personenbezogenen Daten, Zugangsdaten oder Tokens anderer Personen ohne Rechtsgrundlage. Werden solche Daten erfasst, liegt es bei dir, sie aus Protokollen und Agenten-Transcripts herauszuhalten und zu löschen; Novas `redact`-Option ist dafür da
 - **Illegaler Handel** — Erleichterung von Transaktionen mit illegalen Gütern oder Dienstleistungen
+
+### Russischer Staat und Sanktionen
+
+**Kein Einsatz für den russischen Staat und seinen Krieg:** Nova AI Workspace darf nicht genutzt werden (a) durch die Regierung, Behörden, Streitkräfte oder Nachrichtendienste der Russischen Föderation oder durch Unternehmen und Einrichtungen, die der russische Staat mehrheitlich besitzt oder kontrolliert, (b) durch andere, soweit sie im Auftrag oder auf Weisung dieser Stellen tätig werden, (c) für Vorhaben und Tätigkeiten, die diese Stellen finanzieren oder fördern, oder (d) zur Planung, Durchführung oder Unterstützung des russischen Angriffskriegs gegen die Ukraine oder eines bewaffneten Angriffs Russlands auf einen anderen Staat, einschließlich Beschaffung, Spionage, Sabotage, Cyberangriffen und staatlich gesteuerter Desinformation. Dies gilt für bezahlte, kostenlose, Test- und Evaluierungsnutzung.
+
+Unabhängig davon darf Nova AI Workspace nicht genutzt oder weitergegeben werden, soweit Sanktionsrecht der Europäischen Union oder der Bundesrepublik Deutschland dies verbietet, insbesondere nicht durch oder für Personen und Organisationen, denen es danach nicht bereitgestellt werden darf.
+
+Dieser Ausschluss knüpft nicht an Staatsangehörigkeit, Herkunft, Sprache oder Wohnort an. Eine private Nutzung ohne Bezug zu den Buchstaben (a) bis (d) bleibt erlaubt, auch wenn jemand bei einer staatlichen Einrichtung beschäftigt ist oder allgemeine staatliche Leistungen wie Rente, Sozialleistungen oder Ausbildungsförderung erhält. Unabhängiger Journalismus, Forschung, Menschenrechtsarbeit und humanitäre Hilfe sind nicht allein deshalb ausgeschlossen, weil sie Russland oder den Krieg betreffen.
+
+Diese Regelung ist ab Fassung 1.5-alpha Teil der [EULA](EULA.md#deutsch), Abschnitt 6.
 
 ### Deine Verantwortung
 
