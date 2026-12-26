@@ -1,6 +1,6 @@
 # `nova.agent_sessions`
 
-> **Lists the agent sessions connected to Nova and whether each one is still working.**
+> **Lists the agent sessions connected to Nova, what each one is doing and whether it is still connected.**
 
 * **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
 
@@ -11,19 +11,34 @@
 > [!NOTE]
 > **Available since 1.0.0-alpha.21.**
 
-`nova.agent_sessions` shows which agent sessions (Claude Code, Codex and other MCP clients that connect through Nova's connector) talk to Nova, and in which state:
+`nova.agent_sessions` shows which agent sessions (Claude Code, Codex, Antigravity and other MCP clients that connect through Nova's connector) talk to Nova: the name you see for them in their client, what each one is doing, and its connection.
+
+`work.state` is what the agent itself is doing. Nova reads it from the files the agent's program keeps about itself (from 1.0.0-alpha.23):
+
+| `work.state` | Meaning |
+| :--- | :--- |
+| `working` | It is working, whether or not it uses Nova for that. |
+| `waiting_for_user` | It stands at a prompt in its own window. `waitingFor` says `question`, `approval` or `other`. |
+| `resting` | Its turn is over. `backgroundCommand: true` means a command it started in the background still runs. |
+| `stopped_by_user` | You interrupted it. Only you start it again. |
+| `silent` | Codex only: its turn is open, but it has written nothing for 10 minutes. |
+| `unknown` | The program keeps its state in a way this Nova does not know; `problem` names it. |
+
+`work` is `null` when the program says nothing Nova can read (Antigravity, until it once waited for Nova in the background) and for ended sessions. `sinceUtc` says since when the state holds.
+
+`state` is only the connection to Nova. An agent that builds for an hour without a Nova call is `idle` here and still `working` above:
 
 | State | Meaning |
 | :--- | :--- |
 | `active` | The session called Nova within the last 2 minutes. |
-| `idle` | The agent's processes are alive, but it has been quiet. |
+| `idle` | The agent's processes are alive, but it has not called Nova for a while. |
 | `disconnected` | The agent is still running, but its connection to Nova is gone. |
 | `exited` | The agent session has ended. |
 | `unknown` | Nova cannot check this session, for example an older connector (`relay: "legacy_unverified"`). |
 
 Nova checks each session's processes itself instead of trusting what the session reports. Sessions appear as soon as their connector talks to Nova; after a Nova restart a session shows up again with its next call.
 
-Your own session (`isCaller: true`) comes with its folder, conversation id and process details. Other sessions are only summarized: state, client and folder name.
+Your own session (`isCaller: true`) comes with its folder, conversation id and process details. Other sessions are only summarized: name, `work`, state, client and folder name.
 
 Every session also shows what it used:
 
@@ -34,7 +49,7 @@ Every session also shows what it used:
 | `usage.tokens` | Tokens the model processed for this session: new input, input written to the prompt cache, and output. Read from the agent's own conversation file (Claude Code, Codex). Cache reads are listed separately in `usage.cacheReadTokens`. |
 | `usage.status` | `ok`, `pending` (Nova is still reading the file), `not_supported` (this client keeps no file Nova can find, e.g. Antigravity), `no_conversation`, `transcript_not_found`. |
 
-The same numbers appear in Nova's toolbar: an agents button next to the address bar shows up while agents are connected and opens a side panel that lists them with their state, last activity, calls and tokens. Clicking a session shows its details, including the token breakdown, how it ended and the command that resumes its conversation. The panel's **Stop all** button is Nova's emergency stop. Nova keeps a history of the sessions on your PC for 30 days, also across Nova restarts; a session that was still open when Nova closed is marked as unknown rather than ended. **Clear history** at the bottom of the panel deletes it.
+The same numbers appear in Nova's toolbar: an agents button next to the address bar shows up while agents are connected and opens a side panel that lists them by name with what each one is doing, calls and tokens; agents that wait for you stand on top. Clicking a session shows its details, including the token breakdown, how it ended and the command that resumes its conversation. The panel's **Stop all** button is Nova's emergency stop. Nova keeps a history of the sessions on your PC for 30 days, also across Nova restarts; a session that was still open when Nova closed is marked as unknown rather than ended. **Clear history** at the bottom of the panel deletes it.
 
 An ended session carries `end`:
 
@@ -92,26 +107,39 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 ```json
 {
   "content": [
-    { "type": "text", "text": "2 agent session(s): 1 active, 1 idle." }
+    { "type": "text", "text": "2 agent session(s): 1 active, 1 idle; what they do: 1 resting, 1 working." }
   ],
   "structuredContent": {
     "callerSessionId": "0123456789abcdef0123456789abcdef",
     "count": 2,
     "stateCounts": { "active": 1, "idle": 1 },
+    "workCounts": { "resting": 1, "working": 1 },
     "sessions": [
       {
         "sessionId": "0123456789abcdef0123456789abcdef",
         "isCaller": true,
+        "name": "Tidy up the shop",
+        "work": {
+          "state": "working",
+          "sinceUtc": "2026-11-08T10:12:31+00:00",
+          "waitingFor": null,
+          "backgroundCommand": false,
+          "problem": null,
+          "_source": "claude_session_file",
+          "asOfUtc": "2026-11-08T10:15:00+00:00"
+        },
         "state": "active",
         "relay": "registered",
         "client": { "name": "claude-code", "version": "2.1.0" },
-        "conversation": { "id": "5d2c...", "_source": "env:CLAUDE_CODE_SESSION_ID", "_binding_generation": 1 },
+        "conversation": { "id": "5d2c...", "_source": "claude_session_file", "_binding_generation": 1 },
         "folder": { "path": "C:\\Projects\\shop", "_source": "proxy_cwd" },
         "lastSeenUtc": "2026-11-08T10:15:00+00:00"
       },
       {
         "sessionId": "fedcba9876543210fedcba9876543210",
         "isCaller": false,
+        "name": "Price check",
+        "work": { "state": "resting", "sinceUtc": "2026-11-08T09:58:20+00:00", "backgroundCommand": false, "_source": "codex_rollout" },
         "state": "idle",
         "relay": "registered",
         "client": "codex-mcp-client",
@@ -157,7 +185,8 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 
 ## 4. Operational Best Practices
 
-* **Before taking over work:** check whether the session that started it is still `active` or `idle`. Only `exited` means nobody is working on it any more; `disconnected` means the agent is still running but cannot reach Nova.
+* **Before taking over work:** look at `work.state` of the session that started it. `working` and `waiting_for_user` mean it is still on it, `resting` that its turn is over. Without `work`, only `exited` in `state` means nobody is working on it any more; `disconnected` means the agent is still running but cannot reach Nova.
+* **Before waiting for another agent:** one that is `stopped_by_user` or `waiting_for_user` does not go on before its user acts.
 * **Your own id:** `action: "get"` without `sessionId` returns your own session, including the `sessionId` other tools can refer to.
 * **`unknown` is not `exited`:** an older connector cannot be checked. Treat it as possibly still working.
 * **Your own usage:** `action: "history"` without further arguments returns your session's calls and tokens for today. Nova does not tell agents to save tokens; the numbers are there when you or the user ask for them.

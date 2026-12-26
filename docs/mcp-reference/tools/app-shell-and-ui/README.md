@@ -17,7 +17,7 @@ Capability bundles of these tools: `app_shell_recovery`, `onboarding`, `page_rea
 | Tool | What it does |
 | :--- | :--- |
 | **[`nova.agent_activity_summary`](nova-agent-activity-summary.md)** | Returns a per-agent summary of this session's MCP tool calls: call counts, tab targets, and failure reason codes. |
-| **[`nova.agent_sessions`](nova-agent-sessions.md)** | Lists the agent sessions connected to Nova and whether each one is still working. |
+| **[`nova.agent_sessions`](nova-agent-sessions.md)** | Lists the agent sessions connected to Nova, what each one is doing and whether it is still connected. |
 | **[`nova.app_info`](nova-app-info.md)** | Returns runtime environment metadata: app version, WebView2/OS runtime info, MCP endpoint, and storage paths. |
 | **[`nova.app_quit`](nova-app-quit.md)** | Gracefully terminates the Nova host application process and all child WebView2 runtimes. |
 | **[`nova.app_settings_get`](nova-app-settings-get.md)** | Reads Nova's app preferences and tells the agent which of them it may change. |

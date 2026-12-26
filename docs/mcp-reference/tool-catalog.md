@@ -660,7 +660,7 @@ WinUI window controls, native OS dialog handling, DevTools panels, setup wizard,
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
 | **[`nova.agent_activity_summary`](tools/app-shell-and-ui/nova-agent-activity-summary.md)** | `agentId?`, `sinceMinutes?` | Returns a per-agent summary of this session's MCP tool calls: call counts, tab targets, and failure reason codes. |
-| **[`nova.agent_sessions`](tools/app-shell-and-ui/nova-agent-sessions.md)** | `action?`, `sessionId?`, `range?`, `scope?`, `series?` | Lists the agent sessions connected to Nova and whether each one is still working. |
+| **[`nova.agent_sessions`](tools/app-shell-and-ui/nova-agent-sessions.md)** | `action?`, `sessionId?`, `range?`, `scope?`, `series?` | Lists the agent sessions connected to Nova, what each one is doing and whether it is still connected. |
 | **[`nova.app_info`](tools/app-shell-and-ui/nova-app-info.md)** | *(none)* | Returns runtime environment metadata: app version, WebView2/OS runtime info, MCP endpoint, and storage paths. |
 | **[`nova.app_quit`](tools/app-shell-and-ui/nova-app-quit.md)** | `force?`, `reason?` | Gracefully terminates the Nova host application process and all child WebView2 runtimes. |
 | **[`nova.bookmarks_folder_create`](tools/app-shell-and-ui/nova-bookmarks-folder-create.md)** | `name`, `parentId?` | Creates a hierarchical folder in the browser bookmark collection. |
