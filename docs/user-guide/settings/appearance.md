@@ -78,13 +78,13 @@ flowchart LR
     AgentAction["Agent Tool Call"] --> Visualizer["AI Visualization Engine"]
     Visualizer --> Cursor["Assist Cursor & Laser Pulse"]
     Visualizer --> HUD["Step Card & Timeline HUD"]
-    Visualizer --> Feedback["Pacing & Tempo Adjustment"]
+    Visualizer --> Feedback["Pacing"]
 ```
 
 * **Assist Cursor:** Overlays a dedicated on-screen cursor labelled **AI** that moves to targeted buttons, input fields, and links before clicking or typing. Visual pulses highlight the exact moment of interaction.
 * **Reduced Motion:** Calms down animation speeds and transitions for users sensitive to rapid cursor movement or flashing indicators.
 * **Step Cards & Timeline HUD:** Displays a floating on-screen card indicating the current task phase (e.g., *Step 2/5: Click Submit*), upcoming actions, and whether a verification step succeeded.
-* **Tempo Presets:** Adjusts the pacing and delay between sequential agent actions, allowing you to slow down operations to follow along comfortably or speed them up for maximum productivity.
+* **Tempo Presets (up to alpha.22):** Adjusts how fast the on-screen cursor moves. **Upcoming in alpha.23, not published yet:** the presets and the cursor profile are gone. There is one tuned tempo, and it speeds up by itself when many actions arrive at once.
 
 For an in-depth walkthrough of observing live agent interactions and taking manual control, see [Watching Agent Work](../agents/watching-agent-work.md).
 
