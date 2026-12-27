@@ -21,11 +21,13 @@
 | `waiting_for_user` | It stands at a prompt in its own window. `waitingFor` says `question`, `approval` or `other`. |
 | `resting` | Its turn is over. `backgroundCommand: true` means a command it started in the background still runs. |
 | `stopped_by_user` | You interrupted it. Only you start it again. |
-| `usage_limit` | The plan behind it is used up: every turn fails until `untilUtc`. After that it counts as resting. |
+| `usage_limit` | The plan behind it is used up: every turn fails until the time in `until`. After that it counts as resting. |
 | `silent` | Codex only: its turn is open, but it has written nothing for 10 minutes. |
 | `unknown` | The program keeps its state in a way this Nova does not know; `problem` names it. |
 
-`work` is `null` when the program says nothing Nova can read (Antigravity, until it once waited for Nova in the background) and for ended sessions. `sinceUtc` says since when the state holds.
+`work` is `null` when the program says nothing Nova can read (Antigravity, until it once waited for Nova in the background) and for ended sessions. `since` says since when the state holds.
+
+All times are on your clock and carry its offset (from 1.0.0-alpha.23). Up to 1.0.0-alpha.22 they were UTC, and the fields had `Utc` in their names: `lastSeenUtc`, `firstSeenUtc`, `registeredAtUtc`, `usage.asOfUtc`, `end.endedAtUtc`, and in the history `startUtc`, `endUtc`, `dataSinceUtc`.
 
 `state` is only the connection to Nova. An agent that builds for an hour without a Nova call is `idle` here and still `working` above:
 
@@ -37,10 +39,11 @@
 | `exited` | The agent session has ended. |
 | `unknown` | Nova cannot check this session, for example an older connector (`relay: "legacy_unverified"`). |
 
-**Upcoming in 1.0.0-alpha.23, not published yet:** two more fields say whether an event can reach a session.
+**Upcoming in 1.0.0-alpha.23, not published yet:** three more fields say what an agent calls itself and whether an event can reach its session.
 
 | Field | Meaning |
 | :--- | :--- |
+| `nickname` | The one or two words the agent chose for itself in Nova's chat ([`nova.agent_messages`](nova-agent-messages.md)). Missing until it has chosen one. |
 | `reachable` | `always`: the user keeps this agent reachable at any time, so Nova opens its closed session again when something waits for it. `normal`: events wake it only while its session is open. |
 | `wakeable` | Whether an event can wake the session right now, which needs its background waiter. `null` when the session is closed. |
 
@@ -82,7 +85,7 @@ When a session you started yourself is interrupted, Nova shows a notification wi
 | `scope` | `self`: your own session, identified by Nova's connector, never by an argument. `summary`: all sessions, only as totals per client family and project folder name. |
 | `series` | With `scope: "self"`: also return one bar per hour (today) or per day. A summary never has a time series. |
 
-`calls` counts Nova work calls; looking up sessions does not count. `tokens` are the tokens counted from the agents' own conversation files while they worked with Nova. Calls of a client without such a file (for example Antigravity) are counted in `untrackedCalls`, so `tokenCoverage` says how complete `tokens` is: `complete`, `partial` (a lower bound), `unavailable` (`tokens` is `null`) or `no_calls`. A single session's detail is kept for 8 days; `dataSinceUtc` says from when a 30-day answer is complete. If the history file cannot be read, the result is `ok: false` with `reasonCode: "history_unavailable"`.
+`calls` counts Nova work calls; looking up sessions does not count. `tokens` are the tokens counted from the agents' own conversation files while they worked with Nova. Calls of a client without such a file (for example Antigravity) are counted in `untrackedCalls`, so `tokenCoverage` says how complete `tokens` is: `complete`, `partial` (a lower bound), `unavailable` (`tokens` is `null`) or `no_calls`. A single session's detail is kept for 8 days; `dataSince` says from when a 30-day answer is complete. If the history file cannot be read, the result is `ok: false` with `reasonCode: "history_unavailable"`.
 
 ---
 
@@ -131,31 +134,31 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
         "name": "Tidy up the shop",
         "work": {
           "state": "working",
-          "sinceUtc": "2026-11-08T10:12:31+00:00",
+          "since": "2026-11-08T11:12:31+01:00",
           "waitingFor": null,
           "backgroundCommand": false,
           "problem": null,
           "_source": "claude_session_file",
-          "asOfUtc": "2026-11-08T10:15:00+00:00"
+          "asOf": "2026-11-08T11:15:00+01:00"
         },
         "state": "active",
         "relay": "registered",
         "client": { "name": "claude-code", "version": "2.1.0" },
         "conversation": { "id": "5d2c...", "_source": "claude_session_file", "_binding_generation": 1 },
         "folder": { "path": "C:\\Projects\\shop", "_source": "proxy_cwd" },
-        "lastSeenUtc": "2026-11-08T10:15:00+00:00"
+        "lastSeen": "2026-11-08T11:15:00+01:00"
       },
       {
         "sessionId": "fedcba9876543210fedcba9876543210",
         "isCaller": false,
         "name": "Price check",
-        "work": { "state": "resting", "sinceUtc": "2026-11-08T09:58:20+00:00", "backgroundCommand": false, "_source": "codex_rollout" },
+        "work": { "state": "resting", "since": "2026-11-08T10:58:20+01:00", "backgroundCommand": false, "_source": "codex_rollout" },
         "state": "idle",
         "relay": "registered",
         "client": "codex-mcp-client",
         "folderName": "shop",
         "hasConversation": true,
-        "lastSeenUtc": "2026-11-08T09:58:00+00:00"
+        "lastSeen": "2026-11-08T10:58:00+01:00"
       }
     ]
   }
@@ -176,8 +179,8 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
   "structuredContent": {
     "scope": "summary",
     "range": "7d",
-    "startUtc": "2026-11-02T23:00:00+00:00",
-    "endUtc": "2026-11-09T23:00:00+00:00",
+    "start": "2026-11-03T00:00:00+01:00",
+    "end": "2026-11-10T00:00:00+01:00",
     "timeZone": "W. Europe Standard Time",
     "calls": 412,
     "untrackedCalls": 37,
@@ -196,7 +199,7 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 ## 4. Operational Best Practices
 
 * **Before taking over work:** look at `work.state` of the session that started it. `working` and `waiting_for_user` mean it is still on it, `resting` that its turn is over. Without `work`, only `exited` in `state` means nobody is working on it any more; `disconnected` means the agent is still running but cannot reach Nova.
-* **Before waiting for another agent:** one that is `stopped_by_user` or `waiting_for_user` does not go on before its user acts, and one at its `usage_limit` not before `untilUtc`.
+* **Before waiting for another agent:** one that is `stopped_by_user` or `waiting_for_user` does not go on before its user acts, and one at its `usage_limit` not before the time in `until`.
 * **Your own id:** `action: "get"` without `sessionId` returns your own session, including the `sessionId` other tools can refer to.
 * **`unknown` is not `exited`:** an older connector cannot be checked. Treat it as possibly still working.
 * **Your own usage:** `action: "history"` without further arguments returns your session's calls and tokens for today. Nova does not tell agents to save tokens; the numbers are there when you or the user ask for them.
