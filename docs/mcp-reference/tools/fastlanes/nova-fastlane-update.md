@@ -14,6 +14,11 @@
 
 Every change is a new revision, sorted like `nova.fastlane_create`: without a run or an internet call it runs at once; with them the user is asked, and the running revision goes on unchanged until the user allows the new one. A revision still waiting is replaced. Status `active`, `pending_user_approval`, `rejected`, `unchanged` (same as the running revision), `already_proposed`, `not_found` or `invalid_contract`.
 
+> [!NOTE]
+> **Upcoming:** `readings` is part of the next release.
+
+`readings` says for each source that compares with what it read before whether the new revision goes on from there (`continues`). With `false` the first reading after the change is a new starting point and wakes nobody.
+
 ---
 
 ## 2. Parameter Reference
