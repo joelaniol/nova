@@ -19,6 +19,7 @@
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | `"active"` | — | Target ID of the tab to inspect from nova.tabs, or 'active' / 'activeBrowserTab'. |
 | `watch` | `boolean` | No | `false` | — | Install a recorder for URL.createObjectURL in this document so blobs created from now on are listed even before they are attached to an element. Off by default; a page nobody asked about pays nothing. Already-created blobs cannot be recovered retroactively, so install the watch before triggering the action. |
+| `keepBytes` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Like watch=true, and keep the bytes of every blob the page makes from now on, also after the page revokes its handle: up to 40 blobs and 100 MB in all, pictures and the oldest go first, until the page is left or reloaded. Use it for voice messages and other media a page decrypts and lets go at once. |
 | `probeMetadata` | `boolean` | No | `true` | — | Verify each handle by fetching it in the page, which fills in mimeType/sizeBytes and drops revoked handles. Set false to skip verification: faster, but mimeType/sizeBytes are null and dead handles may be listed. |
 | `limit` | `integer` | No | `50` | 1–200 | Maximum number of blobs to return (1-200, default 50). totalFound and truncated report the overflow. |
 
