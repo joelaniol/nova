@@ -19,7 +19,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [10. Terminal Workspaces & Headless CLI](#10-terminal-workspaces--headless-cli) (12)
 - [11. Downloads Management & Queue Control](#11-downloads-management--queue-control) (17)
 - [12. Desktop Notifications & Alerts](#12-desktop-notifications--alerts) (11)
-- [13. Device Emulation & Responsive Testing](#13-device-emulation--responsive-testing) (11)
+- [13. Device Emulation & Responsive Testing](#13-device-emulation--responsive-testing) (12)
 - [14. External MCP Servers & Site-Provided Automation](#14-external-mcp-servers--site-provided-automation) (14)
 - [15. Proxy Routing & Network Interception](#15-proxy-routing--network-interception) (30)
 - [16. Site Crawler & URL Discovery Index](#16-site-crawler--url-discovery-index) (13)
@@ -42,7 +42,7 @@ Manage the browser lifecycle, open tabs, switch profiles, and claim exclusive ac
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
 | **[`nova.tabs`](tools/browser-automation/nova-tabs.md)** | `activeOnly?`, `kind?`, `domain?`, `claimedBy?`, `mine?`, `agentId?`, `targetIds?`, `outputDetail?` | Lists all open tabs, WebViews, and sandbox surfaces across the workspace with filtering, claim status, and ownership details. |
-| **[`nova.tab_new`](tools/browser-automation/nova-tab-new.md)** | `url?`, `activate?`, `viewport?` *(upcoming, not published yet)*, `waitForLoad?`, `waitForLoadTimeoutMs?`, `waitUntil?`, `waitForSettlement?`, `settlementTimeoutMs?`, `includeScreenshot?`, `screenshotMaxWidth?`, `screenshotMaxHeight?`, `screenshotFormat?`, `screenshotQuality?`, `outputDetail?`, `pksInclude?`, `sandbox?`, `ephemeralSandbox?`, `openerTargetId?`, `private?`, `isolate?`, `settlementReadiness?`, `claim?` | Creates a new browser tab with optional immediate navigation, private (incognito) browsing isolation, and automatic lease claiming. |
+| **[`nova.tab_new`](tools/browser-automation/nova-tab-new.md)** | `url?`, `activate?`, `viewport?` *(upcoming, not published yet)*, `timezone?` *(upcoming, not published yet)*, `waitForLoad?`, `waitForLoadTimeoutMs?`, `waitUntil?`, `waitForSettlement?`, `settlementTimeoutMs?`, `includeScreenshot?`, `screenshotMaxWidth?`, `screenshotMaxHeight?`, `screenshotFormat?`, `screenshotQuality?`, `outputDetail?`, `pksInclude?`, `sandbox?`, `ephemeralSandbox?`, `openerTargetId?`, `private?`, `isolate?`, `settlementReadiness?`, `claim?` | Creates a new browser tab with optional immediate navigation, private (incognito) browsing isolation, and automatic lease claiming. |
 | **[`nova.tab_close`](tools/browser-automation/nova-tab-close.md)** | `targetId?` | Closes an open browser tab or background WebView, releasing its system resources and associated leases. |
 | **[`nova.set_active_tab`](tools/browser-automation/nova-set-active-tab.md)** | `targetId` | Switches the active visual presentation and input focus in the Nova application shell to the specified sandbox surface or browser tab. |
 | **[`nova.tab_claim`](tools/browser-automation/nova-tab-claim.md)** | `targetId`, `agentId?`, `agentRole?`, `ttlMs?`, `debugLabel?`, `tabName?` *(upcoming, not published yet)*, `reclaimReason?` | Claims exclusive write ownership (lease) over a specified browser tab to prevent multi-agent collisions and race conditions. |
@@ -360,6 +360,7 @@ Mobile viewport simulation, touch event emulation, user agent overriding, and da
 | **[`nova.emulation_set_media`](tools/device-emulation/nova-emulation-set-media.md)** | `targetId?`, `colorScheme?`, `reducedMotion?`, `forcedColors?`, `contrast?`, `media?`, `pageVisibility?` *(upcoming, not published yet)* | Emulates CSS media features like dark mode, reduced motion, high contrast, and print media. |
 | **[`nova.emulation_clear_media`](tools/device-emulation/nova-emulation-clear-media.md)** | `targetId?` | Clears all emulated CSS media features, reverting to host system theme and display settings. |
 | **[`nova.emulation_set_locale`](tools/device-emulation/nova-emulation-set-locale.md)** | `targetId?`, `locale?`, `timezone?`, `latitude?`, `longitude?`, `accuracy?` | Emulates browser locale, timezone, and geolocation coordinates for testing localized content. |
+| **[`nova.emulation_set_clock`](tools/device-emulation/nova-emulation-set-clock.md)** | `targetId?`, `time?`, `advanceMs?`, `paused?`, `clear?` | Sets the date and time a page sees, and fast-forwards it with its timers, for testing countdowns, midnight changes and deadlines. |
 | **[`nova.emulation_clear_locale`](tools/device-emulation/nova-emulation-clear-locale.md)** | `targetId?` | Clears all locale, timezone, and geolocation overrides, reverting to host system settings. |
 | **[`nova.emulation_set_viewport_frame`](tools/device-emulation/nova-emulation-set-viewport-frame.md)** | `enabled?`, `color?` | Configures the visual outline rendered around an emulated device viewport in the host UI. |
 
