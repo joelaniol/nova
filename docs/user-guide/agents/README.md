@@ -10,7 +10,7 @@ Nova AI Workspace is built specifically for daily collaboration with local AI co
 | :--- | :--- | :--- |
 | **[Connecting an Agent](connecting-an-agent.md)** | Connection Setup | Easy Setup Wizard, supported AI clients (Claude, Codex, Antigravity), stdio proxy bridge, local bearer tokens, and network access policies. |
 | **[Watching Agent Work](watching-agent-work.md)** | Real-Time Observation | AI assist cursor, pulse and lock indicators, floating step cards (Timeline HUD), reduced motion preferences, and tab activity badges. |
-| **[Taking Over & Emergency Stop](taking-over-and-emergency-stop.md)** | Human Intervention | Tab-level claim release vs. global emergency stop (`Ctrl+Alt+Escape`), process freeze, co-browsing etiquette, and audit log inspection. |
+| **[Taking Over & Emergency Stop](taking-over-and-emergency-stop.md)** | Human Intervention | Tab-level claim release vs. global emergency stop, process freeze, co-browsing etiquette, and audit log inspection. |
 | **[Domain Notes](domain-notes.md)** | Site-Specific Instructions | User directives, delivery strength (`Hint`, `Warn`, `MUST read`), per-origin scoping, sandbox isolation, and repeat re-acknowledgement timers. |
 | **[Project Onboarding](project-onboarding.md)** | Repository Integration | Seeding agent reference notes into code projects (`AGENTS.md`), teaching tool conventions, and verifying agent awareness. |
 

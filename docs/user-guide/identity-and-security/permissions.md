@@ -139,7 +139,7 @@ AI clients such as Claude Code, OpenAI Codex, and Google Antigravity have their 
 At all times during agent automation, human control takes absolute precedence:
 
 * **Surgical Tab Claim Release:** Click the agent indicator on any claimed tab or sandbox pill to revoke the agent's lease instantly, returning the tab to normal manual browsing.
-* **Global Emergency Stop:** Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> or choose **Menu → Emergency stop**. This immediately:
+* **Global Emergency Stop:** Choose **Menu → Emergency stop**. This immediately:
   1. Revokes all active tab claims and sandbox leases.
   2. Freezes in-flight MCP tool executions.
   3. Pauses running ConPTY terminal sessions.

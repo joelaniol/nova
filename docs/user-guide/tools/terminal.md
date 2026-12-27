@@ -135,7 +135,7 @@ Agents can adjust the terminal dock state to present relevant command logs to th
 ## 5. Security & Isolation Invariants
 
 * **Agent vs. User Isolation:** Terminal sessions spawned by AI agents run in an isolated partition under **Agent terminals**. Connected agents cannot inject commands into a human developer's personal interactive terminal tabs.
-* **Emergency Stop:** Pressing <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> or selecting **Menu → Emergency stop** immediately pauses all active agent commands and suspends terminal process execution across the workspace.
+* **Emergency Stop:** Selecting **Menu → Emergency stop** immediately pauses all active agent commands and suspends terminal process execution across the workspace.
 
 ---
 

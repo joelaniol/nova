@@ -33,7 +33,7 @@ flowchart TD
         ToolBar["Navigation & Omnibox Toolbar<br/>• History Navigation (Back, Forward, Reload)<br/>• Address Bar with Scoped Search (@bookmarks, @history)<br/>• Dynamic Status Badges (Downloads, Agent, Notifications, Bell)"]
         BookmarkBar["Bookmarks Bar (Optional Ctrl+Shift+B)<br/>• Quick-access folders and speed dials"]
         Viewport["Main Viewport & Overlays<br/>• High-performance WebView2 rendering<br/>• Integrated ConPTY Terminal Dock<br/>• Real-time AI Assist Cursor & HUD Overlay"]
-        Tray["Windows System Tray & Background Service<br/>• Background fastlanes & MCP server bridge<br/>• Tray status tooltip & emergency stop"]
+        Tray["Windows System Tray & Background Service<br/>• Background fastlanes & MCP server bridge<br/>• Tray status tooltip"]
     end
 
     TitleBar --> ToolBar
@@ -148,7 +148,7 @@ When you click the window close button (`X`) while scheduled background tasks or
   * The Model Context Protocol (MCP) server remains live and accessible to external agents.
   * Scheduled background tasks and crawlers continue their scheduled execution.
   * Hovering over the tray icon displays: *Nova AI Workspace: an agent is working*.
-  * Right-clicking the tray icon allows you to restore the window, trigger **Emergency stop**, or quit.
+  * Right-clicking the tray icon allows you to restore the window, reset its size, or quit.
 * **Quit Nova:** Gracefully terminates all background services, shuts down terminal sessions, and closes the application completely.
 
 ---
@@ -156,7 +156,7 @@ When you click the window close button (`X`) while scheduled background tasks or
 ## 6. Co-Browsing Etiquette & Safety Shortcuts
 
 * **Instant Manual Precedence:** Human clicks and keyboard inputs immediately take priority over agent commands.
-* **Global Emergency Stop:** Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> at any time to instantly revoke all agent tab claims, pause running terminals, and freeze automation across the entire workspace.
+* **Global Emergency Stop:** Choose **Menu → Emergency stop** at any time to instantly revoke all agent tab claims, pause running terminals, and freeze automation across the entire workspace.
 
 ---
 

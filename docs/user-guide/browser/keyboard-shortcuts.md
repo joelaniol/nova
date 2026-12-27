@@ -62,7 +62,7 @@
 ## 5. Things That Have No Shortcut
 
 * **Settings** open from the main menu (**Menu → Settings**). There is no keyboard shortcut for them.
-* **Emergency stop** for agents is in the main menu (**Menu → Emergency stop**). See [AI Visualization & Staying in Control](../agents/taking-over-and-emergency-stop.md#3-staying-in-control).
+* **Emergency stop** for agents is in the main menu (**Menu → Emergency stop**). See [AI Visualization & Staying in Control](../agents/taking-over-and-emergency-stop.md#3-global-emergency-stop).
 * **Terminal** opens with the **Terminal** button in the toolbar. See [Terminal Dock](../tools/terminal.md).
 
 [Back to this section](README.md) · [All user guides](../README.md)

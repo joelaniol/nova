@@ -92,6 +92,7 @@ Clicking the agent icon in the top toolbar opens the **Activity Flyout**. It pro
 * The connected client identity (Claude Code, OpenAI Codex, Antigravity).
 * Elapsed lease durations and active tool names.
 * One-click **Release agent** buttons for surgical, tab-by-tab intervention.
+* A **Cancel** button beside each running action (*upcoming in 1.0.0-alpha.23, not published yet*).
 
 ### 4.4 Windows Taskbar & System Tray
 * **Taskbar Overlay Badge:** Nova's taskbar icon displays a small activity badge while agents are running.

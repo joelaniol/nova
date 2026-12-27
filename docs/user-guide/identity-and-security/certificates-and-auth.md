@@ -181,7 +181,7 @@ Because system prompts affect security boundaries and credential exposure, Nova 
 
 1. **Visual Activity Indicator:** Whenever an agent is waiting on or resolving a system prompt, the tab strip and title bar display an active prompt indicator.
 2. **Manual Takeover:** You can click any prompt button directly at any time. A manual human click immediately satisfies the prompt, cancelling any pending agent request.
-3. **Emergency Stop:** Pressing <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> or selecting **Menu → Emergency stop** immediately revokes all agent claims, dismisses pending automated actions, and freezes agent execution.
+3. **Emergency Stop:** Selecting **Menu → Emergency stop** immediately revokes all agent claims, dismisses pending automated actions, and freezes agent execution.
 
 ---
 

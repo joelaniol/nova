@@ -111,7 +111,7 @@ Under the **Knowledge board** sub-tab, you can enable Nova's experimental multi-
 
 If an agent behaves unexpectedly, you have two primary ways to take back control immediately:
 
-1. **Global Emergency Stop:** Click **Menu → Emergency stop** to immediately terminate all active MCP tool requests, halt running scripts, interrupt terminal docks, and revoke all tab claims. See [Staying in control](../agents/taking-over-and-emergency-stop.md#3-staying-in-control).
+1. **Global Emergency Stop:** Click **Menu → Emergency stop** to immediately terminate all active MCP tool requests, halt running scripts, interrupt terminal docks, and revoke all tab claims. See [Staying in control](../agents/taking-over-and-emergency-stop.md#3-global-emergency-stop).
 2. **Tab Claim Release:** To take over a single tab without killing all background work, click the **Release agent** button on the tab's sandbox pill in the title bar.
 
 ---
@@ -124,8 +124,8 @@ If an agent behaves unexpectedly, you have two primary ways to take back control
 * **[Passwords & Vault Settings](passwords-and-vault.md)** — Master password, credentials, and agent autofill access.
 * **[Privacy & Security Settings](privacy-and-security.md)** — History recording and search suggestion privacy.
 * **[Connecting an Agent](../agents/connecting-an-agent.md)** — Connecting Claude Code, Codex, and Antigravity.
-* **[Staying in Control](../agents/taking-over-and-emergency-stop.md#3-staying-in-control)** — Emergency stop and human-in-the-loop takeover.
+* **[Staying in Control](../agents/taking-over-and-emergency-stop.md#3-global-emergency-stop)** — Emergency stop and human-in-the-loop takeover.
 
 ---
 
-[Back to settings](README.md) · [Connecting an agent](../agents/connecting-an-agent.md) · [Watching agent work](../agents/watching-agent-work.md) · [Staying in control](../agents/taking-over-and-emergency-stop.md#3-staying-in-control) · [Terminal dock](../tools/terminal.md) · [All user guides](../README.md)
+[Back to settings](README.md) · [Connecting an agent](../agents/connecting-an-agent.md) · [Watching agent work](../agents/watching-agent-work.md) · [Staying in control](../agents/taking-over-and-emergency-stop.md#3-global-emergency-stop) · [Terminal dock](../tools/terminal.md) · [All user guides](../README.md)

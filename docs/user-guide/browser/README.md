@@ -56,7 +56,7 @@ Explore the complete suite of daily browser guides covering navigation, tab mana
 
 * **Seamless Side-by-Side Profiles:** Switch between corporate and personal identities using sandbox pills without signing out or juggling multiple browser windows.
 * **Integrated Developer Shell:** Open the built-in terminal dock to compile code, start servers, or run AI CLI tools directly over the page being inspected.
-* **Absolute Human Precedence:** Human inputs immediately take priority over AI commands. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> at any time to trigger an instant workspace-wide Emergency Stop.
+* **Absolute Human Precedence:** Human inputs immediately take priority over AI commands. Choose **Menu → Emergency stop** at any time to trigger an instant workspace-wide Emergency Stop.
 
 ---
 

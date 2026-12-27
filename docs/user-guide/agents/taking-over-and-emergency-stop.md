@@ -1,7 +1,7 @@
 # Taking Over, Co-Browsing & Emergency Stop
 
 > [!NOTE]
-> Nova AI Workspace provides multi-tiered intervention controls: surgical tab-level claim release for smooth co-browsing, and an instant global emergency stop (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd>) that immediately halts all active agent operations across the entire workspace.
+> Nova AI Workspace provides multi-tiered intervention controls: surgical tab-level claim release for smooth co-browsing, and an instant global emergency stop (**Menu → Emergency stop**) that immediately halts all active agent operations across the entire workspace.
 
 ---
 
@@ -15,7 +15,7 @@ flowchart TD
 
     Decision -->|Natural Co-Browsing| ManualPriority["1. Manual Precedence<br/>(Human clicks & keys step ahead of assist cursor)"]
     Decision -->|Single Specific Tab| TabLevel["2. Tab Claim Release (Surgical)<br/>(nova.tab_release)"]
-    Decision -->|Entire Workspace| GlobalLevel["3. Global Emergency Stop (Hard Freeze)<br/>(Ctrl+Alt+Esc)"]
+    Decision -->|Entire Workspace| GlobalLevel["3. Global Emergency Stop (Hard Freeze)<br/>(Menu → Emergency stop)"]
 
     ManualPriority --> ResultManual["Agent pauses animation while human types or navigates."]
     TabLevel --> ResultTab["Tab unlocked for human input.<br/>Other agent background tasks continue."]
@@ -24,7 +24,7 @@ flowchart TD
 
 1. **Manual Input Precedence:** Standard mouse clicks, scrolling, and keyboard shortcuts take immediate precedence over agent cursor animations.
 2. **Tab-Level Takeover (Co-Browsing):** Release an agent's claim on an individual tab so you can type, complete an MFA challenge, or fill out a sensitive form yourself, while allowing background tasks or research routines on other tabs to proceed uninterrupted.
-3. **Global Emergency Stop (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd>):** Instantly and completely halt all agent activities, abort running scripts, interrupt terminal dock commands, and freeze Nova's MCP server.
+3. **Global Emergency Stop (Menu → Emergency stop):** Instantly and completely halt all agent activities, abort running scripts, interrupt terminal dock commands, and freeze Nova's MCP server.
 
 ---
 
@@ -44,7 +44,13 @@ If you want to take over manual control of a tab without aborting the agent's en
 3. **Direct Click Takeover:** Clicking directly into the active viewport prompts: **Take over control?** Clicking **Take over** revokes the agent's lease immediately, even mid-step.
 4. The agent's claim ends and any action it had running there is cancelled; its next tool call is stopped once with a `tab_taken_over` notice telling it not to continue in that tab without asking.
 
-### 2.3 Programmatic Release ([`nova.tab_release`](../../mcp-reference/tools/browser-automation/nova-tab-release.md))
+### 2.3 Cancelling One Action
+
+> **Upcoming in 1.0.0-alpha.23, not published yet.**
+
+To end a single action and let the agent go on with the rest, click the activity display in the address bar and choose **Cancel** beside the running action. The agent is told that you stopped it and what had already happened, so it does not simply repeat it. The action stays in the list as *Cancelled by you*.
+
+### 2.4 Programmatic Release ([`nova.tab_release`](../../mcp-reference/tools/browser-automation/nova-tab-release.md))
 Agents release claims cleanly when their subtask completes:
 
 ```json
@@ -59,15 +65,15 @@ Agents release claims cleanly when their subtask completes:
 
 ---
 
-## 3. Global Emergency Stop (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd>)
+## 3. Global Emergency Stop
 
 When an agent enters an unexpected loop, navigates to an unintended domain, attempts an unwanted transaction, or when you need everything to freeze immediately, use the **Global Emergency Stop**:
 
 ### 3.1 Triggering the Emergency Stop
-* **Global Hotkey:** Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> from any application on your machine.
-* **Menu Action:** Click **Menu** (or press `Alt+F`) and select **Emergency stop**.
-* **Activity Indicator:** Click the **Emergency stop** action inside the main toolbar activity flyout.
-* **Windows System Tray:** Right-click the Nova tray icon and choose **Emergency stop**.
+* **Menu:** Click **Menu** and select **Emergency stop**.
+* **Agents panel:** Click the agents button in the toolbar and choose **Stop all**.
+
+There is no keyboard shortcut for it, so nobody sets it off by accident.
 
 ### 3.2 What Happens Instantly
 1. **MCP Tool Requests Aborted:** Every in-flight and queued MCP tool call immediately fails with a cancellation error returned to the AI client.

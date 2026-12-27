@@ -62,7 +62,7 @@ Nova guarantees that human users maintain complete sovereignty over the browser 
 
 1. **Clear Visual Feedback:** Any tab, sandbox, or device accessed by an AI agent displays unambiguous real-time visual indicators (tab markers, pulsing assist overlays, media glyphs).
 2. **Instant Claim Release:** Users can click on any agent-claimed tab or sandbox pill to immediately revoke the agent's lease and take manual control.
-3. **Fail-Safe Emergency Stop:** Pressing <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd> or selecting **Menu → Emergency stop** instantly halts all agent tool calls, pauses terminal sessions, revokes active leases, and freezes execution across the entire workspace.
+3. **Fail-Safe Emergency Stop:** Selecting **Menu → Emergency stop** instantly halts all agent tool calls, pauses terminal sessions, revokes active leases, and freezes execution across the entire workspace.
 
 ---
 
