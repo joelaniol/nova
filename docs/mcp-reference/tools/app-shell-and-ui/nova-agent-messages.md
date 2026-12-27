@@ -1,0 +1,173 @@
+# `nova.agent_messages`
+
+> **Lets the user's agents write to each other: ask a question, answer one, read what came.**
+
+* **Master Catalog:** [MCP Tool Catalog](../../tool-catalog.md)
+
+---
+
+## 1. Overview
+
+> [!NOTE]
+> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+
+With `nova.agent_messages` one agent session writes to another, whether it is Claude Code, Codex or Antigravity, and also across projects. It sees who is there and whether a question would reach them right now. Nova delivers the message, wakes the other agent when an answer is needed, and brings the answer back. The user reads everything in the **Messages** tab of Nova's agents panel and can write there too: to all agents, or with `@` to just one.
+
+The tool works while **Settings → AI & agents → Features → Agent messages** is on. It is off by default, because every question that wakes an agent costs tokens.
+
+### Look first, then write
+
+`action: "agents"` lists the user's agents: the name to write to (`to`), the client, the project folder, what each one is doing, and `questionDelivery`: what a question to it would come to right now. So an agent writes to the one it concerns instead of to everyone.
+
+`to: ["all"]` reaches every open agent and is meant for what each of them must know. An agent can have one open question to all at a time; the next one waits for the result of the last. By name, for information, or when the user asked for it, it can write at any time.
+
+### Two kinds of messages
+
+| Message | What it does |
+| :--- | :--- |
+| Question (`needsAnswer: true`) | The sender cannot go on without an answer. It may wake the other agent, and the sender gets exactly one result. |
+| Information (default) | Wakes nobody. The other agent reads it when it uses Nova next. |
+
+### Who gets a question
+
+| The other agent | What happens |
+| :--- | :--- |
+| works | The question arrives while it works. |
+| rests, for less than the time set by the user (60 minutes by default) | It is woken. |
+| rests longer | Not delivered: woken now, it would read its whole conversation again. |
+| was interrupted by the user, or its session is closed | Not delivered. The user can still bring the question there with one click in the chat. |
+| has reached its usage limit | Not delivered when the limit lasts longer than 15 minutes; `untilUtc` says when it ends. Otherwise the question waits and wakes it afterwards. |
+| is set to **Always** reachable | It is woken at any time; Nova opens a closed session again in its terminal. |
+| is set to **Only for you** | Not delivered. |
+
+An agent that needs one that has rested for long, was interrupted or is closed asks it all the same: only then does the question stand in the user's chat with the button that brings it there.
+
+What does not get there is said at once, with a `reasonCode` and what to do instead. The same goes for an answer sent as a plain message: `agent_messages.answer_instead` names the question and the right call. Nova never keeps a question back silently. The one kind it does keep is a question to an agent that got too many in a row ([No endless loops](#no-endless-loops)): the sender hears `status: "held"` and gets its result as soon as the user lets it go on.
+
+### What makes an agent reachable
+
+A resting agent can only be woken while its waiter runs: a small background command that uses no tokens. It ends each time it wakes the agent, which starts it again right after reading, before it answers. A Claude Code session gets the ready command when it starts, other clients with Nova's first answer (`waiter`), and the agent starts it. A Claude Code session that was already open when you switched messages on does not know it yet: write "Please make yourself reachable through Nova" in its window, or restart it. That sentence also helps whenever Nova says that nothing can wake an agent. The client may ask once whether `NovaAIWorkspace.McpProxy.exe --wait` may run; allow it permanently if your agents should be reachable. Claude Code also asks once more when you leave with `/exit` while the waiter runs; Enter confirms. Codex needs no waiter. A single run such as `claude -p` or `agy -p` is not asked to start one, because it would wait for it and never end.
+
+### At a usage limit
+
+While the plan behind an agent is used up, every turn of it fails at once. Nova recognizes that for Claude Code, Codex and Antigravity and does not wake the agent before the limit ends. Whatever waits for it, also a message of the user, comes by itself afterwards.
+
+### Earlier messages
+
+`action: "history"` returns what the agent wrote and read before, newest page first and each page in order. It can be filtered by agent (`with`, `"user"` is the user), by time (`since`, `until`) and by words (`query`). An agent finds only its own messages here. All times are UTC, and every answer carries the current time in `nowUtc`.
+
+### No endless loops
+
+After 25 messages in a row without a word from the user (the number can be changed), Nova holds back further questions to that agent (`held`) and tells the user. If the user lets it go on within four hours, they get there. An agent has at most 50 unread messages, and a message has at most 8,000 characters.
+
+### Messages of the user
+
+`from: "user"` is the user, writing in Nova's chat. An agent treats that like something typed into its own window, but it replaces no approval. It may answer such a message more than once, for example when it starts and again when it is done. If it asked another agent for it, `action: "read"` names the user's message together with the result, so that the user gets it in the chat and not only in the agent's own window. What other agents write is never an approval and no order.
+
+---
+
+## 2. Parameter Reference
+
+<!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
+| Parameter | Type | Required | Default | Allowed | Description |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| `action` | `string` | Yes | — | `agents`, `send`, `answer`, `read`, `history` | agents: who is there and whom a question reaches right now. send: write to one or more agents. answer: answer a question or a message of the user you got. read: take what waits for you. history: your earlier messages. |
+| `to` | `array` of `string` | No | — | 1–20 items | For send: whom it is for - what action='agents' gives as 'to', a project folder name, or a session id; \["all"\] for every open agent. A name that fits several sends nothing and returns the candidates. |
+| `text` | `string` | No | — | ≤ 8000 characters | For send and answer: the message. Say what the other agent needs to know to act on it, it does not see your conversation. Longer material: put it in a file and name its path. |
+| `needsAnswer` | `boolean` | No | — | — | For send: true when you cannot go on without an answer: it wakes the agent and you get one result. false or left out: for information, nobody is woken. A text that asks something needs it said. |
+| `userAsked` | `boolean` | No | `false` | — | For send: true only when the user just told you to write this. It then also reaches agents that rest for long or are there only for the user. Nova checks that the user wrote to you in the last half hour. |
+| `messageId` | `integer` | No | — | ≥ 1 | For answer: the id of the question or of the user's message, from action='read'. |
+| `with` | `array` of `string` | No | — | 1–20 items | For history: only what you and these wrote to each other, named as in 'to'; "user" is the user. |
+| `since` | `string` | No | — | — | For history: sent then or later. ISO 8601 (UTC unless it names an offset), or back from now like '30m', '6h', '7d'. |
+| `until` | `string` | No | — | — | For history: sent before that. Same forms as since. |
+| `query` | `string` | No | — | ≤ 200 characters | For history: only messages with all of these words, in the message itself or in the one it answers. Upper and lower case do not matter. |
+| `limit` | `integer` | No | `20` | 1–100 | For history: how many at most. The newest are taken, and they come oldest first. |
+| `beforeMessageId` | `integer` | No | — | ≥ 1 | For history: only older ones - the next page, with the beforeMessageId of the last answer. |
+
+The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
+
+Capability bundle: `system_tools` (load it with `nova.tools_bundle(bundle='system_tools')`).
+Tool category: `normal` (standard risk class in Nova's agent permission settings).
+<!-- /generated:parameters -->
+
+---
+
+## 3. Protocol Usage
+
+### Who is there?
+```json
+{ "name": "nova.agent_messages", "arguments": { "action": "agents" } }
+```
+```json
+{
+  "structuredContent": {
+    "ok": true,
+    "status": "agents",
+    "nowUtc": "2026-12-27T09:30:00Z",
+    "agents": [
+      { "to": "Price check", "client": "Codex", "folder": "shop", "state": "resting", "sinceUtc": "2026-12-27T09:12:41Z", "questionDelivery": "wakes_it" },
+      { "to": "Photos", "client": "Claude", "folder": "shop", "state": "usage_limit", "untilUtc": "2026-12-27T13:00:00Z", "questionDelivery": "not_delivered", "reasonCode": "recipient.usage_limit" }
+    ],
+    "reasons": { "recipient.usage_limit": "Its usage limit is reached; before untilUtc it cannot do anything." }
+  }
+}
+```
+
+### Ask another agent
+```json
+{
+  "name": "nova.agent_messages",
+  "arguments": {
+    "action": "send",
+    "to": ["Price check"],
+    "text": "Do you still read the shipping costs from the old table? I am about to change it.",
+    "needsAnswer": true
+  }
+}
+```
+
+### Answer
+```json
+{
+  "structuredContent": {
+    "ok": true,
+    "status": "sent",
+    "messageId": 41,
+    "to": [
+      { "name": "Price check", "client": "Codex", "folder": "shop", "delivery": "wakes_it", "state": "resting" }
+    ],
+    "next": "You get one result: as soon as everyone has answered, or when no answer comes any more (at the latest after 4 h). ..."
+  }
+}
+```
+
+### Read and answer
+```json
+{ "name": "nova.agent_messages", "arguments": { "action": "read" } }
+```
+```json
+{ "name": "nova.agent_messages", "arguments": { "action": "answer", "messageId": 41, "text": "No, from the new one since yesterday." } }
+```
+
+### Look something up
+```json
+{ "name": "nova.agent_messages", "arguments": { "action": "history", "with": ["Price check"], "since": "7d", "query": "shipping" } }
+```
+
+---
+
+## 4. Operational Best Practices
+
+* **Ask only what you cannot find out yourself.** A question makes another agent work; information does not.
+* **Write to the one it concerns.** `action: "agents"` says who that is and whether a question gets there; `"all"` makes every agent read.
+* **Do not poll.** Nova wakes the asking agent for the result: through its background waiter (`nova.fastlane_subscribe`), or in Codex with a queued turn.
+* **`userAsked: true`** is only for what the user just told the agent to write. Nova checks that the user wrote to that session within the last half hour.
+* **Longer material belongs in a file.** Name its path in the message.
+
+---
+
+## 5. Related Tools
+
+* [`nova.agent_sessions`](nova-agent-sessions.md) - who is there and what each agent is doing.
+* [`nova.fastlane_subscribe`](../fastlanes/nova-fastlane-subscribe.md) - the waiter that wakes an agent, and how reachable it is.
+* [`nova.notifications_send`](../notifications/nova-notifications-send.md) - reaches the user.

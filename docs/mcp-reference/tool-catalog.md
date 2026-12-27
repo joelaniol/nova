@@ -28,7 +28,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [19. Media Intelligence & Whisper Speech-to-Text](#19-media-intelligence--whisper-speech-to-text) (24)
 - [20. Site Data, Fingerprinting & Sandboxes](#20-site-data-fingerprinting--sandboxes) (22)
 - [21. Episodic Task Memory & Guidance](#21-episodic-task-memory--guidance) (37)
-- [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (67)
+- [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (68)
 - [23. Agent-Authored Plugins](#23-agent-authored-plugins) (22)
 - [24. Fastlanes: Events, Conditions & Actions](#24-fastlanes-events-conditions--actions) (17)
 <!-- /generated:catalog-toc -->
@@ -661,6 +661,8 @@ WinUI window controls, native OS dialog handling, DevTools panels, setup wizard,
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
 | **[`nova.agent_activity_summary`](tools/app-shell-and-ui/nova-agent-activity-summary.md)** | `agentId?`, `sinceMinutes?` | Returns a per-agent summary of this session's MCP tool calls: call counts, tab targets, and failure reason codes. |
+| **[`nova.agent_messages`](tools/app-shell-and-ui/nova-agent-messages.md)** | | |
+| **[`nova.agent_messages`](tools/app-shell-and-ui/nova-agent-messages.md)** | `action`, `to?`, `text?`, `needsAnswer?`, `userAsked?`, `messageId?`, `with?`, `since?`, `until?`, `query?`, `limit?`, `beforeMessageId?` | Lets the user's agents write to each other: ask a question, answer one, read what came. |
 | **[`nova.agent_sessions`](tools/app-shell-and-ui/nova-agent-sessions.md)** | `action?`, `sessionId?`, `range?`, `scope?`, `series?` | Lists the agent sessions connected to Nova, what each one is doing and whether it is still connected. |
 | **[`nova.app_info`](tools/app-shell-and-ui/nova-app-info.md)** | *(none)* | Returns runtime environment metadata: app version, WebView2/OS runtime info, MCP endpoint, and storage paths. |
 | **[`nova.app_quit`](tools/app-shell-and-ui/nova-app-quit.md)** | `force?`, `reason?` | Gracefully terminates the Nova host application process and all child WebView2 runtimes. |

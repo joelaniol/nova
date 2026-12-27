@@ -301,7 +301,7 @@ Operators and diagnostic scripts can execute `NovaAIWorkspace.TerminalRunner.exe
 | Switch / Argument | Operational Purpose & Validation Scope |
 | :--- | :--- |
 | `--self-test` | Comprehensive smoke test: validates console mode acquisition (`AllocConsole`/`AttachConsole`), named pipe loopback communication, binary framing, and capability token validation. Prints `[SELF-TEST] PASS`, or `[SELF-TEST] FAIL (<n> failure(s))` and a non-zero exit code. |
-| `--self-test-launch` | Verifies child process creation inside a pseudo console and validates Job Object assignment. |
+| `--self-test-launch` | Starts the helper a second time the way Nova does and checks that it gets its console, answers over the authenticated pipe and never shows a window. |
 | `--self-test-session` | Simulates an end-to-end client session: creates a shell, writes input, reads output, and tests graceful teardown. |
 | `--self-test-pipe` | Tests raw duplex pipe framing and channel multiplexing without spawning child shells. |
 | `--version` | Displays the pinned file version (e.g. `1.0.0.0`) and exits with code `0`. |

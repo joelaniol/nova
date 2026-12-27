@@ -19,9 +19,10 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 **Upcoming in 1.0.0-alpha.23, not published yet:**
 
 * Without ids the call covers everything that wakes this session: all its fastlanes and the answers to its toast questions asked with `wake: "session"`. Status `nothing_to_wait_for` means that nothing wakes it.
-* One waiter per session is enough. It also hears a fastlane added later, and a further call does not end it: `wait.running: true` means Nova hears it already. It no longer ends with `timeout` on its own, keeps waiting while Nova is closed or restarts, and ends when there is something for the agent.
+* One waiter per session is enough. It also hears a fastlane added later, and a further call does not end it: `wait.running: true` means Nova hears it already. If one is started twice, the one started last counts and the other ends. It no longer ends with `timeout` on its own, keeps waiting while Nova is closed or restarts, and ends when there is something for the agent.
 * When the client reconnects to Nova or the conversation is opened again, its fastlanes, the events that waited and its questions come to the new session by themselves (`rebound`). `takeOver: true` moves the fastlanes of another session here.
-* `reachable: "always"` keeps the calling session reachable at any time, when the user asked for it: if the session is closed and something waits for it, Nova opens it again in its terminal. `reachable: "normal"` ends that. The user is told about both and can undo them. If Nova refuses, the answer is `status: "reachable_refused"` with `reasonCode` and `hint`, and nothing has changed.
+* `reachable: "always"` keeps the calling session reachable at any time, when the user asked for it: if the session is closed and something waits for it, Nova opens it again in its terminal. `reachable: "normal"` ends that, `reachable: "user_only"` keeps messages of other agents away. The user is told about each change and can undo it. If the user has not written to the session in the last half hour, Nova asks the user first: `reachable.asked` names the level that waits for the answer. If Nova refuses, the answer is `status: "reachable_refused"` with `reasonCode` and `hint`, and nothing has changed.
+* While the user has messages between agents switched on, the waiter also ends when another agent or the user writes to this session (`reason: "agent_message"`, then [`nova.agent_messages`](../app-shell-and-ui/nova-agent-messages.md)). `agentMessages` in the answer says whether something waits already.
 
 ---
 
@@ -33,7 +34,7 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 | `fastlaneId` | `string` | No | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
 | `fastlaneIds` | `array` of `string` | No | — | 1–20 items | **Upcoming release, not published yet.** Instead of fastlaneId: only these fastlanes (1-20 ids from nova.fastlane\_list). Leave both out for everything that wakes this session. Not together with fastlaneId. If your client refuses the array, send the ids as text: "fl\_a,fl\_b". |
 | `takeOver` | `boolean` | No | — | — | **Upcoming release, not published yet.** With fastlaneId or fastlaneIds: take over fastlanes that wake another session - from an ended session of this project at once (with the events that waited), otherwise the user decides in the agents panel. Default false. |
-| `reachable` | `string` | No | — | `always`, `normal` | **Upcoming release, not published yet.** Only when the user asked for it: 'always' keeps this session reachable at any time (persistent) - Nova opens it again when it is closed and something waits for it; 'normal' ends that. Leave out to change nothing. |
+| `reachable` | `string` | No | — | `always`, `normal`, `user_only` | **Upcoming release, not published yet.** Only when the user asked for it: 'always' keeps this session reachable at any time (persistent) - Nova opens it again when it is closed and something waits for it; 'normal' ends that; 'user\_only': other agents cannot write to you. Leave out to change nothing. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

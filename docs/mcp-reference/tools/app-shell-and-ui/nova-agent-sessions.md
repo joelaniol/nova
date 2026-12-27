@@ -21,6 +21,7 @@
 | `waiting_for_user` | It stands at a prompt in its own window. `waitingFor` says `question`, `approval` or `other`. |
 | `resting` | Its turn is over. `backgroundCommand: true` means a command it started in the background still runs. |
 | `stopped_by_user` | You interrupted it. Only you start it again. |
+| `usage_limit` | The plan behind it is used up: every turn fails until `untilUtc`. After that it counts as resting. |
 | `silent` | Codex only: its turn is open, but it has written nothing for 10 minutes. |
 | `unknown` | The program keeps its state in a way this Nova does not know; `problem` names it. |
 
@@ -45,7 +46,7 @@
 
 An agent that is always reachable stays in the list after its session ended, also after a Nova restart.
 
-Nova checks each session's processes itself instead of trusting what the session reports. Sessions appear as soon as their connector talks to Nova; after a Nova restart a session shows up again with its next call.
+Nova checks each session's processes itself instead of trusting what the session reports. Sessions appear as soon as their connector talks to Nova; after a Nova restart a session shows up again with its next call (from 1.0.0-alpha.23 at once, as long as its connector still runs).
 
 Your own session (`isCaller: true`) comes with its folder, conversation id and process details. Other sessions are only summarized: name, `work`, state, client and folder name.
 
@@ -195,7 +196,7 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 ## 4. Operational Best Practices
 
 * **Before taking over work:** look at `work.state` of the session that started it. `working` and `waiting_for_user` mean it is still on it, `resting` that its turn is over. Without `work`, only `exited` in `state` means nobody is working on it any more; `disconnected` means the agent is still running but cannot reach Nova.
-* **Before waiting for another agent:** one that is `stopped_by_user` or `waiting_for_user` does not go on before its user acts.
+* **Before waiting for another agent:** one that is `stopped_by_user` or `waiting_for_user` does not go on before its user acts, and one at its `usage_limit` not before `untilUtc`.
 * **Your own id:** `action: "get"` without `sessionId` returns your own session, including the `sessionId` other tools can refer to.
 * **`unknown` is not `exited`:** an older connector cannot be checked. Treat it as possibly still working.
 * **Your own usage:** `action: "history"` without further arguments returns your session's calls and tokens for today. Nova does not tell agents to save tokens; the numbers are there when you or the user ask for them.
@@ -205,5 +206,6 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 
 ## 5. Related Tools
 
+* [`nova.agent_messages`](nova-agent-messages.md) - write to one of these sessions (upcoming).
 * [`nova.agent_activity_summary`](nova-agent-activity-summary.md)
 * [`nova.app_info`](nova-app-info.md)
