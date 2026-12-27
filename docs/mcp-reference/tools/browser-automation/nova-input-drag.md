@@ -29,7 +29,10 @@
 | `fromY` | `number` | No | — | — | Legacy alias for startY. Prefer startY. If both are provided, values must match. |
 | `toX` | `number` | No | — | — | Legacy alias for endX. Prefer endX. If both are provided, values must match. |
 | `toY` | `number` | No | — | — | Legacy alias for endY. Prefer endY. If both are provided, values must match. |
-| `steps` | `integer` | No | `10` | 1–100 | Number of intermediate mouse move steps (more = smoother drag). |
+| `steps` | `integer` | No | `10` | 1–100 | Number of mouse moves on the way (more = smoother drag). With durationMs and no steps: about one per 16 ms. |
+| `durationMs` | `integer` | No | — | 0–10000 | **Upcoming release, not published yet.** How long the way from start to end takes. Left out: as fast as the page takes the moves. No other agent can click meanwhile, so no longer than needed. |
+| `holdMs` | `integer` | No | `200` | 0–5000 | **Upcoming release, not published yet.** How long the pointer stays on the end point, still pressed, before it lets go (it trembles by a pixel, so a sorting list looks at its target again). Raise it for lists with a longer animation or a zone that opens on hover; 0 lets go at once - on a touch device that flings. |
+| `via` | `array` of `object` | No | — | ≤ 20 items | **Upcoming release, not published yet.** Optional points to pass on the way, in order, e.g. to leave a column sideways first or to open a folder. |
 | `button` | `string` | No | `"left"` | `left`, `middle`, `right` | Mouse button held during drag. |
 
 Capability bundle: `browser_automation` (load it with `nova.tools_bundle(bundle='browser_automation')`).

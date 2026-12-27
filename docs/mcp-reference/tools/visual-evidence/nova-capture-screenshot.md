@@ -69,7 +69,7 @@ Stitches the entire scrollable document vertically (up to 20,000px). Combine wit
 | `highlightSelector` | `string` | No | — | — | Alone: readable crop of this element with a marker. With selector/region: outline it in that capture. ' \>\>\> ' pierces shadow DOM. |
 | `highlights` | `array` of `object` | No | — | 1–20 items | **Upcoming release, not published yet.** Several marks drawn over the page for this picture only, above its dialogs too; nothing is scrolled. With selector/region the crop shows those inside it. The answer's highlights\[\] says per mark whether it was drawn and where; highlightsWarning names missing ones. |
 | `scrollToSelector` | `string` | No | — | — | Scroll this element into view first (no marker); check scrollToSelectorReached in the result. |
-| `selector` | `string` | No | — | — | Crop to this element (scrolled into view; ' \>\>\> ' for shadow DOM). Not with region. Errors if not found, hidden, covered, clipped, or fully transparent (then no image at all). |
+| `selector` | `string` | No | — | — | Crop to this element (scrolled into view; ' \>\>\> ' for shadow DOM). One taller than the window is taken in pieces while the page scrolls (bars that stay in place are hidden meanwhile); what scrolling cannot reach is left out and elementCutWarning says how much. Not with region. Errors if not found, hidden, covered, clipped, or fully transparent (then no image at all). |
 | `cropPaddingPx` | `integer` | No | — | 0–200 | Padding px around an element crop (0-200). |
 | `contextPaddingPx` | `integer` | No | — | 0–200 | Alias of cropPaddingPx. |
 | `cropPadding` | `string` | No | — | `tight`, `comfortable`, `debug` | Padding preset: tight 0 \| comfortable 18 \| debug 32 px. A number wins. |
