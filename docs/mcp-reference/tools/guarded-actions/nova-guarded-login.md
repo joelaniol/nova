@@ -14,6 +14,14 @@ Logging into websites autonomously is fraught with failure states: incorrect cre
 * **Explicit Failure Trapping:** an ASD-detected auth error (`auth.authError`) is a forbidden postcondition and fails verification.
 * **MFA/Identity-Step Handling:** a detected MFA challenge, a federated-login redirect, or a generic identity step (ASD's `auth.mfaChallenge` / `auth.stage` signals) is matched as an **ambiguous** postcondition rather than a plain failure, so `verifyState` comes back `"indeterminate"` instead of `"failed"` and the agent is not told to just retry the same credentials.
 
+**Upcoming in 1.0.0-alpha.23, not published yet:** when the page then waits for the person (confirm on the phone or in an app, a code, a passkey), the call ends at once with `status: "awaiting_user_approval"` instead of an unverified result.
+
+* `approval` says what the page asks for: `kind` (`app`, `code` or `passkey`), `text` (its own sentence), `number` (a number to enter in the app) and `deadlineUtc`, where the page names a time.
+* Nova tells the user with a notification.
+* `wait` holds a background command that ends when the page has gone on or its time is over. [`nova.wait_continue`](../downloads/nova-wait-continue.md) with the `watchId` then says how it ended: `signed_in`, `page_went_on`, `sign_in_form_again`, `timed_out`, `tab_closed` or `tab_taken_over`.
+* The user can type the code or press "Continue" in the tab; it stays with the agent. If the user opens something else there, the tab is theirs and Nova stops watching it.
+* The form must not be sent again meanwhile: that sends the user another request.
+
 * **2FA / MFA Resilient:** Does not crash or panic when two-factor authentication is requested.
 * **Rate-Limit Prevention:** `non_idempotent` retry policy means a failed call is never advised to just retry the same credentials.
 * **Blocker Clearance:** Not automatic by default. Pass `autoDismissBlockers: true` to have Nova dismiss overlays covering the login button, or detect them via `overlayDetected` and dismiss with `nova.cmp_apply`/`nova.dismiss_blockers` yourself.
