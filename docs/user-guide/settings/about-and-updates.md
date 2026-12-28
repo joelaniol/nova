@@ -53,7 +53,17 @@ Versions up to 1.0.0-alpha.20 activate online with a key and email address inste
 
 ---
 
-## 4. Protected Engine Updates (`autoApplyWebViewRuntimeUpdate`)
+## 4. Updates of Nova
+
+* **Check for new versions automatically:** Nova looks for a new version shortly after it starts, about once a day, and shows it in the toolbar and on the **Nova updates** card. **Check for updates** looks right away.
+* **Download and install:** Nova downloads the setup and checks that it is the published file with Nova's signature. Then it asks: **Install now** or **Later**. If an agent is working, Nova waits up to 60 seconds for its current step to finish.
+* **While it installs:** the setup asks for administrator rights and shows its progress. Nova closes and comes back on the new version with your open tabs. If you decline, nothing changes, and you can try again at any time.
+
+> **Available since 1.0.0-alpha.24:** the card says what is happening while the setup starts, for example that Windows is still checking the file, and that the update was postponed when you declined the administrator prompt.
+
+---
+
+## 5. Protected Engine Updates (`autoApplyWebViewRuntimeUpdate`)
 
 Maintaining an up-to-date web rendering engine is essential for safeguarding against newly discovered zero-day browser vulnerabilities:
 
@@ -67,7 +77,7 @@ Maintaining an up-to-date web rendering engine is essential for safeguarding aga
 
 ---
 
-## 5. Runtime Component Health Probe
+## 6. Runtime Component Health Probe
 
 The About panel includes an automated diagnostic probe that tests the health of all core subsystem boundaries:
 
@@ -77,7 +87,7 @@ The About panel includes an automated diagnostic probe that tests the health of 
 
 ---
 
-## 6. Related Documentation
+## 7. Related Documentation
 
 * **[Settings Hub](README.md)** — Main overview of all 14 settings panels.
 * **[Developer Options Settings](developer-options.md)** — DevTools launch behaviors and minidumps.

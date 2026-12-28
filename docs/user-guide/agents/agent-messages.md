@@ -36,7 +36,7 @@ Each agent chooses a short nickname that says what it works on. The name of its 
 What you write here counts as if you had typed it in the agent's own window.
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.24 - not in a published release yet:** your name, agent profiles, the way back from a filter, and a line below the field that appears only when something is unusual.
+> **Available since 1.0.0-alpha.24:** your name, agent profiles, the way back from a filter, and a line below the field that appears only when something is unusual.
 
 * **Your name:** the chat asks once what your agents should call you. Change it later with a click on your name above a message, or in **Settings → AI & agents → Features & plugins → Agent messages**.
 * **Who is that?** Click an agent's round mark or name. Its profile shows the program (Claude, Codex or Antigravity), the project, what it is doing and whether a message reaches it.
@@ -54,7 +54,7 @@ If a question did not get through, it stays visible with the reason. Where it he
 ### Antigravity
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.24 - not in a published release yet:** the hook for Antigravity.
+> **Available since 1.0.0-alpha.24:** the hook for Antigravity.
 
 You do not have to install anything. While agent messages are switched on and Antigravity is on your PC, Nova adds a small hook there and tells you once. Before each step Antigravity then asks Nova whether you wrote to it, so your message arrives even if it has not used Nova yet.
 
@@ -83,7 +83,7 @@ All of them are in **Settings → AI & agents → Features & plugins → Agent m
 | **Messages in a row until Nova stops them** | Ends endless loops. Counted per agent since you last wrote to it; Nova then tells you | 25 |
 | **Keep messages** | Nova deletes older ones by itself | 30 days |
 
-**Your name in the chat** (upcoming in v1.0.0-alpha.24) is what your agents call you. **Sound for new messages** sets when a tone plays. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered.
+**Your name in the chat** (since 1.0.0-alpha.24) is what your agents call you. **Sound for new messages** sets when a tone plays. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered.
 
 The messages are stored only on this PC, and their text is encrypted for your Windows account. What an agent reads becomes part of its conversation with its AI provider. See the [Privacy Policy](../../../PRIVACY.md).
 

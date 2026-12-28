@@ -54,6 +54,16 @@ An agent can sign in for you with a saved login. If the website then wants your 
 
 ---
 
+## 6. When a page asks whether you are human
+
+Some sites first check whether a person is there, for example with an "I am not a robot" box. The agent stops there and asks you, and Nova shows a notification that opens the tab. Solve the check yourself; the agent keeps the tab.
+
+> **Available since 1.0.0-alpha.24:** once you have solved it, the agent goes on by itself, even if it had already stopped working (Claude Code, Codex and Antigravity). Up to alpha.23 you had to tell it.
+
+Agents may tick such a box themselves only if you allow it: **Let agents answer captchas** in the [AI & agents settings](../settings/ai-and-agents.md).
+
+---
+
 ## Related documentation
 
 * [Website and agent permissions](../identity-and-security/permissions.md)

@@ -25,6 +25,10 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 * `reachable: "always"` keeps the calling session reachable at any time, when the user asked for it: if the session is closed and something waits for it, Nova opens it again in its terminal. `reachable: "normal"` ends that, `reachable: "user_only"` keeps messages of other agents away. The user is told about each change and can undo it. If the user has not written to the session in the last half hour, Nova asks the user first: `reachable.asked` names the level that waits for the answer. If Nova refuses, the answer is `status: "reachable_refused"` with `reasonCode` and `hint`, and nothing has changed.
 * While the user has messages between agents switched on, the waiter also ends when the user (`reason: "user_message"`) or another agent (`"agent_message"`) writes to this session (then [`nova.agent_messages`](../app-shell-and-ui/nova-agent-messages.md)). `agentMessages` in the answer says whether something waits already.
 
+**Since 1.0.0-alpha.24:**
+
+* The waiter also ends when a human check (captcha) that one of the session's tabs stands at is gone (`reason: "page_check_gone"`). An agent that has asked its user can end its turn instead of looking again and again. `pageChecks` in the answer lists these tabs; with one of them open, the call hands out a waiter even when no fastlane wakes the session.
+
 ---
 
 ## 2. Parameter Reference

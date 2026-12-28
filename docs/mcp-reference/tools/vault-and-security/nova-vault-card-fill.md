@@ -23,14 +23,16 @@ The answer names the roles that were filled and a `status` (`completed`, `partia
 
 **Since 1.0.0-alpha.23:** without `approvalWaitMinutes` the dialog waits as the user set it. Up to 1.0.0-alpha.22 it waits 10 minutes.
 
+**Since 1.0.0-alpha.24:** `submit` also takes a pay button that is still greyed out or below the visible part of the page; up to 1.0.0-alpha.23 it must be clickable at once. Without `cardId` the card released for the purchase budget is used. Within the budget only that card is filled without asking the user, with or without `submit`.
+
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | Tab ID of the checkout, or 'active'. The tab is locked for agents from the approval on. |
-| `cardId` | `string` | No | — | — | Card id from nova.vault\_card\_list. Optional when exactly one card is stored. |
+| `cardId` | `string` | No | — | — | Card id from nova.vault\_card\_list. Optional when exactly one card is stored, or when the user released one for the purchase budget: then that one is used. |
 | `fields` | `array` of `object` | Yes | — | 1–6 items | The card fields of the form. Each role once; a number field is required; all embedded fields must belong to one payment provider. |
-| `submit` | `object` | No | — | — | Optional pay button to register. The user approves 'fill and pay' in one dialog; afterwards nova.vault\_card\_submit clicks exactly this button (twice at most; once when the purchase budget covers the order). |
-| `submit.selector` | `string` | Yes | — | — | CSS selector of the pay button (button, input type=submit, or link). |
+| `submit` | `object` | No | — | — | Optional pay button to register. It may still be greyed out or below the visible part of the page: shops often release it only once the card is in, and nova.vault\_card\_submit waits for that. The user approves 'fill and pay' in one dialog; afterwards nova.vault\_card\_submit clicks exactly this button (twice at most; once when the purchase budget covers the order). |
+| `submit.selector` | `string` | Yes | — | — | CSS selector of the pay button (button, input type=submit, or link); it should match only that one. |
 | `submit.frameId` | `string` | No | — | — | Frame of the button, when it sits in a frame. |
 | `submit.label` | `string` | No | — | — | The button's visible text, shown to the user in the dialog (e.g. 'Jetzt kaufen'). |
 | `approvalWaitMinutes` | `integer` | No | — | 1–240 | How long Nova's dialog waits for the user before it gives up, in minutes. Leave it out: then it waits as the user set it (normally until answered, at most a day), else 10. Inside run\_sequence the sequence's totalTimeoutMs (at most 30 min) still ends the wait; for a longer one call the tool directly and wait with nova.wait\_continue. |

@@ -34,7 +34,7 @@ A held tab claim or the emergency stop may be blocking work. Check Nova's visibl
 
 ## A page is stuck or asks for human verification
 
-Repeated timeouts or `cdp.renderer_stalled` do not identify the cause on their own. Inspect the visible page. If it shows a CAPTCHA or other verification challenge, handle that step yourself and then ask the agent to continue. Avoid repeatedly dispatching the same action without checking whether it already happened.
+Repeated timeouts or `cdp.renderer_stalled` do not identify the cause on their own. Inspect the visible page. If it shows a CAPTCHA or other verification challenge, handle that step yourself. Claude Code, Codex and Antigravity usually go on by themselves some seconds after the page is back; if the agent does not, ask it to continue. Avoid repeatedly dispatching the same action without checking whether it already happened.
 
 For an unresponsive page without a clear challenge, use [Diagnostics](diagnostics.md). A timeout is not evidence that a site's anti-bot system deliberately froze its renderer.
 

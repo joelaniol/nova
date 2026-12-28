@@ -15,6 +15,8 @@ Use it to pick the `cardId` for [`nova.vault_card_fill`](nova-vault-card-fill.md
 
 ## 2. Parameter Reference
 
+**Since 1.0.0-alpha.24:** `releasedForBudget` is `true` on the card the user released for the purchase budget. It pays without a PIN while the order fits the limits.
+
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 This tool takes no parameters.
 

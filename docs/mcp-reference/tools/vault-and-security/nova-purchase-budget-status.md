@@ -13,6 +13,8 @@ The user decides in Nova's settings whether agents may buy on their own and sets
 
 Use this tool to plan before you shop: it returns `enabled`, `currency` and the amounts `total`, `available`, `reserved`, `committed` and `unresolved` in major units of that currency (for example `12.50`). The figures are a snapshot, not an authorization: Nova checks the order again at the click, and a price that changed in between is checked against the budget once more.
 
+**Since 1.0.0-alpha.24:** `releasedCard` (`id`, `label`, `brand`, `last4`) names the one stored card you may pay with on your own; `null` means every stored card asks the user. `shopStoredPayment` says whether paying with what the shop has on file goes without asking.
+
 When no budget is set or buying on their own is switched off, every purchase asks the user. `budgetReadable: false` means Nova could not read its budget file; buying on their own is then off until the user sets a new budget. The tool also answers while a checkout tab is locked after a card fill.
 
 ---

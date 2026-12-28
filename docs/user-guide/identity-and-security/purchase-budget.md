@@ -2,6 +2,8 @@
 
 > [!NOTE]
 > The budget itself is available since 1.0.0-alpha.21. The limit per order and the monthly budget are **available since 1.0.0-alpha.23.**
+>
+> **Available since 1.0.0-alpha.24:** choosing the card agents may use, and confirming the budget with your Nova PIN.
 
 ---
 
@@ -33,9 +35,13 @@ On the same page, under **Purchase budget**, choose **Set limits**:
 1. **At most per order:** what one order may cost. Empty means no limit per order.
 2. **At most per month** or **At most in total:** what all orders together may cost.
 3. **Budget applies:** *every month anew* (full again on the 1st, nothing left over is carried along) or *once, until used up*.
-4. Choose **Save and turn on**.
+4. **Card agents may use on their own** *(since 1.0.0-alpha.24)*: one of your stored cards, for example a prepaid or throwaway card. It pays without your PIN within the limits. Every other card asks you.
+5. **Also pay with what a shop has stored for you** *(since 1.0.0-alpha.24)*: tick this only if agents may also use a card or PayPal account you saved at a shop. Nova cannot see which one the shop charges.
+6. Enter your Nova PIN *(since 1.0.0-alpha.24)* and choose **Save and turn on**.
 
-The switch **Agents may buy on their own up to these limits** turns it off again at any time. The budget stays when Nova restarts.
+If you set a budget before 1.0.0-alpha.24, choose **Change limits** once and release a card. Until then every stored card asks for your PIN.
+
+The switch **Agents may buy on their own up to these limits** turns it off again at any time. Turning it on again asks for your PIN *(since 1.0.0-alpha.24)*. The budget stays when Nova restarts.
 
 ---
 
@@ -45,13 +51,14 @@ Nova asks you even with a budget when:
 
 * the order is above your limit per order, or more than what is left
 * it is in another currency than the budget
+* the agent uses a card you did not release, or you changed the released card afterwards *(since 1.0.0-alpha.24)*
 * it is a subscription or another recurring charge
 * Nova cannot read a clear final total on the page
 * the page hands on an amount it does not show, or Nova suspects manipulated text
 * the agent does not buy through a click Nova can check
 * the agent already has three purchases under way
 
-The dialog names the reason.
+The dialog names the reason. If the released card has no stored security code, Nova asks you only for that code.
 
 ---
 

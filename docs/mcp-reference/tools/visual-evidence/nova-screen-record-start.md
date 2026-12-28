@@ -36,7 +36,7 @@ The recording ends by itself after `maxDurationSec`, at 2 GB, or when the Nova w
 
 ## 2. Parameter Reference
 
-**Upcoming in 1.0.0-alpha.24, not published yet:** `actionVeil='hidden'` (the default) also hides the words beside Nova's cursor, such as "Step completed". Up to 1.0.0-alpha.23 it hid only the notice that an agent controls the tab.
+**Since 1.0.0-alpha.24:** `actionVeil='hidden'` (the default) also hides the words beside Nova's cursor, such as "Step completed". Up to 1.0.0-alpha.23 it hid only the notice that an agent controls the tab.
 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
