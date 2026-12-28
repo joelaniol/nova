@@ -33,11 +33,11 @@ Only the agent that started the recording can mark it. Read the result with [`no
 | `rect.y` | `number` | Yes | — | — | Top coordinate of the rectangle in CSS pixels. |
 | `rect.width` | `number` | Yes | — | — | Width of the rectangle in CSS pixels. |
 | `rect.height` | `number` | Yes | — | — | Height of the rectangle in CSS pixels. |
-| `check` | `object` | No | — | — | A check this moment shows - Nova compares the two values itself and returns its verdict (ok, reason); only its ok=true may become a tick in a clip. Numbers compare as numbers: spaces and thousands separators ignored, decimal comma or point; a single separator followed by exactly three digits ('17,098', '9.984') is ambiguous without a locale and fails with reason number\_ambiguous. Your own ok can only take the tick away (checkMismatch when Nova disagrees). |
+| `check` | `object` | No | — | — | A check this moment shows - Nova compares the two values itself and returns its verdict (ok, reason); in a clip ok=true becomes a green tick and reason='different' a red cross, any other reason neither. Numbers compare as numbers: spaces and thousands separators ignored, decimal comma or point; a single separator followed by exactly three digits ('17,098', '9.984') is ambiguous without a locale and fails with reason number\_ambiguous. Your own ok can only take the tick away (checkMismatch when Nova disagrees). |
 | `check.item` | `string` | Yes | — | ≤ 120 characters | What is checked, e.g. 'Russia'. |
 | `check.expected` | `string` | Yes | — | ≤ 120 characters | The source value exactly as shown, e.g. '17,098,246'. |
 | `check.actual` | `string` | Yes | — | ≤ 120 characters | The value under test exactly as shown, e.g. '17.098.246'. |
-| `check.unit` | `string` | No | — | ≤ 20 characters | A unit to strip from both ends, e.g. 'km²'. |
+| `check.unit` | `string` | No | — | ≤ 20 characters | A unit to strip from both ends, e.g. 'km²'. Not needed when both values carry the same currency or short unit ('40 €' and '40,00 €' are equal). |
 | `check.tolerance` | `number` | No | `0` | 0–0.1 | Relative tolerance: 0.001 = ±0.1 %. 0 = equal. |
 | `check.expectedLocale` | `string` | No | — | `de`, `en` | How expected is formatted: 'de' (1.234,5) or 'en' (1,234.5). |
 | `check.actualLocale` | `string` | No | — | `de`, `en` | How actual is formatted. |
