@@ -47,6 +47,7 @@ Only the agent that started the recording can mark it. Read the result with [`no
 | `headline` | `string` | No | — | ≤ 80 characters | For role task, step or result: the chapter's headline, about 22 characters ('Excel created.'). Without it a label of up to 40 characters serves. |
 | `kicker` | `string` | No | — | ≤ 32 characters | For role task, step or result: the small line above the headline, one word ('Export'). |
 | `accent` | `string` | No | — | ≤ 80 characters | For role task, step or result: one word of the headline in the accent colour ('Excel'). |
+| `callout` | `string` | No | — | ≤ 60 characters | **Upcoming release, not published yet.** A label the clip points at this place with - a frame, an arrow and two to five words ('New export button'). Needs selector or rect. nova.video\_render shows it with fromMarks=true or callouts='fromMarks'. |
 | `agentId` | `string` | No | — | — | The agentId you started the recording with. |
 
 Capability bundle: `visual_evidence` (load it with `nova.tools_bundle(bundle='visual_evidence')`).

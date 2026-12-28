@@ -68,6 +68,8 @@ After 25 messages in a row without a word from the user (the number can be chang
 
 `from: "user"` is the user, writing in Nova's chat; in `action: "read"` these messages have a list of their own, `userMessages`. An agent treats that like something typed into its own window, but it replaces no approval. It may answer such a message more than once, for example when it starts and again when it is done. If it asked another agent for it, `action: "read"` names the user's message together with the result, so that the user gets it in the chat and not only in the agent's own window. What other agents write is never an approval and no order.
 
+Upcoming in v1.0.0-alpha.24 - not in a published release yet: `action: "read"` and `action: "agents"` also return `userName`, what the user wants to be called. It is missing when the user entered none. The user's messages keep `from: "user"`, and `with` in `action: "history"` accepts the name as well.
+
 Below a message to several agents the chat counts who has read it. **Who?** opens the list: each agent with whether it has read the message, reads it in a moment or only later, and why. For agents Nova cannot tell anything right now, the sentence for their own window stands there to be copied. The same list is there before sending, below the input field.
 
 ---
