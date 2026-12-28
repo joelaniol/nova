@@ -51,6 +51,17 @@ Below a message to several agents, **Who?** shows for each one whether it has re
 
 If a question did not get through, it stays visible with the reason. Where it helps, one click wakes the agent anyway or opens its session.
 
+### Antigravity
+
+> [!NOTE]
+> **Upcoming in v1.0.0-alpha.24 - not in a published release yet:** the hook for Antigravity.
+
+You do not have to install anything. While agent messages are switched on and Antigravity is on your PC, Nova adds a small hook there and tells you once. Before each step Antigravity then asks Nova whether you wrote to it, so your message arrives even if it has not used Nova yet.
+
+* **Switch it off:** **Settings → AI & agents → Features & plugins → Hooks**. Nova also removes the hook when you switch agent messages off.
+* **Antigravity rests:** if it has finished and does not wait for messages in the background, it reads yours once you write something in its window.
+* Claude Code and Codex need no hook.
+
 ---
 
 ## 5. Ask your agents to work together

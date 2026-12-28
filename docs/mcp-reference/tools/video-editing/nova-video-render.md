@@ -51,7 +51,7 @@ Common refusals: `export.no_recording`, `export.still_recording` (stop the recor
 | `filePath` | `string` | No | — | — | Recording to export (absolute path). Omit for your most recent recording. |
 | `format` | `string` | No | `"gif"` | `gif`, `webm`, `mp4`, `png` | gif: an animated clip that plays everywhere, 255 colours (segments, speed, idle, zoom, keys, captions, endCard, maxBytes). webm: the same options as VP8 video in full colour and usually a fraction of the GIF's size - for a chat or a website. mp4: the same options as H.264 video, the safe upload for LinkedIn, Reddit and YouTube (lossless=true: a cut of the recording itself instead). png: one still frame (atMs) for a thumbnail or a README image. |
 | `segments` | `array` of `object` | No | — | ≤ 20 items | Parts of the recording to use, in this order. Omit for the whole recording at normal speed. |
-| `fps` | `integer` | No | `10` | 1–30 | Frames per second of the GIF. |
+| `fps` | `integer` | No | `10` | 1–30 | Frames per second of the clip (gif, webm and mp4). A video of an interface in motion looks smooth at 30; a GIF gets large with every frame. |
 | `width` | `integer` | No | `0` | 0–1920 | Width in pixels (64..1920); 0 keeps the recording's width up to 960. Up to twice the recording's width enlarges it. |
 | `loop` | `boolean` | No | `true` | — | Play the GIF in an endless loop. |
 | `endHoldMs` | `integer` | No | `0` | 0–10000 | Keep the last frame on screen this long at the end. |
