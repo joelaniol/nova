@@ -87,7 +87,7 @@ flowchart TD
     ScanExited -- No --> Reject["Reject Request:\n-32001 Terminal session limit reached (40 max)"]
 ```
 
-1. **Strict Concurrency Ceiling:** Nova caps active agent sessions at **40 concurrent instances** (from 1.0.0-alpha.21, which is not released yet; 8 before).
+1. **Strict Concurrency Ceiling:** Nova caps active agent sessions at **40 concurrent instances** (from 1.0.0-alpha.21; 8 before).
 2. **Automated Exited Eviction:** When a session exits naturally (e.g., the child shell executed `exit`), its record remains temporarily available so the agent can inspect final exit codes via [`nova.terminal_get_state`](../../../../mcp-reference/tools/terminal-ops/nova-terminal-get-state.md).
 3. **Smart Recycling:** If the 40-session limit is reached and a new session is requested, Nova automatically prunes the oldest exited session before evaluating the rejection gate. If all 40 sessions are actively running, the request is rejected with clear remediation guidance.
 

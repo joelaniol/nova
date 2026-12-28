@@ -1,9 +1,9 @@
 # Notes: Your Own Notebook in Nova
 
 > [!NOTE]
-> **Upcoming in 1.0.0-alpha.23, not published yet.**
+> **Available since 1.0.0-alpha.23.**
 >
-> **Kommt mit 1.0.0-alpha.23, noch nicht veröffentlicht.**
+> **Verfügbar seit 1.0.0-alpha.23.**
 
 ---
 
@@ -50,6 +50,7 @@ When an agent has changed a note, it carries a mark until you open it.
 
 ## Related Documentation
 
+* [Explorer](explorer.md)
 * [Files](project-files.md)
 * [Domain Notes](../agents/domain-notes.md)
 * [Tools Overview](README.md)

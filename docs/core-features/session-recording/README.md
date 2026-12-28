@@ -127,8 +127,9 @@ Session recordings are strictly bounded in time, disk footprint, and concurrency
 | Limit Dimension | Constrained Value | Operational Rationale |
 | :--- | :--- | :--- |
 | **Default Duration (TTL)** | 5 minutes (300,000 ms) | Prevents runaway recording sessions from filling disk storage. |
-| **Allowed TTL Range** | 5 seconds to 60 minutes | Flexible window for brief task verification or prolonged audits. |
-| **TTL Extension** | Up to 60 minutes per call | Active sessions can be extended via `nova.session_record_extend`. |
+| **Allowed TTL Range** | 5 seconds to 72 hours | Flexible window for brief task verification or prolonged audits. |
+| **Continuous Recording** (since 1.0.0-alpha.23) | Up to 30 days | Set with `continuousDays`, for one tab or, with `scope='site'`, every tab of a website, within `storageLimitMb`. |
+| **TTL Extension** | Up to 72 hours per call | Active sessions can be extended via `nova.session_record_extend`. |
 | **Concurrent Recordings** | Max 8 simultaneous tabs | Bounded memory usage across multi-tab workspaces. |
 | **Writer Queue Capacity** | 10,000 entries | Drops oldest items under sustained flood while logging gap markers. |
 | **DOM Snapshot Size Cap** | ~256 KB per snapshot | Prevents multi-megabyte string transfers across the JS bridge. |

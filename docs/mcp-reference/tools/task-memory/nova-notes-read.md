@@ -7,7 +7,7 @@ Reads one of the user's notes.
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.notes_read` returns a note's text (without its tag head), its tags, its last change with the author and how many earlier versions Nova keeps. A path that does not exist answers `ok: false` with `reasonCode: notes.not_found`.
 

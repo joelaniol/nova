@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 An agent sometimes learns about an event another way than through its fastlane: its own periodic check, the user, or the site itself. With this tool it tells Nova. Nova counts the misses per fastlane, shows the count in the agents panel and in `nova.fastlane_get` (`misses`), and answers with a suggestion for this kind of source, for example to ask the site's own JSON list with `itemKey` instead of reading a counter, or to add `target.anchor` to a selector. The report changes no contract and wakes nobody; the agent proposes a better source with `nova.fastlane_update`, and the user approves it. The answer is `recorded` with `misses {count, recent}` and `suggestion`, or `not_found` for an unknown fastlane.
 

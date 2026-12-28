@@ -63,7 +63,7 @@ Open the terminal dock anytime by clicking the **Terminal** button in the main t
 | **Collapsed** | Click **Collapse to tab strip** | Minimizes the dock to a compact tab strip above the page while processes continue running. Double-click the strip or drag the handle to expand. |
 | **Hidden** | Click **Hide terminal** or close | Hides the dock entirely. Background sessions remain active in memory. |
 
-* **In the explorer (from 1.0.0-alpha.23, not published yet):** While the [explorer](project-files.md) tab is in front, the terminal is docked at its bottom. Both places remember on their own whether the terminal is shown and how high it is.
+* **In the explorer (from 1.0.0-alpha.23):** While the [explorer](explorer.md) tab is in front, the terminal is docked at its bottom. Both places remember on their own whether the terminal is shown and how high it is.
 * **Detached Windows:** Click **Open in a separate window** on any terminal tab to pop the session out into an independent, multi-monitor desktop window.
 * **Visual Pulse Activity:** When background processes produce output (e.g., test suites finishing or compilers logging errors), a subtle green dot pulses on the terminal tab.
 

@@ -92,7 +92,7 @@ Clicking the agent icon in the top toolbar opens the **Activity Flyout**. It pro
 * The connected client identity (Claude Code, OpenAI Codex, Antigravity).
 * Elapsed lease durations and active tool names.
 * One-click **Release agent** buttons for surgical, tab-by-tab intervention.
-* A **Cancel** button beside each running action (*upcoming in 1.0.0-alpha.23, not published yet*).
+* A **Cancel** button beside each running action (*since 1.0.0-alpha.23*).
 
 ### 4.4 Windows Taskbar & System Tray
 * **Taskbar Overlay Badge:** Nova's taskbar icon displays a small activity badge while agents are running.
@@ -122,6 +122,7 @@ Nova is engineered for co-browsing, meaning human users always retain absolute a
 
 ## Related Documentation
 
+* **[Agents Panel](agents-panel.md)** — What each session is doing and who waits for you.
 * **[Taking Over & Emergency Stop](taking-over-and-emergency-stop.md)** — Step-by-step procedures for live takeover and safety interrupts.
 * **[Connecting an Agent](connecting-an-agent.md)** — Setting up MCP connections and configuring AI assistants.
 * **[Appearance & Performance Settings](../settings/appearance.md)** — Visual customization and assist cursor settings.

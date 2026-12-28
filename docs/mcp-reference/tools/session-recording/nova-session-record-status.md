@@ -18,7 +18,7 @@ Returns the live state, start/expiry timestamps, tab/sandbox binding, and grante
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `recordingId` | `string` | No | — | — | Recording ID returned from session\_record\_start, or a continuous recording's chainId. Omit to list running recordings and open continuous recordings. |
-| `verify` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Check the stopped recording's files and records against its seal (needs recordingId). Reads every record once: seconds for a large recording. |
+| `verify` | `boolean` | No | `false` | — | *Since 1.0.0-alpha.23.* Check the stopped recording's files and records against its seal (needs recordingId). Reads every record once: seconds for a large recording. |
 
 Capability bundle: `session_recording` (load it with `nova.tools_bundle(bundle='session_recording')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

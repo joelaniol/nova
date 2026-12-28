@@ -7,7 +7,7 @@ Moves one of the user's notes, or a folder, into the notes trash.
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.notes_delete` moves a note, or with `folder: true` a folder and everything in it, into Nova's notes trash. Nothing is erased; the user can take it back from there. A path that does not exist answers `ok: false` with `reasonCode: notes.not_found`.
 

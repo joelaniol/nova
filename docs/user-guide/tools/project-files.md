@@ -1,9 +1,9 @@
 # Files: Look Into a Project Folder
 
 > [!NOTE]
-> **Upcoming in 1.0.0-alpha.23, not published yet.**
+> **Available since 1.0.0-alpha.23.**
 >
-> **Kommt mit 1.0.0-alpha.23, noch nicht veröffentlicht.**
+> **Verfügbar seit 1.0.0-alpha.23.**
 
 ---
 
@@ -61,6 +61,7 @@ While the explorer is in front, the [terminal](terminal.md) sits at its bottom i
 
 ## Related Documentation
 
+* [Explorer](explorer.md)
 * [Notes](notes.md)
 * [Integrated Terminal](terminal.md)
 * [Tools Overview](README.md)

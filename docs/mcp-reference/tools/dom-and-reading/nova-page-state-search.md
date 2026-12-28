@@ -53,7 +53,7 @@ What to know before you rely on an answer:
 | `maxStringChars` | `integer` | No | `10000` | 100–100000 | Longer texts are matched on their first maxStringChars characters only (coverage.stringsCut). |
 | `timeoutMs` | `integer` | No | `3000` | 500–20000 | Time budget of the walk inside the page; it stops itself with stopReason timeout. |
 | `redact` | `boolean` | No | `true` | — | true masks values whose path contains a secret-looking key name. false returns the values as the page holds them. |
-| `includeSegments` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Also return each hit's path as structured segments (kind global, prop, symbol, index, mapEntry, setItem, store, storage, json, embedded), for a key the readable path cannot spell unambiguously. Off by default: they repeat the path and grow with its depth. |
+| `includeSegments` | `boolean` | No | `false` | — | *Since 1.0.0-alpha.23.* Also return each hit's path as structured segments (kind global, prop, symbol, index, mapEntry, setItem, store, storage, json, embedded), for a key the readable path cannot spell unambiguously. Off by default: they repeat the path and grow with its depth. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

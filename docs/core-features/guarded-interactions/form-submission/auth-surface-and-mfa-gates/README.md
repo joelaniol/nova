@@ -99,7 +99,7 @@ Nova evaluates authentication results through a deterministic tripartite state m
 3. **`indeterminate` (`auth.mfaChallenge`):**
    * The primary credentials were correct, but the system transitioned to a secondary verification prompt (SMS code, Authenticator TOTP, hardware security key, or push notification).
    * **Account Lockout Prevention:** By classifying MFA as `indeterminate` rather than `failed`, Nova prevents the agent from retrying the primary password. The agent receives actionable feedback indicating that secondary verification is required.
-   * **Upcoming in 1.0.0-alpha.23, not published yet:** when only the person can go on (a confirmation on the phone, a code, a passkey), the answer is `status: "awaiting_user_approval"`. Nova tells the user, and the agent is woken when the page has gone on.
+   * **Since 1.0.0-alpha.23:** when only the person can go on (a confirmation on the phone, a code, a passkey), the answer is `status: "awaiting_user_approval"`. Nova tells the user, and the agent is woken when the page has gone on.
 
 ---
 

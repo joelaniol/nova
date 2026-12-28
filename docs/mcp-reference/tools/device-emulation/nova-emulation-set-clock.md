@@ -7,7 +7,7 @@ Sets the date and time a page sees, and fast-forwards it with its timers, for te
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming.** This tool is part of the next release and not in the published version yet.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.emulation_set_clock` gives one tab its own clock, much like Playwright's `page.clock`. `time` sets the moment the page sees, `advanceMs` skips ahead and fires every `setTimeout` and `setInterval` that falls due, and `paused` lets the date stand still. The clock is in place before the page's first script runs and stays across navigation until you clear it.
 

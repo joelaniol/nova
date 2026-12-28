@@ -39,7 +39,7 @@ All times are on your clock and carry its offset (from 1.0.0-alpha.23). Up to 1.
 | `exited` | The agent session has ended. |
 | `unknown` | Nova cannot check this session, for example an older connector (`relay: "legacy_unverified"`). |
 
-**Upcoming in 1.0.0-alpha.23, not published yet:** three more fields say what an agent calls itself and whether an event can reach its session.
+**Since 1.0.0-alpha.23:** three more fields say what an agent calls itself and whether an event can reach its session.
 
 | Field | Meaning |
 | :--- | :--- |
@@ -209,6 +209,6 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 
 ## 5. Related Tools
 
-* [`nova.agent_messages`](nova-agent-messages.md) - write to one of these sessions (upcoming).
+* [`nova.agent_messages`](nova-agent-messages.md) - write to one of these sessions (since 1.0.0-alpha.23).
 * [`nova.agent_activity_summary`](nova-agent-activity-summary.md)
 * [`nova.app_info`](nova-app-info.md)

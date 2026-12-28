@@ -1,97 +1,72 @@
-# Session Recordings & Time-Travel Debugging
+# Session Recordings
 
 > [!NOTE]
-> Nova AI Workspace includes a forensic **Session Recording** engine designed for developers, QA testers, and AI agents. It captures high-fidelity event streams within browser tabs—including network traffic, console output, JavaScript exceptions, user/agent clicks, and DOM snapshots—allowing you to diagnose complex failures post-mortem without re-running destructive actions.
+> A session recording keeps what a tab did: requests, console output, errors, clicks and copies of the page. You or your agent can look into it afterwards, without repeating the action that failed.
 
 ---
 
-## 1. What Is Session Recording?
+## 1. What It Is For
 
-When an automated workflow fails, a web application throws an unexpected error, or a form submission silently breaks, traditional logs rarely explain *why*. Session Recording acts like a tamper-resistant black box flight recorder for web browsing:
+* A form was sent and nothing happened. What did the server answer?
+* A page shows an error only now and then. What was different that time?
+* A website changed. Which of its requests look different today?
 
-* **Complete Event Streams:** Captures network request headers and bodies, DevTools console messages, unhandled promise rejections, window resizing, navigation history, and DOM mutations.
-* **Correlated Interactions:** Maps exact physical and simulated clicks, keyboard inputs, and scrolls directly to the resulting network responses and DOM state changes.
-* **Capture-Time Secret Redaction:** Passwords, authentication headers (`Authorization: Bearer ...`), API keys, and DPAPI-stored credentials are automatically masked *before* writing to disk.
-* **Encrypted Storage:** Recordings are written as line-by-line **AES-256-GCM** encrypted streams (`.jsonl`), with data encryption keys (DEK) protected by the Windows Data Protection API (DPAPI).
+An agent makes the recording and reads it. You ask in plain words:
 
-```
-+-----------------------------------------------------------------------------------+
-|  [A: Work] [Tab 1: Checkout (REC)] [+]                                   [_][O][X]|
-+-----------------------------------------------------------------------------------+
-|  [<-] [->] [Reload] | https://app.example.com/checkout  [REC Active] | [Menu]     |
-+-----------------------------------------------------------------------------------+
-|                                                                                   |
-|  Active Recording: rec-9b41a82f                                                  |
-|  Status: Recording (00:02:14 elapsed, 142 events, 3.4 MB)                        |
-|                                                                                   |
-|  Captured Streams:                                                                |
-|  * [x] Network requests (38 captured, authorization masked)                      |
-|  * [x] Console output & runtime errors (2 errors detected)                        |
-|  * [x] User and Agent interactions (14 clicks, 2 form fills)                      |
-|  * [x] DOM snapshots (4 automatic keyframe captures)                             |
-|                                                                                   |
-|  Actions: [ Pause ]  [ Snapshot DOM Now ]  [ Stop & Save ]  [ Export .novarec ]   |
-+-----------------------------------------------------------------------------------+
-```
+* "Record this tab, then repeat the search and tell me why it fails."
+* "Record this website for two weeks and tell me which errors keep coming back."
 
 ---
 
-## 2. Starting & Stopping Recordings
+## 2. While a Recording Runs
 
-### Starting a Recording
-1. **From the Main Menu:** Select **Menu → Tools → Start session recording**.
-2. **From the Tab Context Menu:** Right-click any active tab and select **Record tab activity**.
-3. **Agent-Initiated:** Autonomous AI agents can start recordings programmatically before executing sensitive or multi-step operations using [`nova.session_record_start`](../../mcp-reference/tools/session-recording/nova-session-record-start.md).
-
-### Live Visual Indicators
-* **Tab Strip Indicator:** An active recording tab displays a distinct red recording badge `(REC)` directly beside its favicon.
-* **URL Bar Badge:** The status section of the address bar shows an active **Recording** chip. Clicking this badge opens the quick-control flyout to view live event counts, trigger an immediate DOM snapshot, or stop the recording.
-
-### Stopping a Recording
-* Click the recording chip in the URL bar and select **Stop & Save**, or select **Menu → Tools → Stop session recording**.
-* The recording session is sealed, its encryption keys are committed, and its manifest is indexed in the local session database.
+* A recording dot appears in Nova's toolbar. Click it to see **Active recordings** and what is recorded, and to **Stop** one.
+* Long recordings are also listed in the [agents panel](../agents/agents-panel.md) under **Continuous recordings**, with the time left and the space used.
 
 ---
 
-## 3. Investigating Failures Post-Mortem
+## 3. Record for Days or Weeks
 
-Once a session is recorded, you and your AI agents can inspect it without mutating the live webpage or re-submitting transactions:
+> **Available since 1.0.0-alpha.23.**
 
-### 1. Correlating Interactions with Network Failures
-* Review the chronological timeline of actions. For example, locate the exact timestamp when the `#submit-order` button was clicked.
-* Inspect the outgoing `POST /api/v1/orders` request immediately following that click. Inspect response status codes (e.g. `500 Internal Server Error`), payload sizes, and server error bodies.
+A recording can run for up to 30 days, for one tab or for every tab of one website, within a storage limit. Nova tells you when it starts, is extended, nears its end and ends. If the agent set it up that way, it continues after a restart of Nova.
 
-### 2. Identifying Silent JavaScript Errors
-* Filter the event stream for `errors.jsonl` and `console.jsonl`.
-* Inspect client-side exceptions (such as `Uncaught TypeError: Cannot read properties of undefined`) that prevented UI updates even when network requests succeeded.
+Over such a time an agent can keep an overview instead of the raw traffic: the shape of a site's API, its errors grouped by kind, or which logins and tokens the site uses, never their values.
 
-### 3. Reviewing DOM Snapshots
-* Nova automatically captures a complete DOM snapshot immediately before and after significant interactions.
-* Inspect DOM snapshots to see whether form fields had CSS validation error classes (`.is-invalid`), whether hidden modal dialogs were obscuring buttons, or whether disabled attributes were present.
+> [!IMPORTANT]
+> A recording can contain anything the page showed or sent, including personal data. Record only your own accounts, or with permission. See the [Acceptable Use Policy](../../../ACCEPTABLE-USE.md).
 
 ---
 
-## 4. Privacy, Security & Quota Controls
+## 4. Settings and Privacy
 
-Session recordings capture extensive data. Nova provides comprehensive privacy protections configurable in **Menu → Settings → Session recording**:
+Open **Settings → Developer options → Debug & recording → Session recording**:
 
-* **Master Switch:** Enable or disable session recording globally. When disabled, all recording attempts (including agent MCP calls) are blocked.
-* **Toolbar Indicator:** Toggle whether the recording indicator is visible in the window chrome.
-* **Storage Quota:** Configure the maximum disk space allocated for recordings (e.g. `1024 MB`). When the quota is reached, oldest recordings are automatically pruned.
-* **Auto-Purge Retention:** Automatically purge recordings older than a specified number of days (e.g. `7 days`).
-* **Concurrent Recordings Limit:** Prevent performance degradation by limiting how many tabs can record simultaneously (default: `2`).
-* **Permission Classes:** Selectively enable or disable specific event streams:
-  * *Network CDP:* Network headers and payloads.
-  * *Console & Errors:* Developer console and runtime crashes.
-  * *Interactions:* Clicks, scrolls, and key presses.
-  * *DOM Snapshots:* Full-page structural snapshots.
+| Setting | What it does |
+|---|---|
+| **Allow session recording** | Switches session recordings on or off, for agents too |
+| **Show recording indicator in toolbar** | Shows the recording dot |
+| **Auto-delete after (days)** | Nova deletes older recordings by itself; 7 days at first |
+| **Storage limit (MB)** | Space all recordings may use together |
+| **Maximum concurrent recordings** | How many may run at once |
+| **Default capture scope** | What is captured without further prompts whenever a recording starts |
+| **Timestamp recordings by an outside authority** *(since 1.0.0-alpha.23)* | See below; off at first |
+
+Recordings are stored only on this PC, and every entry is encrypted for your Windows account.
 
 ---
 
-## 5. Exporting & Sharing Recordings
+## 5. Pass a Recording On
 
-* **Export Archive:** In the recording manager, select **Export recording** to package the encrypted session into a portable `.novarec` archive.
-* **Sanitized Audit Export:** Export a redacted JSON summary containing timing, request URLs, and error messages for bug reports without embedding confidential session state.
+Ask your agent to export it:
+
+* "Export this recording as a HAR file." The developer tools of other browsers can open it.
+* "Export it as a package someone else can check." *(since 1.0.0-alpha.23)* The other person can check without Nova that nothing was changed.
+* "Put these three recordings into one case file." *(since 1.0.0-alpha.23)* It comes with a report and a common timeline.
+
+With the **timestamp** switched on, an outside authority confirms that a finished recording existed at that time. Nova sends it only a checksum, nothing of the content.
+
+An export is readable, unlike the recording itself. Look through it before you pass it on.
 
 ---
 

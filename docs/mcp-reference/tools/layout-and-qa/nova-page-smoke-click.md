@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.page_smoke_click` is a smoke test for a page after a change. It clicks every visible button, tab, menu item, switch and checkbox once with real mouse clicks, including those in dialogs and menus that open on the way, and reports one outcome per element: `script_error`, `http_error`, `no_effect`, `not_clicked`, `write_blocked`, `navigated` or `ok`.
 

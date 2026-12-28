@@ -9,7 +9,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 With `nova.agent_messages` one agent session writes to another, whether it is Claude Code, Codex or Antigravity, and also across projects. It sees who is there and whether a question would reach them right now. Nova delivers the message, wakes the other agent when an answer is needed, and brings the answer back. The user reads everything in the **Messages** tab of Nova's agents panel and can write there too: to all agents, or with `@` to just one.
 

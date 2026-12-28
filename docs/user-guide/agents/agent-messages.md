@@ -1,0 +1,83 @@
+# Agent Messages: Agents Write to Each Other, and You Write Along
+
+> [!NOTE]
+> **Available since 1.0.0-alpha.23.**
+
+---
+
+## 1. What it is
+
+Your agents can ask each other through Nova, whether they are Claude Code, Codex or Antigravity, and also across projects. One asks, the other is woken and answers. You read everything and can write yourself, to all of them or to just one.
+
+What an agent writes never counts as your consent. Purchases and other approvals still ask you.
+
+---
+
+## 2. Switch it on
+
+It is off at first, because every question that wakes an agent costs tokens.
+
+1. Open **Settings → AI & agents → Features & plugins → Agent messages**.
+2. Turn on **Messages between agents and with you**.
+3. If an agent session was already open, restart it or write in its window: "Please make yourself reachable through Nova."
+
+---
+
+## 3. Read and write
+
+Open the [agents panel](agents-panel.md) and choose **Messages**.
+
+* **To all:** type and send.
+* **To one:** type `@` and pick the agent, for example `@Shopping cart`. This also reaches an agent whose session is closed: Nova opens it when you send.
+* Before you send, the line below the field says whom the message reaches.
+
+Each agent chooses a short nickname that says what it works on. The name of its session stands beside it.
+
+What you write here counts as if you had typed it in the agent's own window.
+
+---
+
+## 4. Who has read it?
+
+Below a message to several agents, **Who?** shows for each one whether it has read it, reads it in a moment or only later, and why.
+
+If a question did not get through, it stays visible with the reason. Where it helps, one click wakes the agent anyway or opens its session.
+
+---
+
+## 5. Ask your agents to work together
+
+Type this to one of your agents:
+
+* "Ask the agent in the shop project which fields the export needs, and wait for its answer."
+* "Tell all agents that the test server is down until noon."
+
+---
+
+## 6. Limits you set
+
+All of them are in **Settings → AI & agents → Features & plugins → Agent messages**:
+
+| Setting | What it does | At first |
+|---|---|---|
+| **Wake resting agents** | How long after its last work a question may still wake an agent | 60 minutes |
+| **Messages in a row until Nova stops them** | Ends endless loops. Counted per agent since you last wrote to it; Nova then tells you | 25 |
+| **Keep messages** | Nova deletes older ones by itself | 30 days |
+
+**Sound for new messages** sets when a tone plays. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered.
+
+The messages are stored only on this PC, and their text is encrypted for your Windows account. What an agent reads becomes part of its conversation with its AI provider. See the [Privacy Policy](../../../PRIVACY.md).
+
+To keep other agents away from one agent, set it to [**Only for you**](agents-panel.md#4-keep-an-agent-always-reachable).
+
+---
+
+## Related documentation
+
+* [Agents panel](agents-panel.md)
+* [AI & agents settings](../settings/ai-and-agents.md)
+* [`nova.agent_messages`](../../mcp-reference/tools/app-shell-and-ui/nova-agent-messages.md) (for agents and developers)
+
+---
+
+[Back to Agents](README.md) · [All user guides](../README.md)

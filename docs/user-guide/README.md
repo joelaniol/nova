@@ -7,9 +7,9 @@ New here? Start with [Your first five minutes](../getting-started/quickstart.md)
 | Section | What you can find here |
 |---|---|
 | [Browser](browser/README.md) | Tabs and windows, favorites, history, downloads, private browsing and shortcuts |
-| [Identity & security](identity-and-security/README.md) | Passwords, permissions, certificates, sandboxes and proxies |
-| [Agents](agents/README.md) | Connection, watching work, taking over, emergency stop, Domain Notes and onboarding |
-| [Tools](tools/README.md) | Terminal, transcription, OCR, tabular data, documents, fastlanes and connectors |
+| [Identity & security](identity-and-security/README.md) | Passwords, purchase budget, permissions, certificates, sandboxes and proxies |
+| [Agents](agents/README.md) | Connection, agents panel, messages between agents, questions and approvals, taking over, emergency stop, Domain Notes and onboarding |
+| [Tools](tools/README.md) | Explorer, fastlanes, files, notes, terminal, screenshots, recordings, transcription, OCR, documents and connectors |
 | [Settings](settings/README.md) | Workspace preferences, 14 settings panels, storage persistence and agent governance |
 
 Some topics currently have a short starting page linking to existing documentation. These pages say when their detailed user guide is still being prepared.

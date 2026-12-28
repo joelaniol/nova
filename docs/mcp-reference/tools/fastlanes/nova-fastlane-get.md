@@ -22,12 +22,12 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `fastlaneId` | `string` | No | — | ≤ 32 characters | Fastlane id from nova.fastlane\_create or nova.fastlane\_list (e.g. 'fl\_3f9a1c2b7d4e'). |
-| `fastlaneIds` | `array` of `string` | No | — | 1–20 items | **Upcoming release, not published yet.** Instead of fastlaneId: several fastlanes in one call, as status only. |
-| `outputDetail` | `string` | No | — | `full`, `status` | **Upcoming release, not published yet.** 'status' for a check (default with fastlaneIds), 'full' with contract, briefing, revisions and activity (default with fastlaneId). |
-| `logLimit` | `integer` | No | — | 0–200 | **Upcoming release, not published yet.** How many log lines, newest first (default 20, for a status 3; 0 leaves the log out). The log keeps 14 days. |
-| `logSince` | `string` | No | — | — | **Upcoming release, not published yet.** Only lines that changed after this time (ISO 8601), e.g. the newest atUtc or lastUtc of your last read. |
-| `diffFrom` | `integer` | No | — | ≥ 1 | **Upcoming release, not published yet.** Compare the contract of this revision (from 'revisions') with diffTo; the answer's diff has '+ ' and '- ' lines. |
-| `diffTo` | `integer` | No | — | ≥ 1 | **Upcoming release, not published yet.** The revision diffFrom is compared with; default the newest (waiting, else running). |
+| `fastlaneIds` | `array` of `string` | No | — | 1–20 items | *Since 1.0.0-alpha.23.* Instead of fastlaneId: several fastlanes in one call, as status only. |
+| `outputDetail` | `string` | No | — | `full`, `status` | *Since 1.0.0-alpha.23.* 'status' for a check (default with fastlaneIds), 'full' with contract, briefing, revisions and activity (default with fastlaneId). |
+| `logLimit` | `integer` | No | — | 0–200 | *Since 1.0.0-alpha.23.* How many log lines, newest first (default 20, for a status 3; 0 leaves the log out). The log keeps 14 days. |
+| `logSince` | `string` | No | — | — | *Since 1.0.0-alpha.23.* Only lines that changed after this time (ISO 8601), e.g. the newest atUtc or lastUtc of your last read. |
+| `diffFrom` | `integer` | No | — | ≥ 1 | *Since 1.0.0-alpha.23.* Compare the contract of this revision (from 'revisions') with diffTo; the answer's diff has '+ ' and '- ' lines. |
+| `diffTo` | `integer` | No | — | ≥ 1 | *Since 1.0.0-alpha.23.* The revision diffFrom is compared with; default the newest (waiting, else running). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

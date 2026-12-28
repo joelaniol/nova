@@ -111,6 +111,7 @@ Click **Export vault backup** to save your credentials into a password-protected
 
 ## Related Documentation
 
+* **[Purchase Budget](purchase-budget.md)** — Payment cards, and what agents may buy on their own.
 * **[Core Features: Password Vault & Secrets](../../core-features/privacy/vault-and-secrets/README.md)** — Cryptographic architecture, DPAPI key derivation, and threat model.
 * **[Certificates, Authentication & Native Prompts](certificates-and-auth.md)** — HTTP server sign-in and client certificates.
 * **[Sandboxes & Profiles](sandboxes-and-profiles.md)** — Isolating sessions and credentials across distinct profiles.

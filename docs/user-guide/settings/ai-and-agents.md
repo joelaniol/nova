@@ -57,10 +57,8 @@ To prevent rogue automation from interfering with your active work, Nova provide
   * **Browser-only (Recommended):** Restricts the agent strictly to web browsing, tab navigation, and DOM interaction. Local shell commands and filesystem access through Nova's terminal dock are disabled.
   * **Filesystem Access:** Allows the agent to read and write files within designated working directories.
   * **Full Terminal Access:** Enables agent execution of CLI commands and terminal runners.
-  * **Upcoming in 1.0.0-alpha.23, not published yet:** Until you choose a mode here, a Claude Code session that is opened again keeps the access it already had. A mode you chose applies to it as well.
-* **Approval Timeout:** Configures how long Nova waits for you to respond to an interactive confirmation prompt:
-  * `0` (Default): Waits indefinitely until you click **Allow** or **Deny**.
-  * `5 – 3600 seconds`: Automatically denies and cancels the action if you do not respond within the designated window, preventing unattended workflows from hanging indefinitely.
+  * **Since 1.0.0-alpha.23:** Until you choose a mode here, a Claude Code session that is opened again keeps the access it already had. A mode you chose applies to it as well.
+* **Unanswered questions:** With **Wait for my answer** (default) a question stays open until you decide. Otherwise Nova denies it after the time in **Deny if unanswered after (seconds)**, from 5 to 3600. The gear in the approval dialog sets the same. See [Questions and approvals](../agents/questions-and-approvals.md).
 
 ---
 
@@ -97,7 +95,15 @@ flowchart LR
 
 ---
 
-## 6. Shared Knowledge Board
+## 6. Agent Messages
+
+> **Available since 1.0.0-alpha.23.**
+
+Under **Features & plugins → Agent messages** you let your agents write to each other through Nova and write along yourself. It is off by default. Here you also set who may be woken, how many messages in a row are allowed, how long they are kept and when a tone sounds. See [Agent messages](../agents/agent-messages.md).
+
+---
+
+## 7. Shared Knowledge Board
 
 Under the **Knowledge board** sub-tab, you can enable Nova's experimental multi-agent memory feature:
 
@@ -107,7 +113,7 @@ Under the **Knowledge board** sub-tab, you can enable Nova's experimental multi-
 
 ---
 
-## 7. Immediate Intervention: Emergency Stop
+## 8. Immediate Intervention: Emergency Stop
 
 If an agent behaves unexpectedly, you have two primary ways to take back control immediately:
 
@@ -116,7 +122,7 @@ If an agent behaves unexpectedly, you have two primary ways to take back control
 
 ---
 
-## 8. Related Documentation
+## 9. Related Documentation
 
 * **[Settings Hub](README.md)** — Main overview of all 14 settings panels.
 * **[Agent Governance & MCP](agent-governance-and-mcp.md)** — Programmatic settings access and curated keys.

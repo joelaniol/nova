@@ -61,6 +61,8 @@ The Notification Center provides full control over your inbox:
 * **Dismissing Individual Alerts:** Click the **Dismiss** (`X`) button on any item to remove it from the active inbox view.
 * **Clear All Notifications:** Click **Clear all** at the top of the drawer to dismiss all historical alerts in a single action.
 * **Filtering:** Switch between viewing all notifications or only unread items.
+* **What the bell counts** *(since 1.0.0-alpha.23)*: Only what needs you, such as open questions, approvals, failures and disturbances that still last. What an agent is taking care of is in the list without a mark.
+* **Fastlane messages** *(since 1.0.0-alpha.23)*: The gear in the panel sets which ones you get, by kind and per fastlane. See [Choose which notifications you get](../tools/fastlanes.md#9-choose-which-notifications-you-get).
 
 ---
 

@@ -23,9 +23,9 @@ This programmatic close skips the "Close Nova?" confirmation prompt that a human
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `force` | `boolean` | No | `false` | — | Exit immediately even if the UI thread is unresponsive (shortens the internal shutdown watchdog). Normal shutdown still runs cleanup; only set this if a graceful quit appears to hang. |
 | `reason` | `string` | No | — | — | Optional free-text reason: recorded in the app log and named to agents in the announcement. |
-| `announceSeconds` | `integer` | No | `0` | 0–300 | **Upcoming release, not published yet.** Seconds Nova works on before it quits, while each other agent hears of the restart once with its next call (restartNotice). Skipped when no other agent called in the last 5 minutes: Nova then quits at once (shuttingDown=true). Not with force. |
-| `backWithinSeconds` | `integer` | No | — | 30–900 | **Upcoming release, not published yet.** You start Nova again within this many seconds. Until then agent calls do not start it: they wait up to 90 s and are then answered nova.restarting, not executed. Nova's start ends this early. Left out: the next agent call starts Nova. |
-| `cancel` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Take back a restart announced with announceSeconds, as long as Nova has not begun to quit. Alone, without the other options. |
+| `announceSeconds` | `integer` | No | `0` | 0–300 | *Since 1.0.0-alpha.23.* Seconds Nova works on before it quits, while each other agent hears of the restart once with its next call (restartNotice). Skipped when no other agent called in the last 5 minutes: Nova then quits at once (shuttingDown=true). Not with force. |
+| `backWithinSeconds` | `integer` | No | — | 30–900 | *Since 1.0.0-alpha.23.* You start Nova again within this many seconds. Until then agent calls do not start it: they wait up to 90 s and are then answered nova.restarting, not executed. Nova's start ends this early. Left out: the next agent call starts Nova. |
+| `cancel` | `boolean` | No | `false` | — | *Since 1.0.0-alpha.23.* Take back a restart announced with announceSeconds, as long as Nova has not begun to quit. Alone, without the other options. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
 

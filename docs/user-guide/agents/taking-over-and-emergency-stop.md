@@ -46,7 +46,7 @@ If you want to take over manual control of a tab without aborting the agent's en
 
 ### 2.3 Cancelling One Action
 
-> **Upcoming in 1.0.0-alpha.23, not published yet.**
+> **Available since 1.0.0-alpha.23.**
 
 To end a single action and let the agent go on with the rest, click the activity display in the address bar and choose **Cancel** beside the running action. The agent is told that you stopped it and what had already happened, so it does not simply repeat it. The action stays in the list as *Cancelled by you*.
 

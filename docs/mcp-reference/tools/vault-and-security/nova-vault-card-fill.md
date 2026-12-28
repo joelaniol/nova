@@ -21,7 +21,7 @@ The answer names the roles that were filled and a `status` (`completed`, `partia
 
 ## 2. Parameter Reference
 
-**Upcoming in 1.0.0-alpha.23, not published yet:** without `approvalWaitMinutes` the dialog waits as the user set it. Up to 1.0.0-alpha.22 it waits 10 minutes.
+**Since 1.0.0-alpha.23:** without `approvalWaitMinutes` the dialog waits as the user set it. Up to 1.0.0-alpha.22 it waits 10 minutes.
 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |

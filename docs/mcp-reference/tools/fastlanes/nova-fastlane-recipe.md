@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 A recipe holds logic a fastlane condition cannot express: parse a price and compare it with a limit, look at the page before waking anyone, decide whether an event is worth the agent's time. It is real JavaScript with `async`/`await`, and it defines top-level functions: `onEvent(event, ctx)` returns `{verdict: 'wake' | 'quiet' | 'later' | 'drop', summary, fields}` (`later`: wakes nobody, the agent's next claim brings the event along), `run(input, ctx)` does a job, `onTrouble(trouble, ctx)` repairs a trouble. `ctx.call(toolName, args)` calls a Nova tool and returns its result, or throws an Error with `.code` that the script can catch; `ctx.log(...)` and `ctx.now()` complete it.
 

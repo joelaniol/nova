@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 A run that a fastlane starts (`delivery: {wake: 'run'}`) has Nova's tools only, no shell of its own. When its job needs the project's own scripts or git - a sync script every six hours, then a commit - the fastlane lists those programs in its contract: `execution.workDir` (the folder they start in) and `execution.commands`, for example `[{id: 'sync', program: 'python', args: ['tools/sync.py']}, {id: 'commit', program: 'git', args: ['commit', '-m', '{message}', '--', 'data/orders.json']}]`. When the fastlane is set up, Nova turns a program name into the full path of the `.exe` it finds now and writes it into the contract, and the user approves the folder and every program. A program is always a `.exe`; a shell, a `.cmd`, `.bat` or `.ps1` is refused. An argument written as `{name}` is a parameter.
 

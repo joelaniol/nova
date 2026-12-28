@@ -21,9 +21,9 @@ Each fastlane with its state (`pending_user_approval`, `active`, `paused`, `reje
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `query` | `string` | No | — | ≤ 200 characters | **Upcoming release, not published yet.** Words to find, e.g. 'vinted 401' or a site; any of them is enough. |
-| `state` | `string` | No | — | `pending_user_approval`, `active`, `paused`, `rejected`, `deleted` | **Upcoming release, not published yet.** Only fastlanes in this state; 'deleted' lists the ones deleted or merged lately, which nova.fastlane\_create(restore) brings back. |
-| `project` | `string` | No | — | — | **Upcoming release, not published yet.** Only fastlanes of this project (the folder name of the session they wake, e.g. 'card\_manager'; case does not matter). |
+| `query` | `string` | No | — | ≤ 200 characters | *Since 1.0.0-alpha.23.* Words to find, e.g. 'vinted 401' or a site; any of them is enough. |
+| `state` | `string` | No | — | `pending_user_approval`, `active`, `paused`, `rejected`, `deleted` | *Since 1.0.0-alpha.23.* Only fastlanes in this state; 'deleted' lists the ones deleted or merged lately, which nova.fastlane\_create(restore) brings back. |
+| `project` | `string` | No | — | — | *Since 1.0.0-alpha.23.* Only fastlanes of this project (the folder name of the session they wake, e.g. 'card\_manager'; case does not matter). |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

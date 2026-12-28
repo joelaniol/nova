@@ -42,9 +42,9 @@ Explore how Nova acts, verifies and learns; identify its helper processes; or lo
 | Section | What it covers |
 |---|---|
 | [Browser](user-guide/browser/README.md) | Tabs, favorites, history, downloads, private browsing and shortcuts |
-| [Identity & security](user-guide/identity-and-security/README.md) | Passwords, permissions, certificates, sandboxes and proxies |
-| [Agents](user-guide/agents/README.md) | Connection, watching work, taking over, Domain Notes and onboarding |
-| [Tools](user-guide/tools/README.md) | Terminal, transcription, OCR, tabular data, documents, fastlanes and connectors |
+| [Identity & security](user-guide/identity-and-security/README.md) | Passwords, purchase budget, permissions, certificates, sandboxes and proxies |
+| [Agents](user-guide/agents/README.md) | Connection, agents panel, messages between agents, questions and approvals, taking over, Domain Notes and onboarding |
+| [Tools](user-guide/tools/README.md) | Explorer, fastlanes, files, notes, terminal, screenshots, recordings, transcription, OCR, documents and connectors |
 | [Settings](user-guide/settings/README.md) | Workspace preferences, 14 settings panels, storage persistence and agent governance |
 
 ## Agent integration

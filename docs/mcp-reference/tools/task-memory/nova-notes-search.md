@@ -7,7 +7,7 @@ Finds the user's notes by title, tag or text.
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.notes_search` returns the notes whose title, tags or text contain `query`, newest change first, each with a short snippet around the match and who changed it last. Without `query` it lists every note and every folder. `tag` and `folder` narrow the result; `hasMore` says when more than `limit` notes match.
 

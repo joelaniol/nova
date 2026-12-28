@@ -77,7 +77,7 @@ Under **Settings → Privacy & Security → Browser Identity**, Nova allows you 
 ## 5. Tracking Prevention
 
 > [!NOTE]
-> **Coming with 1.0.0-alpha.21, not released yet.** The installed version and the auto-updater do not offer this card before that release.
+> **Available since 1.0.0-alpha.21.**
 
 Under **Settings → Privacy & Security → Privacy → Tracking prevention** you choose how strictly Nova keeps trackers away from the pages you visit. It is the tracking prevention built into the browser engine Nova uses (the same as in Microsoft Edge).
 

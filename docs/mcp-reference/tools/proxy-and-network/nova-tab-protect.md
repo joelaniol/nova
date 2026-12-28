@@ -10,7 +10,7 @@
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.tab_protect` with `mode: "read_only"` stops every request of the tab that would write (anything but GET, HEAD and OPTIONS), in the page, its iframes and its pop-ups. GraphQL queries sent by POST still pass, mutations do not. `blockUrls` stops further addresses whatever their method, for example a logout link. Printing, file choosers and clipboard writes do nothing. Clicking and typing stay free.
 

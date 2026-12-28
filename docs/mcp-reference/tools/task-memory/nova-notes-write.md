@@ -7,7 +7,7 @@ Creates or replaces one of the user's notes.
 ## 1. Overview
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.23 - not in a published release yet.** The current setup does not have this tool.
+> **Available since 1.0.0-alpha.23.**
 
 `nova.notes_write` writes a note's whole text in Markdown and creates missing folders. The text before is kept as a version the user can restore in the explorer, and the user sees a mark on the note until they open it. `tags` replaces the note's tags; leaving it out keeps them, `[]` removes them. The answer says whether the note was `created`, whether anything `changed` (false when text and tags were already so) and whether a version was kept.
 

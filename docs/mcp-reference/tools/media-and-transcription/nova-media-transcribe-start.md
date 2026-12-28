@@ -19,7 +19,7 @@ Transcribes local audio or video files into text entirely on-device using local 
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `path` | `string` | Yes | — | — | Absolute path of the audio or video file to transcribe. |
 | `language` | `string` | No | — | — | Spoken language as an ISO code, e.g. 'de' or 'en'; a region ('de-CH') is taken as its language. Omit to detect it, which costs roughly 18% more time and is less reliable on short clips. |
-| `words` | `string` | No | — | ≤ 400 characters | **Upcoming release, not published yet.** Names and terms you expect to hear, separated by commas, e.g. 'Nova, Outrider, Fastlane, Stuttgart'. The recognizer then prefers these spellings; use it for dialect, names and product terms. It only leans on them: some words come out right that did not before, now and then others run together, so name few and check what matters. |
+| `words` | `string` | No | — | ≤ 400 characters | *Since 1.0.0-alpha.23.* Names and terms you expect to hear, separated by commas, e.g. 'Nova, Outrider, Fastlane, Stuttgart'. The recognizer then prefers these spellings; use it for dialect, names and product terms. It only leans on them: some words come out right that did not before, now and then others run together, so name few and check what matters. |
 | `model` | `string` | No | — | — | Substring of the model file name to prefer, e.g. 'small'. Omit to use the most accurate model installed. |
 | `waitMs` | `integer` | No | `0` | 0–30000 | Wait up to this many milliseconds for the job to finish before returning, so a short recording needs only this one call. On timeout the jobId is returned and the job keeps running. |
 

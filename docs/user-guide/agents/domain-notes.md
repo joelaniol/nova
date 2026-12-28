@@ -48,7 +48,7 @@ You can inspect and create Domain Notes directly from the browser window:
      * **Warn the agent:** Injects a prominent warning banner into subsequent tool results on this origin.
      * **MUST read (AAG Gate):** Hard gate. Blocks all write actions (clicks, typing, navigation) on the origin until the agent explicitly acknowledges the note via MCP.
    * **Sandbox Scope:** Select **For all sandboxes** or restrict the directive to a specific profile (**Only for [sandbox]**).
-4. **Global Management:** Review and edit notes across all domains in **Settings → AI & agents → Access & rules → Site notes**. *Upcoming in 1.0.0-alpha.23, not published yet:* the notes of all websites are in Nova's explorer (folder button in the toolbar) under **Domain Notes**; the settings link there.
+4. **Global Management:** Review and edit notes across all domains in **Settings → AI & agents → Access & rules → Site notes**. *Since 1.0.0-alpha.23:* the notes of all websites are in Nova's explorer (folder button in the toolbar) under **Domain Notes**; the settings link there.
 
 ---
 
