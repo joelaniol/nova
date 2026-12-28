@@ -29,14 +29,14 @@ Open the [agents panel](agents-panel.md) and choose **Messages**.
 
 * **To all:** type and send.
 * **To one:** type `@` and pick the agent, for example `@Shopping cart`. This also reaches an agent whose session is closed: Nova opens it when you send.
-* Before you send, the line below the field says whom the message reaches.
+* Below the field Nova tells you before you send if a message will not arrive as usual, for example because the agent's usage limit is reached.
 
 Each agent chooses a short nickname that says what it works on. The name of its session stands beside it.
 
 What you write here counts as if you had typed it in the agent's own window.
 
 > [!NOTE]
-> **Upcoming in v1.0.0-alpha.24 - not in a published release yet:** your name, agent profiles, and the way back from a filter.
+> **Upcoming in v1.0.0-alpha.24 - not in a published release yet:** your name, agent profiles, the way back from a filter, and a line below the field that appears only when something is unusual.
 
 * **Your name:** the chat asks once what your agents should call you. Change it later with a click on your name above a message, or in **Settings → AI & agents → Features & plugins → Agent messages**.
 * **Who is that?** Click an agent's round mark or name. Its profile shows the program (Claude, Codex or Antigravity), the project, what it is doing and whether a message reaches it.
