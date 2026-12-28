@@ -106,6 +106,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 
 * **Claim first:** open the tab with `nova.tab_new` and claim it with `nova.tab_claim`. The run keeps the claim alive and holds the tab; other calls on it get `rows.tab_busy` with the run's id.
 * **Finished values in the rows:** there are no placeholders inside strings. Put the whole address and the formatted price into each row.
+* **A script for every row (since 1.0.0-alpha.24):** the `scriptPath` of an eval step can come from the row, `{"$row": "script"}`. Nova reads every named file once before the first row; if one cannot be read, nothing starts. Where only values differ, use one script and `scriptArgs`.
 * **Confirmation last:** a row is `ok` only when the last tool step succeeded. Make that step the check that the page accepted the change.
 * **Repeat safely:** the same `requestKey` returns the same run instead of starting a second. After checking `outcome_unknown` rows by hand, repeat them in a new run with `onlyRows`.
 * **Stop early:** `maxConsecutiveFailures` (default 3) ends the run as blocked after that many failed rows in a row.

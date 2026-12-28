@@ -16,11 +16,12 @@ A long operation (a large download, a render) does not have to fit into one tool
 * **Page waits** say how they saw the condition: `observation='current'` means Nova checked the page just now; `observation='latched'` means a recorder on the page caught the moment. A latched match carries `match.observedAt` and `match.evidence` (the element's tag and text) and `currentlySatisfied=null` - it happened then, it may be gone now.
 * **Arm before you act:** `nova.wait_for_selector(armOnly=true)` answers `status='armed'` at once. Click or send next, then call `nova.wait_continue(watchId)` - a toast or short error banner that appeared and vanished in between is still reported.
 * If the page was replaced while waiting (navigation, reload), the wait ends as `lost` with `reasonCode='wait.document_replaced'`. Check the page directly instead of repeating the action.
+* **A sequence that runs on (since 1.0.0-alpha.24):** after [`nova.run_sequence`](../browser-automation/nova-run-sequence.md) with `wait` the answer is `status='running'` with `completedSteps`, `totalSteps` and `currentStep` until the sequence has ended, then the sequence's own result.
 
 * Every answer has the shape of the original tool plus `watchId`, `watchState` (`pending`, `met`, `lost`, `expired`, `cancelled`), `watchTool`, `ageMs`, `activeWaitMs`, `watchExpiresInMs` and, while pending, `nextStep`.
 * A pending answer that ran out of time carries `waitExpired=true` and is not a failed call.
 * Once a wait has ended, asking again returns the same final answer with `replayed=true` for 10 minutes - useful when an earlier response got lost.
-* A wait lives at most 35 minutes and ends as `expired` after 15 minutes without a call.
+* A wait lives at most 35 minutes and ends as `expired` after 15 minutes without a call. A sequence that runs on is kept for 90 minutes, whether you ask or not.
 * The tool only reads. It never repeats the action that started the wait.
 
 Related: [`nova.wait_cancel`](nova-wait-cancel.md), [`nova.downloads_wait`](nova-downloads-wait.md), [`nova.wait_for_selector`](../browser-automation/nova-wait-for-selector.md), [`nova.wait_for_eval`](../dom-and-reading/nova-wait-for-eval.md), [`nova.wait_for_modal`](../browser-automation/nova-wait-for-modal.md).
@@ -32,12 +33,12 @@ Related: [`nova.wait_cancel`](nova-wait-cancel.md), [`nova.downloads_wait`](nova
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `watchId` | `string` | Yes | — | — | The watchId from a wait result with resumable=true or armOnly=true. |
+| `watchId` | `string` | Yes | — | — | The watchId from the answer that started the wait. |
 | `timeoutMs` | `integer` | No | `30000` | 0–1800000 | How long this call waits, in ms (default 30000). Capped by the watch's remaining lifetime; a downloads watch waits at least 1000 ms per call. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 
-Capability bundles: `app_shell_recovery`, `notifications`.
+Capability bundles: `app_shell_recovery`, `browser_automation`, `form_submission`, `notifications`, `page_read_debug`, `vault_auth`, `visual_evidence`.
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 <!-- /generated:parameters -->
 
@@ -85,7 +86,7 @@ When the download has finished:
 ### Errors
 `-32602` with `reasonCode`:
 * `wait.watch_unknown` - no wait with this id, or it ended more than 10 minutes ago.
-* `wait.watch_other_session` - the wait belongs to another MCP session.
+* `wait.watch_other_session` - the wait belongs to another agent session.
 * `wait.watch_host_restarted` - the wait was started before Nova restarted. Check the state directly (for downloads: `nova.downloads_list`) instead of repeating the action.
 
 ---

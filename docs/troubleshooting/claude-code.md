@@ -91,8 +91,8 @@ The stdio bridge automatically retrieves an encrypted bearer token from `%LOCALA
 
 #### Cause: Running Claude Code Under a Different User Account
 * Windows DPAPI encryption is tied strictly to the Windows user security identifier (SID).
-* If Nova runs as your standard user account, but Claude Code runs inside an elevated Administrator command prompt or a separate service account, the bridge cannot decrypt `mcp-identity.dat`.
-* **Resolution:** Ensure both Nova and your terminal running Claude Code run under the **same standard Windows user account**. Do not run Claude Code "As Administrator" unless Nova is also elevated.
+* If Claude Code runs under another Windows account than Nova, such as a service account, the bridge cannot use the `mcp-identity.dat` of your account. The same happens when your account has no administrator rights and you open the terminal with **Run as administrator**: it then belongs to the account whose password you entered.
+* **Resolution:** Run Nova and the terminal with Claude Code under the **same Windows account**.
 
 ---
 

@@ -24,6 +24,8 @@ Choose the problem you can see. You do not need to know whether it belongs to th
 
 Check the [installation requirements and setup notes](../getting-started/installation.md), including WebView2 and SmartScreen. For the public alpha activation details and the beta end date, use [Alpha Trial License](../getting-started/trial-license.md).
 
+**"Nova - runtime missing" (German: "Nova - Runtime fehlt", up to 1.0.0-alpha.23).** This message can appear instead of Nova for a Windows account without administrator rights, and for a further account on the same PC. Click **Yes**, run the Microsoft installer your browser downloads (it does not need administrator rights), then start Nova again. Once per account is enough; later versions of Nova do this themselves.
+
 If Nova does not start after setup, follow [Diagnostics](diagnostics.md). Do not reinstall or delete your browser profile as the first troubleshooting step.
 
 ## Connection

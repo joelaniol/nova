@@ -330,13 +330,18 @@ Copyright (c) Patrik Svensson, Phil Scott and contributors
 Pulled in transitively by XTerm.NET. (Same MIT license text as .NET Runtime above.)
 
 ----------------------------------------------------------------------
-Windows App SDK Runtime Installer (WindowsAppRuntimeInstall-x64.exe)
+Windows App SDK Runtime Installer (WindowsAppRuntimeInstall-x64.exe) and
+runtime packages (Microsoft.WindowsAppRuntime.1.8.msix,
+Microsoft.WindowsAppRuntime.DDLM.1.8.msix,
+Microsoft.WindowsAppRuntime.Singleton.1.8.msix)
 License: Microsoft Software License Terms (redistributable)
 Source:  https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads
 ----------------------------------------------------------------------
 
 The Windows App Runtime installer is bundled with the Nova AI Workspace setup
-installer and executed to provision the runtime required by the app.
+installer and executed to provision the runtime required by the app. The
+runtime packages lie in the program folder; Nova registers them for a Windows
+account that does not have the runtime.
 Redistribution of the runtime installer is permitted under the Microsoft
 Software License Terms for the Windows App SDK. The Windows App SDK
 sources themselves are MIT-licensed (see "Windows App SDK" above).
