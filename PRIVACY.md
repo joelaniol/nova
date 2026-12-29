@@ -8,7 +8,7 @@
 
 ### Controller and Contact
 
-**Joel Aniol** is the controller for records of earlier online license activations, reports you submit to Nova, and support correspondence. There is no separate data-protection contact: direct requests to Joel Aniol.
+**Joel Aniol** is the controller for reports you submit to Nova and support correspondence. There is no separate data-protection contact: direct requests to Joel Aniol.
 
 Postal address:
 
@@ -26,7 +26,6 @@ Where the GDPR applies, the following bases are used for the specified purposes;
 
 | Processing | Purpose and legal basis |
 | --- | --- |
-| Records of earlier online license activations (versions up to 1.0.0-alpha.20; the license server has been shut down) | Handling contract-related support for the license issued then: Article 6(1)(b) GDPR; legal claims and statutory duties to the extent they apply: Article 6(1)(f) and (c) GDPR. No new records are added. |
 | Optional crash reports (versions up to 1.0.0-alpha.24) | Your specific, voluntary consent to send the displayed report: Article 6(1)(a) GDPR. Declining does not prevent normal use of Nova. You may withdraw consent for further processing by contacting us; withdrawal does not invalidate earlier lawful processing. |
 | Requests, objections, and privacy correspondence | Responding to a contract-related request: Article 6(1)(b); handling applicable legal duties or data-subject rights: Article 6(1)(c); other necessary correspondence: Article 6(1)(f), subject to balancing your rights. |
 
@@ -35,11 +34,10 @@ When Nova contacts `nova-cognitive.com`, the web server receives connection data
 ### Storage and Erasure Criteria
 
 - **Local Nova data:** stays in the local profile until you delete it, a feature's configured retention removes it, or you choose removal during uninstall. Individual features may retain local history after an item disappears from the visible list; notification history is explained below.
-- **Records of earlier online license activations:** no new ones are created. Where they still exist, they are kept only for related support, legal claims and applicable statutory duties; you can request their erasure at any time.
 - **Submitted crash reports:** retained for investigating the reported defect and related support; once that purpose ends, continued identifiable storage requires a separate applicable basis. Withdrawal or an erasure request is assessed accordingly.
 - **Support and privacy correspondence:** retained while the request is handled and where necessary for related legal obligations or claims.
 
-These are purpose-based criteria, not a promise of an implemented fixed-day purge. No fixed automatic deletion interval is currently specified here for records of earlier activations or crash reports. Contact us to request erasure or information about the retention applicable to your records. Any statutory retention prevents deletion only to the extent it actually applies; it is not a blanket reason to keep all data indefinitely.
+These are purpose-based criteria, not a promise of an implemented fixed-day purge. No fixed automatic deletion interval is currently specified here for crash reports. Contact us to request erasure or information about the retention applicable to your records. Any statutory retention prevents deletion only to the extent it actually applies; it is not a blanket reason to keep all data indefinitely.
 
 ### Your Rights
 
@@ -65,7 +63,7 @@ Nova AI Workspace is designed to keep your data local. It does not collect usage
 
 Older license-activation files of earlier versions stay in the profile unread, so a return to an earlier version keeps working; uninstalling with "delete personal data" removes them.
 
-**Versions up to 1.0.0-alpha.20: the license server has been shut down.** These versions activated the license online at `nova-cognitive.com`. That service no longer exists. A version this old may still try to reach it: such a request carries the email address and license key entered there, the Nova installation ID, a hashed device identifier, the device name, basic Windows details and the Nova version, and it is not processed as an activation. Install the current version to end these requests.
+**Versions up to 1.0.0-alpha.20: the license server has been shut down.** These versions activated the license online at `nova-cognitive.com`. That service no longer exists, and the activation records stored there have been deleted. A version this old may still try to reach it: such a request carries the email address and license key entered there, the Nova installation ID, a hashed device identifier, the device name, basic Windows details and the Nova version, and it is not processed as an activation. Install the current version to end these requests.
 
 ### Optional Address-Bar Diagnostics
 
@@ -319,7 +317,7 @@ For privacy-related questions: [email contact](#controller-and-contact). See Con
 
 ### Verantwortlicher und Kontakt
 
-**Joel Aniol** ist Verantwortlicher für Datensätze früherer Online-Lizenzaktivierungen, an Nova übermittelte Berichte und Supportkorrespondenz. Es gibt keinen gesonderten Datenschutzkontakt; richte Anfragen direkt an Joel Aniol.
+**Joel Aniol** ist Verantwortlicher für an Nova übermittelte Berichte und Supportkorrespondenz. Es gibt keinen gesonderten Datenschutzkontakt; richte Anfragen direkt an Joel Aniol.
 
 Postanschrift:
 
@@ -337,7 +335,6 @@ Soweit die DSGVO gilt, werden für die angegebenen Zwecke folgende Grundlagen ve
 
 | Verarbeitung | Zweck und Rechtsgrundlage |
 | --- | --- |
-| Datensätze früherer Online-Lizenzaktivierungen (Versionen bis 1.0.0-alpha.20; der Lizenzserver ist abgeschaltet) | Vertragsbezogener Support zur damals erteilten Lizenz: Art. 6 Abs. 1 lit. b DSGVO; Rechtsansprüche und gesetzliche Pflichten, soweit sie gelten: Art. 6 Abs. 1 lit. f und c DSGVO. Neue Datensätze kommen nicht hinzu. |
 | Optionale Crashberichte (Versionen bis 1.0.0-alpha.24) | Deine konkrete, freiwillige Einwilligung in die Übermittlung des angezeigten Berichts: Art. 6 Abs. 1 lit. a DSGVO. Ablehnung verhindert nicht die normale Nutzung. Du kannst die Einwilligung für weitere Verarbeitung durch Kontaktaufnahme widerrufen; die Rechtmäßigkeit vorheriger Verarbeitung bleibt unberührt. |
 | Anfragen, Einwände und Datenschutzkorrespondenz | Vertragsbezogene Anfragen: Art. 6 Abs. 1 lit. b; geltende Rechtspflichten oder Betroffenenrechte: Art. 6 Abs. 1 lit. c; sonstige erforderliche Korrespondenz: Art. 6 Abs. 1 lit. f jeweils unter Abwägung deiner Rechte. |
 
@@ -346,11 +343,10 @@ Wenn Nova `nova-cognitive.com` kontaktiert, erhält der Webserver Verbindungsdat
 ### Aufbewahrungs- und Löschkriterien
 
 - **Lokale Nova-Daten:** verbleiben im lokalen Profil, bis du sie löschst, eine eingestellte Aufbewahrungsdauer sie entfernt oder du beim Deinstallieren ihre Entfernung wählst. Einzelne Funktionen können lokale Historie nach dem Verschwinden eines sichtbaren Eintrags behalten; der Benachrichtigungsverlauf ist unten erläutert.
-- **Datensätze früherer Online-Lizenzaktivierungen:** Neue entstehen nicht. Soweit noch welche vorhanden sind, werden sie nur für zugehörigen Support, Rechtsansprüche und geltende gesetzliche Pflichten aufbewahrt; du kannst ihre Löschung jederzeit verlangen.
 - **Übermittelte Crashberichte:** werden zur Untersuchung des gemeldeten Fehlers und für zugehörigen Support aufbewahrt. Nach Wegfall dieses Zwecks benötigt weitere personenbezogene Speicherung eine gesonderte anwendbare Grundlage. Widerrufs- und Löschanfragen werden entsprechend geprüft.
 - **Support- und Datenschutzkorrespondenz:** wird während der Bearbeitung und soweit für zugehörige Pflichten oder Rechtsansprüche erforderlich gespeichert.
 
-Dies sind zweckbezogene Kriterien, keine Zusage eines implementierten festen Löschintervalls. Für Datensätze früherer Aktivierungen und Crashberichte ist hier derzeit keine feste automatische Tagesfrist angegeben. Kontaktiere uns für Löschung oder Auskunft über die Aufbewahrung deiner Daten. Gesetzliche Aufbewahrung verhindert Löschung nur in ihrem tatsächlichen Anwendungsbereich; sie rechtfertigt keine pauschale unbegrenzte Speicherung sämtlicher Daten.
+Dies sind zweckbezogene Kriterien, keine Zusage eines implementierten festen Löschintervalls. Für Crashberichte ist hier derzeit keine feste automatische Tagesfrist angegeben. Kontaktiere uns für Löschung oder Auskunft über die Aufbewahrung deiner Daten. Gesetzliche Aufbewahrung verhindert Löschung nur in ihrem tatsächlichen Anwendungsbereich; sie rechtfertigt keine pauschale unbegrenzte Speicherung sämtlicher Daten.
 
 ### Deine Rechte
 
@@ -376,7 +372,7 @@ Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden k
 
 Ältere Aktivierungsdateien früherer Versionen bleiben ungelesen im Profil liegen, damit eine Rückkehr zu einer früheren Version weiter funktioniert; die Deinstallation mit „persönliche Daten löschen“ entfernt sie.
 
-**Versionen bis 1.0.0-alpha.20: Der Lizenzserver ist abgeschaltet.** Diese Versionen aktivierten die Lizenz online unter `nova-cognitive.com`. Diesen Dienst gibt es nicht mehr. Eine so alte Version kann noch versuchen, ihn zu erreichen: Eine solche Anfrage enthält die dort eingegebene E-Mail-Adresse und den Lizenzschlüssel, die Nova-Installations-ID, eine gehashte Gerätekennung, den Gerätenamen, grundlegende Windows-Angaben und die Nova-Version und wird nicht als Aktivierung verarbeitet. Installiere die aktuelle Version, dann enden diese Anfragen.
+**Versionen bis 1.0.0-alpha.20: Der Lizenzserver ist abgeschaltet.** Diese Versionen aktivierten die Lizenz online unter `nova-cognitive.com`. Diesen Dienst gibt es nicht mehr, und die dort gespeicherten Aktivierungsdaten sind gelöscht. Eine so alte Version kann noch versuchen, ihn zu erreichen: Eine solche Anfrage enthält die dort eingegebene E-Mail-Adresse und den Lizenzschlüssel, die Nova-Installations-ID, eine gehashte Gerätekennung, den Gerätenamen, grundlegende Windows-Angaben und die Nova-Version und wird nicht als Aktivierung verarbeitet. Installiere die aktuelle Version, dann enden diese Anfragen.
 
 ### Optionale Adresszeilen-Diagnose
 
