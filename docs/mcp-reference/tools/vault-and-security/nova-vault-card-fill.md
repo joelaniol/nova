@@ -30,7 +30,7 @@ The answer names the roles that were filled and a `status` (`completed`, `partia
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | Tab ID of the checkout, or 'active'. The tab is locked for agents from the approval on. |
 | `cardId` | `string` | No | — | — | Card id from nova.vault\_card\_list. Optional when exactly one card is stored, or when the user released one for the purchase budget: then that one is used. |
-| `fields` | `array` of `object` | Yes | — | 1–6 items | The card fields of the form. Each role once; a number field is required; all embedded fields must belong to one payment provider. |
+| `fields` | `array` of `object` | No | — | 1–6 items | Leave it out: Nova finds the fields (reasonCode card.no\_card\_fields when there is none). Only to name them yourself: each role once; a number field is required; all embedded fields must belong to one payment provider. |
 | `submit` | `object` | No | — | — | Optional pay button to register. It may still be greyed out or below the visible part of the page: shops often release it only once the card is in, and nova.vault\_card\_submit waits for that. The user approves 'fill and pay' in one dialog; afterwards nova.vault\_card\_submit clicks exactly this button (twice at most; once when the purchase budget covers the order). |
 | `submit.selector` | `string` | Yes | — | — | CSS selector of the pay button (button, input type=submit, or link); it should match only that one. |
 | `submit.frameId` | `string` | No | — | — | Frame of the button, when it sits in a frame. |
