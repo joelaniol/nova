@@ -33,6 +33,7 @@ flowchart TD
         Screen["Screen Recording & Export (--screen-record-once)"]
         Vision["Tesseract / Windows OCR (--ocr-once)"]
         Barcode["Barcode & QR Code Engine (--barcode-once)"]
+        Printing["Printing (--print-once)"]
         ImageProc["SkiaSharp Image Transforms (--image-once)"]
         Charts["Vector Chart Generation (--chart-once)"]
         NetScan["High-Concurrency Sockets (--net-scan-once)"]
@@ -88,6 +89,7 @@ Heavy compute tasks, machine learning inference, file exports, and operations wi
 | **`--video-export-once`** | Multi-frame video rendering, animated GIF generation with palette optimization, scene compositing, and zoom keyframe motion. | [`nova.video_render`](../../mcp-reference/tools/video-editing/nova-video-render.md) |
 | **`--ocr-once`** `<file> [engine] [pages]` | Native document vision and text extraction using Tesseract OCR and Windows Media OCR. Supports layout analysis and bounding boxes. | [`nova.ocr_read`](../../mcp-reference/tools/files-and-documents/nova-ocr-read.md) |
 | **`--barcode-once`** `<json>` | 1D and 2D barcode generation (QR, DataMatrix, Code 128, EAN) and decoding with Reed-Solomon error correction. | [`nova.barcode_generate`](../../mcp-reference/tools/files-and-documents/nova-barcode-generate.md)<br>[`nova.barcode_decode`](../../mcp-reference/tools/files-and-documents/nova-barcode-decode.md) |
+| **`--print-once`** *(from 1.0.0-alpha.26)* | Prints a page, a PDF or an image on a printer installed in Windows. Printer drivers run in this process, so one that hangs or crashes does not affect Nova. | [`nova.print`](../../mcp-reference/tools/files-and-documents/nova-print.md)<br>[`nova.printers_list`](../../mcp-reference/tools/files-and-documents/nova-printers-list.md) |
 | **`--image-once`** `<json>` | Hardware-accelerated image decoding and transformation via SkiaSharp/WIC. Strips EXIF/IPTC privacy metadata and generates contact sheets. | [`nova.image_info`](../../mcp-reference/tools/files-and-documents/nova-image-info.md)<br>[`nova.image_transform`](../../mcp-reference/tools/files-and-documents/nova-image-transform.md) |
 | **`--chart-once`** `<json>` | Generates high-resolution vector and raster charts (bar, line, pie, XY plots) via SkiaSharp. | [`nova.chart_create`](../../mcp-reference/tools/files-and-documents/nova-chart-create.md) |
 | **`--audio-analyze-once`** `<json>` | *Upcoming in 1.0.0-alpha.26, not published yet.* Decodes a recording and measures loudness, peaks, frequency balance and stereo width. | [`nova.audio_analyze`](../../mcp-reference/tools/media-and-transcription/nova-audio-analyze.md) |

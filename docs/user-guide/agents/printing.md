@@ -1,0 +1,74 @@
+# Printing: Let Agents Print Labels and Documents
+
+> [!NOTE]
+> **Available from 1.0.0-alpha.26.**
+
+---
+
+## 1. What it is
+
+Your agent can print a web page, a PDF or an image, for example the postage label it has just bought. It works with every printer you have set up in Windows, from an office printer to a label printer. No Windows dialog opens.
+
+---
+
+## 2. Try it
+
+Tell your agent what to print and where:
+
+```text
+Print the label from this tab on my label printer. Show me a preview first.
+```
+
+The preview is a picture of the sheet as it will come out. It uses no paper.
+
+---
+
+## 3. Who decides
+
+Nova asks you before an agent prints. In the dialog you choose:
+
+* **Print** for this one job
+* **For this session** until you close Nova
+* **Always on this printer** if you do not want to be asked there again
+
+You find the same choice for every printer in **Settings → AI & agents → Access & rules → Access permissions**, under **Printing**: *Ask me first*, *Print without asking* or *Never print*.
+
+There you also set how many sheets a printer may print for agents within an hour without asking. When it gets more, Nova asks once. The setting starts at 30.
+
+---
+
+## 4. What Nova checks before it uses paper
+
+Nova prints nothing and tells your agent why when:
+
+* the page would come out much smaller than it is
+* something lies at the edge, where the printer does not reach
+* a barcode could no longer be read
+* the page is empty
+* the same job was printed a moment ago
+* the printer does not answer
+* the printer is set up in Windows with a driver that only takes plain text, such as *Generic / Text Only*: the sheet would come out empty
+
+---
+
+## 5. When nothing comes out
+
+Nova asks a USB or network printer directly whether it answers. Windows sometimes shows a printer as ready although its USB socket hangs. Then:
+
+1. Plug the printer into another USB socket.
+2. Ask your agent to print again.
+
+Windows may now list the printer twice, for example with *(Copy 1)* behind its name. Nova recognizes such a copy of a printer with a serial number, takes the one that answers, and keeps your release.
+
+Nova can see that the printer has taken a job. It cannot see the paper: check the first label yourself, and which roll is loaded.
+
+---
+
+## Related documentation
+
+* [Questions and approvals](questions-and-approvals.md)
+* [`nova.print`](../../mcp-reference/tools/files-and-documents/nova-print.md) (for agents and developers)
+
+---
+
+[Back to Agents](README.md) · [All user guides](../README.md)

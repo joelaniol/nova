@@ -14,7 +14,7 @@ Reading and reshaping files that already lie on disk: PDF, Word, Excel, PowerPoi
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (23 Tools)
+## Tool Inventory (26 Tools)
 
 Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
 
@@ -41,6 +41,9 @@ Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
 | **[`nova.ocr_stop`](nova-ocr-stop.md)** | Stops a running OCR job and keeps the pages read so far. |
 | **[`nova.pdf_compose`](nova-pdf-compose.md)** | Builds one new PDF from pages of local PDFs: merge files, keep or drop pages, change their order. |
 | **[`nova.pdf_split`](nova-pdf-split.md)** | Splits a local PDF into several new PDFs, one per page range. |
+| **[`nova.print`](nova-print.md)** | Prints a tab, a PDF or an image on a printer installed in Windows, without a Windows dialog. |
+| **[`nova.print_job`](nova-print-job.md)** | Tells how a print is doing, waits for its end, or withdraws it. |
+| **[`nova.printers_list`](nova-printers-list.md)** | Lists the printers installed in Windows, whether each one answers, and whether it prints for agents without a question. |
 | **[`nova.read_pdf`](nova-read-pdf.md)** | Extracts the text of a local PDF file, optionally per page and for selected pages only. |
 | **[`nova.xlsx_create`](nova-xlsx-create.md)** | Writes an Excel workbook from data or from a CSV file, without Microsoft Office. |
 <!-- /generated:tool-list -->

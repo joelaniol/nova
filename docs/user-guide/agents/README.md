@@ -14,6 +14,7 @@ Nova AI Workspace is built specifically for daily collaboration with local AI co
 | **[Agents Panel](agents-panel.md)** *(since 1.0.0-alpha.23)* | Who Is Working | What each session is doing, who waits for you, usage limits, and keeping an agent always reachable. |
 | **[Agent Messages](agent-messages.md)** *(since 1.0.0-alpha.23)* | Chat | Your agents ask each other, you read along and write yourself. |
 | **[Questions and Approvals](questions-and-approvals.md)** | Your Yes or No | Answer with a message, decide what happens to unanswered questions, sign-ins that need you. |
+| **[Printing](printing.md)** *(from 1.0.0-alpha.26)* | Labels and Documents | Let agents print, release a printer once, and what to do when nothing comes out. |
 | **[Domain Notes](domain-notes.md)** | Site-Specific Instructions | User directives, delivery strength (`Hint`, `Warn`, `MUST read`), per-origin scoping, sandbox isolation, and repeat re-acknowledgement timers. |
 | **[Project Onboarding](project-onboarding.md)** | Repository Integration | Seeding agent reference notes into code projects (`AGENTS.md`), teaching tool conventions, and verifying agent awareness. |
 
