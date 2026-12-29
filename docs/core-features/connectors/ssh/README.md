@@ -92,7 +92,7 @@ graph LR
 4. **`db.read`, `db.write`, and `db.export` Capabilities (Database Queries and Dumps over SSH):**
    - Authorize querying MySQL or MariaDB databases via [`nova.db_query`](../../../mcp-reference/tools/connectors-and-mail/nova-db-query.md) and creating server-side SQL dumps via [`nova.db_export`](../../../mcp-reference/tools/connectors-and-mail/nova-db-export.md) without interactive shell access (`process.exec`).
    - Queries execute through the remote client inside a secure, credential-isolated wrapper. `db.read` enforces read-only transaction envelopes and timeouts; `db.write` is strictly opt-in for data modifications (`INSERT`, `UPDATE`, `DELETE`).
-   - `db.schema` covers `CREATE`, `ALTER`, `DROP`, `TRUNCATE` and `RENAME` on tables, views and indexes (`mode='schema'`). Where data can get lost, Nova requires a finished `nova.db_export` of that database and asks every time. *Upcoming in v1.0.0-alpha.25 - not in a published release yet.*
+   - `db.schema` covers `CREATE`, `ALTER`, `DROP`, `TRUNCATE` and `RENAME` on tables, views and indexes (`mode='schema'`). Where data can get lost, Nova requires a finished `nova.db_export` of that database and asks every time. *Since 1.0.0-alpha.25.*
    - `db.export` is evaluated independently of `db.read` and `db.write`: it produces a full export of database data.
    - `db.write` and `db.export` approvals belong to the databases known when they were given: adding a database entry, or pointing one at another user, host, port, socket, database or TLS setting, takes back their standing "always" and session approvals, so the next such call asks again. `db.read` approvals and blocks stay.
 5. **`db.restore` Capability (Restoring Nova's Exports):**

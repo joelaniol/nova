@@ -82,7 +82,7 @@ Every SQL query submitted to `nova.db_query` undergoes strict pre-flight parsing
 +----------------------------+------------------------------------------------------+
 | Schema Changes Apart       | CREATE, ALTER, DROP, TRUNCATE, and RENAME are        |
 |                            | refused in read and write mode. mode='schema'        |
-|                            | (upcoming in v1.0.0-alpha.25) runs them on tables,   |
+|                            | (since 1.0.0-alpha.25) runs them on tables,          |
 |                            | views and indexes, with a backup where data can go.  |
 +----------------------------+------------------------------------------------------+
 | Administrative Lockdown    | GRANT, REVOKE, KILL, SET GLOBAL, and FLUSH statements|

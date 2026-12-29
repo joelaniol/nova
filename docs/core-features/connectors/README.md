@@ -163,7 +163,7 @@ classDiagram
         +process.pty (Interactive Terminal / PTY)
         +db.read (Read-only Database Queries)
         +db.write (Opt-in Data Mutations)
-        +db.schema (Table Changes, upcoming in v1.0.0-alpha.25)
+        +db.schema (Table Changes, since 1.0.0-alpha.25)
         +db.export (Isolated Database Backups & SQL Dumps)
         +db.restore (Restoring Nova's Exports, asks every time)
     }
@@ -188,7 +188,7 @@ classDiagram
   - `process.pty`: Opening a full interactive terminal / pseudo-terminal on the server (`nova.ssh_shell_open`) for full-screen programs and interactive prompts. The most powerful process stage; strictly opt-in and **never** inherits weaker grants.
   - `db.read`: Read-only queries against databases configured for the SFTP connection (`nova.db_query` with `mode='read'`). Evaluated independently of file access.
   - `db.write`: Data mutations (`INSERT`, `UPDATE`, `DELETE`) against configured databases (`nova.db_query` with `mode='write'`). Strictly opt-in; never inherits `db.read` or `process.exec`.
-  - `db.schema`: Changing tables, views and indexes (`nova.db_query` with `mode='schema'`). A change that can lose data needs a finished export and asks every time, also when set to `always`. *Upcoming in v1.0.0-alpha.25 - not in a published release yet.*
+  - `db.schema`: Changing tables, views and indexes (`nova.db_query` with `mode='schema'`). A change that can lose data needs a finished export and asks every time, also when set to `always`. *Since 1.0.0-alpha.25.*
   - `db.export`: Creating verified server-side SQL dump exports (`nova.db_export`). Evaluated independently of `db.read` and `db.write`; the resulting file is a complete export of database data.
   - `db.restore`: Restoring one of Nova's exports into the database it was made from, or importing a foreign `.sql`/`.sql.gz` file from the server (`nova.db_restore`), after a backup of the current state. Every restore asks the user; `always` only means the stage is not blocked, and an unattended run never restores.
 

@@ -5,15 +5,9 @@
 
 ## Versions up to 1.0.0-alpha.20
 
-These versions activate online. Everyone uses the same shared trial license; no account and no registration are needed:
+These versions activated online with a shared trial key. The license server has been shut down, so they can no longer be activated and the old key has no use any more.
 
-> **License key:** `NOVA-M89A9-JW3BT-RMTD7-Z4RWL-PQGT9`  
-> **Email:** `demo@example.com`
-
-The setup and Nova's sign-in window come with this license already filled in, so a fresh installation only needs a click on **Next** or **Sign in**. Enter it by hand only if a field is empty, for example when you cleared the fields during setup or after you signed out (**Sign in with your license**).
-
-* **During setup:** on the page **Activate Nova now (optional)**.
-* **In the app:** in the sign-in window that Nova shows when it is not activated.
+Install the [current version](installation.md) over the old one: it needs no key, and your data stays where it is.
 
 ## When the beta ends (from 1.0.0-alpha.21)
 
@@ -31,12 +25,9 @@ Continue with [Your first five minutes with Nova](quickstart.md#1-open-nova).
 
 ## Versionen bis 1.0.0-alpha.20
 
-Diese Versionen aktivieren online. Alle nutzen denselben Testzugang; ein Konto oder eine Registrierung ist nicht nötig:
+Diese Versionen aktivierten online mit einem gemeinsamen Testschlüssel. Der Lizenzserver ist abgeschaltet; sie lassen sich nicht mehr aktivieren, und der alte Schlüssel ist ohne Nutzen.
 
-> **Schlüssel:** `NOVA-M89A9-JW3BT-RMTD7-Z4RWL-PQGT9`  
-> **E-Mail:** `demo@example.com`
-
-Setup und Anmeldefenster sind damit bereits ausgefüllt; bei einer frischen Installation genügt **Weiter** bzw. **Anmelden**. Von Hand eintragen musst du ihn nur, wenn ein Feld leer ist, etwa nach einer Abmeldung.
+Installiere die [aktuelle Version](installation.md) über die alte: Sie braucht keinen Schlüssel, und deine Daten bleiben, wo sie sind.
 
 ## Wenn die Beta endet (ab 1.0.0-alpha.21)
 

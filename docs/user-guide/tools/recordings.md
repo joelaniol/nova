@@ -76,6 +76,7 @@ In addition to tab-scoped event streams, Nova includes a hardware-accelerated **
 
 * **Starting & Stopping Screen Videos:**
   * Agents initiate window video capture using [`nova.screen_record_start`](../../mcp-reference/tools/visual-evidence/nova-screen-record-start.md).
+  * *(since 1.0.0-alpha.25)* A tab can be recorded in the background while you keep working in another one, also larger than your screen. Nova asks you separately for that. A red light marks the tab, and the recording waits while you look at it.
   * Video is encoded directly to an MP4 container in Nova's isolated helper process with zero impact on browser responsiveness.
   * Check live recording state with [`nova.screen_record_status`](../../mcp-reference/tools/visual-evidence/nova-screen-record-status.md) and finalize the video with [`nova.screen_record_stop`](../../mcp-reference/tools/visual-evidence/nova-screen-record-stop.md).
 * **Marking Timeline Checkpoints (`nova.screen_record_mark`):**

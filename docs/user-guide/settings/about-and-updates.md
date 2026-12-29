@@ -49,7 +49,7 @@ Since version 1.0.0-alpha.21, the **License** card shows what Nova runs on. Nova
 * **Purchased license** (once purchases are offered): the card shows the license type, who it is licensed to, the license ID and the date until which new features are included. Nova keeps working after that date.
 * **Install license file...:** choose a `.novalicense` file. You can also drag it into the window or double-click it in Explorer. Nova checks the file first and asks before a different license replaces the installed one; a double-clicked file is always confirmed first.
 
-Versions up to 1.0.0-alpha.20 activate online with a key and email address instead; the shared trial details are on [Alpha Trial License](../../getting-started/trial-license.md).
+Versions up to 1.0.0-alpha.20 activated online; their license server has been shut down. How to move on from one of them: [Alpha Trial License](../../getting-started/trial-license.md).
 
 ---
 

@@ -21,8 +21,8 @@
 | `targetId` | `string` | No | `"active"` | — | Target ID from nova.tabs (sandbox or browser tab ID), or 'active' / 'activeBrowserTab'. |
 | `activateIfNeeded` | `boolean` | No | `true` | — | For an explicit concrete inactive targetId, temporarily activate that Nova target before physical pointer dispatch (the person sees that tab for that moment). Defaults true. Omitted/'active' targets are never auto-retargeted, and Nova never foregrounds the app window. |
 | `restoreActiveTarget` | `boolean` | No | `true` | — | After automatic activation, restore the previously active Nova target whatever the outcome (navigation, popup, failure) if no user or competing target switch occurred. Ignored when no automatic activation happened. |
-| `startSelector` | `string` | No | — | — | **Upcoming release, not published yet.** CSS selector of the element to drag, taken at its centre, instead of startX/startY. Safer than coordinates read earlier: the page may have scrolled since. It must be visible in the window. |
-| `endSelector` | `string` | No | — | — | **Upcoming release, not published yet.** CSS selector of the element to drag to, taken at its centre, instead of endX/endY. It must be visible in the window. |
+| `startSelector` | `string` | No | — | — | *Since 1.0.0-alpha.25.* CSS selector of the element to drag, taken at its centre, instead of startX/startY. Safer than coordinates read earlier: the page may have scrolled since. It must be visible in the window. |
+| `endSelector` | `string` | No | — | — | *Since 1.0.0-alpha.25.* CSS selector of the element to drag to, taken at its centre, instead of endX/endY. It must be visible in the window. |
 | `startX` | `number` | No | — | — | Preferred start X coordinate (CSS px, viewport-relative). Legacy alias: fromX. If both are provided, values must match. |
 | `startY` | `number` | No | — | — | Preferred start Y coordinate (CSS px, viewport-relative). Legacy alias: fromY. If both are provided, values must match. |
 | `endX` | `number` | No | — | — | Preferred end X coordinate (CSS px, viewport-relative). Legacy alias: toX. If both are provided, values must match. |
