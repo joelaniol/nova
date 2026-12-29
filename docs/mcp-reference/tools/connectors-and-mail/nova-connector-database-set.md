@@ -81,7 +81,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 
 ## 4. Operational Best Practices
 
-* **Prefer a read-only database user.** It is the boundary that holds even when a query slips past every other check.
+* **Prefer a read-only database user.** It is the boundary that holds even when a query slips past every other check. *Upcoming in 1.0.0-alpha.26, not published yet.* [`nova.db_query`](nova-db-query.md) with `mode='create_read_user'` creates one and saves it as an entry.
 * **Ask the user for the password step**, or use `passwordFromVault` when the vault already holds the database login.
 * **Expect a new question after a new target.** Creating an entry, or changing its user, host, port, socket, `defaultDatabase`, `tls` or `tlsCaPath`, takes back the connection's standing "always" and session approvals for `db.write` and `db.export`; `approvalsReset` lists the stages that had one. `db.read` approvals and blocks stay.
 
