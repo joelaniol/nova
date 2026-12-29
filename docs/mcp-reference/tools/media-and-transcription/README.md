@@ -8,12 +8,13 @@ In-browser audio/video recording, local OpenAI Whisper transcription, model mana
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (24 Tools)
+## Tool Inventory (25 Tools)
 
 Capability bundles of these tools: `browser_automation`, `page_read_debug`, `system_tools`.
 
 | Tool | What it does |
 | :--- | :--- |
+| **[`nova.audio_analyze`](nova-audio-analyze.md)** | Measures a finished recording like a mastering desk and compares it with recordings that sound right. |
 | **[`nova.hardware_diagnostics_start`](nova-hardware-diagnostics-start.md)** | Initiates in-page hardware diagnostic loop for camera, microphone, or audio speaker output. |
 | **[`nova.hardware_diagnostics_state`](nova-hardware-diagnostics-state.md)** | Returns current live hardware diagnostic metrics including microphone audio levels and peak decibels. |
 | **[`nova.hardware_diagnostics_stop`](nova-hardware-diagnostics-stop.md)** | Stops in-page hardware diagnostics and releases active camera, microphone, or speaker handles. |

@@ -25,7 +25,7 @@ Looking for a tool by what it does rather than by area? The [tool catalog](../to
 | [Headless Terminal Workspaces & TTY](terminal-ops/README.md) | 12 | Isolated pseudo-terminals (ConPTY), command execution streams, terminal dock control, and session persistence. |
 | [Layout Quality, Geometry & Web Vitals](layout-and-qa/README.md) | 8 | Bounding box measurements, container width constraints, text clipping, WCAG accessibility audits, and Core Web Vitals. |
 | [Local Files, Documents & Archives](files-and-documents/README.md) | 23 | Reading and reshaping files that already lie on disk: PDF, Word, Excel, PowerPoint, EPUB, HTML and text as Markdown, CSV/Excel tables with exact totals, PDF page composition, and ZIP/TAR archives. |
-| [Media Intelligence & Whisper Speech-to-Text](media-and-transcription/README.md) | 24 | In-browser audio/video recording, local OpenAI Whisper transcription, model management, and camera/mic permissions. |
+| [Media Intelligence & Whisper Speech-to-Text](media-and-transcription/README.md) | 25 | In-browser audio/video recording, local OpenAI Whisper transcription, model management, and camera/mic permissions. |
 | [Phenomenological Knowledge Store & Self-Learning](pks-and-learning/README.md) | 21 | Cross-session procedural UI memory, learned interaction playbooks, fingerprint matching, and health telemetry. |
 | [Proxy Routing & Network Interception](proxy-and-network/README.md) | 30 | Proxy profile management, authentication, traffic redirection, and CDP network request/response interception. |
 | [Session Tracing & DOM Event Recording](session-recording/README.md) | 14 | Network HAR capture, user interaction timelines, DOM change snapshots, and replay verification. |
@@ -34,5 +34,5 @@ Looking for a tool by what it does rather than by area? The [tool catalog](../to
 | [Video Editing](video-editing/README.md) | 4 | Nova's video editor: screen recordings turned into GIF, WebM and MP4 clips or stills, with cuts, speed, captions, end cards, zoom, framing for feeds and reusable templates. |
 | [Visual Evidence, Screenshots & Archiving](visual-evidence/README.md) | 12 | Lossless cropped screenshots, pixel-by-pixel diffing, persistent baselines, and print-to-PDF generation. |
 
-**536 tools in total.**
+**537 tools in total.**
 <!-- /generated:area-list -->

@@ -25,7 +25,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [16. Site Crawler & URL Discovery Index](#16-site-crawler--url-discovery-index) (13)
 - [17. Session Tracing & DOM Event Recording](#17-session-tracing--dom-event-recording) (14)
 - [18. Connectors, Mail & File Transfer](#18-connectors-mail--file-transfer) (62)
-- [19. Media Intelligence & Whisper Speech-to-Text](#19-media-intelligence--whisper-speech-to-text) (24)
+- [19. Media Intelligence & Whisper Speech-to-Text](#19-media-intelligence--whisper-speech-to-text) (25)
 - [20. Site Data, Fingerprinting & Sandboxes](#20-site-data-fingerprinting--sandboxes) (22)
 - [21. Episodic Task Memory & Guidance](#21-episodic-task-memory--guidance) (37)
 - [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (68)
@@ -558,6 +558,7 @@ In-browser audio/video recording, local OpenAI Whisper transcription, model mana
 | **[`nova.media_activity_delta`](tools/media-and-transcription/nova-media-activity-delta.md)** | `sinceSequence?`, `limit?` | Performs an incremental read of the in-memory media permission activity ring buffer. |
 | **[`nova.media_device_preferences_list`](tools/media-and-transcription/nova-media-device-preferences-list.md)** | `origin?` | Lists stored per-site preferred device IDs (camera, microphone, speaker). |
 | **[`nova.media_file_info`](tools/media-and-transcription/nova-media-file-info.md)** | `path` | Identifies a local media file's container and duration from its header, without decoding it. |
+| **[`nova.audio_analyze`](tools/media-and-transcription/nova-audio-analyze.md)** | `path`, `compareWith?` | Measures a finished recording like a mastering desk and compares it with recordings that sound right. |
 | **[`nova.media_permission_activity_list`](tools/media-and-transcription/nova-media-permission-activity-list.md)** | `limit?`, `origin?` | Reads recent entries from the in-memory ring buffer of camera, microphone, speaker, screen-share, and geolocation permission decisions. |
 | **[`nova.media_permission_get`](tools/media-and-transcription/nova-media-permission-get.md)** | `origin`, `requestingOrigin?` | Reads the effective and stored media permissions for a specific web origin. |
 | **[`nova.media_permission_set`](tools/media-and-transcription/nova-media-permission-set.md)** | `origin`, `requestingOrigin?`, `camera?`, `microphone?`, `speaker?`, `screenCapture?`, `geolocation?`, `automaticDownloads?`, `lifetime?`, `clearAll?` | Sets or clears persistent or session-based camera, mic, speaker, and geolocation permissions. |
