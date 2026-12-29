@@ -8,6 +8,7 @@ Only the newest release is offered for [download](https://github.com/joelaniol/n
 
 | Version | Date | Highlights |
 |---|---|---|
+| [1.0.0-alpha.26](v1.0.0-alpha.26.md) | *(Upcoming / in development)* | — |
 | [1.0.0-alpha.25](v1.0.0-alpha.25.md) | 2026-12-29 | Fastlanes with recipes run again; orders with a review page count once against the purchase budget; watched pages keep reloading after an outage; recordings of a tab in the background; clips with fades, a title and a before/after line; no more crash reports |
 | [1.0.0-alpha.24](v1.0.0-alpha.24.md) | 2026-12-28 | Purchase budget pays with the card you release; agents continue by themselves after a solved human check; names and profiles in agent messages; clip templates, blacked-out private content and before/after; setup, update and repair tested on Windows 10 and Windows 11 |
 | [1.0.0-alpha.23](v1.0.0-alpha.23.md) | 2026-12-28 | Agents panel names every session and what it does; agents write to each other and you write along; always-reachable agents; Cancel button for every running action; purchase budget with limits per order and month; new explorer with fastlanes, recipes, files, notes and terminal; fastlanes on background pages, several sources, mail and chats; screenshot button for the whole page |
