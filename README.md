@@ -11,7 +11,7 @@ Keep accounts separate and let Nova remember useful website workflows.
 
 Windows 10 / 11 · Works with Claude Code, Codex and other MCP clients · [480+ MCP tools](docs/mcp-reference/tool-catalog.md) · Free during alpha · No Nova account required · [Proprietary license](LICENSE)
 
-**[Download](https://github.com/joelaniol/nova/releases) · [Try the demo](#-your-first-verified-task) · [How it works](#-what-is-nova-ai-workspace) · [Tool catalog](docs/mcp-reference/tool-catalog.md) · [Documentation](#-complete-documentation-index) · [Deutsch](#nova-ai-workspace-deutsch)**
+**[Download](https://github.com/joelaniol/nova-ai-workspace/releases) · [Try the demo](#-your-first-verified-task) · [How it works](#-what-is-nova-ai-workspace) · [Tool catalog](docs/mcp-reference/tool-catalog.md) · [Documentation](#-complete-documentation-index) · [Deutsch](#nova-ai-workspace-deutsch)**
 
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4?logo=windows&logoColor=white)](docs/getting-started/installation.md#1-system-requirements)
 [![Status: Alpha](https://img.shields.io/badge/status-alpha-orange)](ALPHA.md)
@@ -36,7 +36,7 @@ Nova AI Workspace gives your AI agent a real browser workspace on Windows, with 
 
 You need **Windows 10 / 11 (x64)** and an installed AI program such as Claude Code, Claude Desktop, Codex or Antigravity. Your conversation stays in that program; Nova provides the browser workspace. Your AI program may require its own account or subscription.
 
-1. **[Download Nova](https://github.com/joelaniol/nova/releases):** under **Assets**, choose the Windows x64 installer `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation.
+1. **[Download Nova](https://github.com/joelaniol/nova-ai-workspace/releases):** under **Assets**, choose the Windows x64 installer `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation.
 2. **Start Nova.** No key, no sign-in, no registration: every setup brings a free beta license that Nova checks offline.
 3. **[Connect your AI program](docs/getting-started/quickstart.md).** Nova detects supported AI programs. Follow **Easy setup**, click **Connect** if offered, and restart your AI program. The quickstart has a short test task; then try [your first verified task](#-your-first-verified-task).
 
@@ -56,7 +56,7 @@ Installation details: [requirements and setup](docs/getting-started/installation
 
 ## ✅ Your First Verified Task
 
-An agent that clicks **Save** has not saved anything yet. This first exercise shows browser interaction, human handoff and result verification. [Download the demo files](https://github.com/joelaniol/nova/archive/refs/heads/main.zip), extract them and open `demos/lab.html` in Nova. In the **Experience loop** section, select **First visit** and ask your connected agent:
+An agent that clicks **Save** has not saved anything yet. This first exercise shows browser interaction, human handoff and result verification. [Download the demo files](https://github.com/joelaniol/nova-ai-workspace/archive/refs/heads/main.zip), extract them and open `demos/lab.html` in Nova. In the **Experience loop** section, select **First visit** and ask your connected agent:
 
 > Use Nova's connected MCP tools to work in the demo tab already open in Nova. Clear the release notice and save the sample draft. Verify the actual saved result instead of assuming the click succeeded. If confirmation is required, ask me to perform it myself. Then report the evidence.
 
@@ -168,7 +168,7 @@ Windows 10 / 11 · Für Claude Code, Codex und andere MCP-Programme · [480+ MCP
 ### Schnellstart in 3 Schritten
 Du brauchst **Windows 10 / 11 (x64)** und ein installiertes KI-Programm wie Claude Code, Claude Desktop, Codex oder Antigravity. Dein Gespräch bleibt dort; Nova stellt den Browser-Arbeitsplatz bereit. Das KI-Programm kann ein eigenes Konto oder Abo benötigen.
 
-1. **[Nova herunterladen](https://github.com/joelaniol/nova/releases):** Unter **Assets** den Windows-x64-Installer `NovaAIWorkspace-x64-Setup-<version>.exe` wählen. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation.
+1. **[Nova herunterladen](https://github.com/joelaniol/nova-ai-workspace/releases):** Unter **Assets** den Windows-x64-Installer `NovaAIWorkspace-x64-Setup-<version>.exe` wählen. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation.
 2. **Nova starten:** Kein Schlüssel, keine Anmeldung, keine Registrierung: Jedes Setup bringt eine kostenlose Beta-Lizenz mit, die Nova offline prüft.
 3. **[KI-Programm verbinden](docs/getting-started/quickstart.md):** Nova erkennt unterstützte KI-Programme. Folge der einfachen Einrichtung, klicke bei Bedarf **Verbinden** und starte dein KI-Programm neu.
 
@@ -179,7 +179,7 @@ Du brauchst **Windows 10 / 11 (x64)** und ein installiertes KI-Programm wie Clau
 **Datenschutz auf einen Blick:** Nova speichert Browserprofile, Cookies und Arbeitsdaten lokal. Nova prüft seine Lizenz offline und sendet dafür nichts (Versionen bis 1.0.0-alpha.20 kontaktierten für Lizenzaktivierung und Verlängerung Novas Server). Optionale Absturzberichte, die du vor dem Senden ansiehst, können URLs offener Tabs (ohne Query-Parameter) und Sandbox-Namen enthalten. Online-Suchvorschläge schicken getippten Text an deine gewählte Suchmaschine, solange du sie nicht abschaltest. Update-Prüfung und einige optionale Funktionen kontaktieren Dienste Dritter. Was dein KI-Agent über Nova liest, kann bei dessen KI-Anbieter landen. [Alle Details](PRIVACY.md#verbindungen-zu-anderen-diensten)
 
 ### Deine erste geprüfte Aufgabe
-Ein Agent, der auf **Speichern** klickt, hat noch nichts gespeichert. Diese erste Übung zeigt Browserbedienung, Übergabe an dich und Ergebnisprüfung: [Demo-Dateien herunterladen](https://github.com/joelaniol/nova/archive/refs/heads/main.zip), entpacken und `demos/lab.html` in Nova öffnen. Im Abschnitt **Experience loop** **First visit** wählen und deinem Agenten sagen:
+Ein Agent, der auf **Speichern** klickt, hat noch nichts gespeichert. Diese erste Übung zeigt Browserbedienung, Übergabe an dich und Ergebnisprüfung: [Demo-Dateien herunterladen](https://github.com/joelaniol/nova-ai-workspace/archive/refs/heads/main.zip), entpacken und `demos/lab.html` in Nova öffnen. Im Abschnitt **Experience loop** **First visit** wählen und deinem Agenten sagen:
 
 > Nutze Novas verbundene MCP-Werkzeuge im Demo-Tab, der schon in Nova offen ist. Räume den Release-Hinweis weg und speichere den Beispielentwurf. Prüfe das tatsächlich gespeicherte Ergebnis, statt anzunehmen, dass der Klick gewirkt hat. Ist eine Bestätigung nötig, bitte mich, sie selbst auszuführen. Berichte dann die Belege.
 
@@ -198,7 +198,7 @@ Weiter: **[Installation auf Deutsch](docs/getting-started/installation.md#nova-a
 * **Nova AI Workspace** is developed by Joel Aniol and contributors.
 * **License:** [License notice](LICENSE) · [EULA and contract versions](EULA.md).
 * **Security vulnerabilities:** Follow the [private reporting route](SECURITY.md).
-* **Issues & Feedback:** Tell your agent **"Nova feedback"** (Deutsch: **„Nova Feedback“**); it drafts the report and opens it on [GitHub Issues](https://github.com/joelaniol/nova/issues) only after your OK. See [Nova's reporting guide](docs/mcp-reference/tools/app-shell-and-ui/nova-get-instructions.md#reporting-bugs-and-work-session-feedback) and the [alpha reporting policy](ALPHA.md#what-to-report).
+* **Issues & Feedback:** Tell your agent **"Nova feedback"** (Deutsch: **„Nova Feedback“**); it drafts the report and opens it on [GitHub Issues](https://github.com/joelaniol/nova-ai-workspace/issues) only after your OK. See [Nova's reporting guide](docs/mcp-reference/tools/app-shell-and-ui/nova-get-instructions.md#reporting-bugs-and-work-session-feedback) and the [alpha reporting policy](ALPHA.md#what-to-report).
 * **Website:** [nova-cognitive.com](https://nova-cognitive.com)
 * **YouTube:** [Nova Cognitive (@novacognitive)](https://www.youtube.com/@novacognitive)
 * **Contact:** Joel Aniol — [LinkedIn](https://www.linkedin.com/in/joelaniol/)

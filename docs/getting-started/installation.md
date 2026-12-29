@@ -1,7 +1,7 @@
 # Installation & System Requirements
 
 > [!IMPORTANT]
-> **Upgrading from alpha.17 or earlier?** Those versions cannot detect alpha.18 automatically because the product name and updater changed. Download and run the [current setup](https://github.com/joelaniol/nova/releases) once manually. It updates your existing installation; automatic updates work again from alpha.18 onward.
+> **Upgrading from alpha.17 or earlier?** Those versions cannot detect alpha.18 automatically because the product name and updater changed. Download and run the [current setup](https://github.com/joelaniol/nova-ai-workspace/releases) once manually. It updates your existing installation; automatic updates work again from alpha.18 onward.
 
 Install Nova on Windows, then continue to your first task.
 
@@ -22,7 +22,7 @@ You do not need to install .NET: Nova ships with its own runtime. The setup inst
 
 **Export and sanctions.** Nova may not be downloaded or used to the extent EU or German sanctions law prohibits it. Nova is not offered to the government of Russia, to companies and organizations established in Russia, or for Crimea, Sevastopol and the Russian-occupied territories of Ukraine.
 
-1. Open [Releases](https://github.com/joelaniol/nova/releases) and download the **Windows x64 setup (.exe)** under **Assets**. It is named `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation. To compare the two, run this in PowerShell in your download folder; it prints `True` when the file matches the published checksum:
+1. Open [Releases](https://github.com/joelaniol/nova-ai-workspace/releases) and download the **Windows x64 setup (.exe)** under **Assets**. It is named `NovaAIWorkspace-x64-Setup-<version>.exe`. The matching `.sha256` file is for checksum verification, not installation. To compare the two, run this in PowerShell in your download folder; it prints `True` when the file matches the published checksum:
 
    ```powershell
    (Get-FileHash .\NovaAIWorkspace-x64-Setup-<version>.exe).Hash -eq ((Get-Content -Raw .\NovaAIWorkspace-x64-Setup-<version>.exe.sha256).Trim() -split '\s+')[0]
@@ -57,7 +57,7 @@ If installation or connection fails, use [Troubleshooting](../troubleshooting/RE
 # Nova AI Workspace installieren
 
 > [!IMPORTANT]
-> **Upgrade von alpha.17 oder älter?** Diese Versionen erkennen alpha.18 wegen des Namens- und Updater-Wechsels nicht automatisch. Lade das [aktuelle Setup](https://github.com/joelaniol/nova/releases) einmal manuell herunter und führe es aus. Es aktualisiert die bestehende Installation; ab alpha.18 funktionieren automatische Updates wieder.
+> **Upgrade von alpha.17 oder älter?** Diese Versionen erkennen alpha.18 wegen des Namens- und Updater-Wechsels nicht automatisch. Lade das [aktuelle Setup](https://github.com/joelaniol/nova-ai-workspace/releases) einmal manuell herunter und führe es aus. Es aktualisiert die bestehende Installation; ab alpha.18 funktionieren automatische Updates wieder.
 
 ## Voraussetzungen
 
@@ -72,7 +72,7 @@ If installation or connection fails, use [Troubleshooting](../troubleshooting/RE
 
 **Export und Sanktionen.** Nova darf nicht heruntergeladen oder genutzt werden, soweit EU- oder deutsches Sanktionsrecht das verbietet. Nova wird nicht für die Regierung Russlands, für in Russland niedergelassene Unternehmen und Organisationen sowie für die Krim, Sewastopol und die russisch besetzten Gebiete der Ukraine angeboten.
 
-1. Unter [Releases](https://github.com/joelaniol/nova/releases) das **Windows-x64-Setup (.exe)** bei **Assets** herunterladen. Es heißt `NovaAIWorkspace-x64-Setup-<version>.exe`. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation. Zum Vergleich in PowerShell im Download-Ordner ausführen; bei passender Datei erscheint `True`:
+1. Unter [Releases](https://github.com/joelaniol/nova-ai-workspace/releases) das **Windows-x64-Setup (.exe)** bei **Assets** herunterladen. Es heißt `NovaAIWorkspace-x64-Setup-<version>.exe`. Die passende `.sha256`-Datei dient der Prüfsummen-Kontrolle, nicht der Installation. Zum Vergleich in PowerShell im Download-Ordner ausführen; bei passender Datei erscheint `True`:
 
    ```powershell
    (Get-FileHash .\NovaAIWorkspace-x64-Setup-<version>.exe).Hash -eq ((Get-Content -Raw .\NovaAIWorkspace-x64-Setup-<version>.exe.sha256).Trim() -split '\s+')[0]

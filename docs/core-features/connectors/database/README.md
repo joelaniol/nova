@@ -80,9 +80,10 @@ Every SQL query submitted to `nova.db_query` undergoes strict pre-flight parsing
 | SQL Comment Stripping      | SQL comments (-- or /* ... */) are disallowed to     |
 |                            | prevent query obfuscation.                           |
 +----------------------------+------------------------------------------------------+
-| Schema Mutation Blocking   | CREATE, ALTER, DROP, TRUNCATE, and RENAME statements |
-|                            | are disallowed. Schema changes must be made via      |
-|                            | dedicated migrations, not arbitrary tool queries.    |
+| Schema Changes Apart       | CREATE, ALTER, DROP, TRUNCATE, and RENAME are        |
+|                            | refused in read and write mode. mode='schema'        |
+|                            | (upcoming in v1.0.0-alpha.25) runs them on tables,   |
+|                            | views and indexes, with a backup where data can go.  |
 +----------------------------+------------------------------------------------------+
 | Administrative Lockdown    | GRANT, REVOKE, KILL, SET GLOBAL, and FLUSH statements|
 |                            | are forbidden.                                       |

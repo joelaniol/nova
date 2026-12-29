@@ -1,7 +1,7 @@
 # Start Using Nova
 
 > [!IMPORTANT]
-> **Upgrading from alpha.17 or earlier?** Those versions cannot detect alpha.18 automatically because the product name and updater changed. Download and run the [current setup](https://github.com/joelaniol/nova/releases) once manually. It updates your existing installation; automatic updates work again from alpha.18 onward.
+> **Upgrading from alpha.17 or earlier?** Those versions cannot detect alpha.18 automatically because the product name and updater changed. Download and run the [current setup](https://github.com/joelaniol/nova-ai-workspace/releases) once manually. It updates your existing installation; automatic updates work again from alpha.18 onward.
 
 Nova gives your AI program a browser workspace where you can watch it work.
 

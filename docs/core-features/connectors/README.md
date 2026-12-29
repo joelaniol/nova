@@ -58,7 +58,7 @@ flowchart TD
 | :--- | :--- | :--- | :--- |
 | **[Mail: IMAP & SMTP](mail/README.md)** | IMAP (RFC 3501) & SMTP (RFC 5321) | `read`, `organize`, `send` | Message search, reading, tagging, drafting, sending, `.eml` exports, background mailbox archiving |
 | **[Secure Shell (SSH)](ssh/README.md)** | SSH-2 (RFC 4251-4254) | `process.exec`, `process.stdin`, `process.pty` | Batch command execution, background long-running sessions, interactive stdin streaming, interactive terminals (PTY), stream capture, atomic server state snapshots (`nova.server_snapshot`), and differential change verification (`nova.server_snapshot_diff`) |
-| **[Database: MySQL & MariaDB over SSH](database/README.md)** | MySQL & MariaDB client over SSH-2 | `db.read`, `db.write`, `db.export`, `db.restore` | Password-isolated SQL queries, single-statement enforcement, read-only transactions, database user privilege audit (`SHOW GRANTS`), multi-database profile management, and verified server-side SQL dumps (`nova.db_export`) |
+| **[Database: MySQL & MariaDB over SSH](database/README.md)** | MySQL & MariaDB client over SSH-2 | `db.read`, `db.write`, `db.schema`, `db.export`, `db.restore` | Password-isolated SQL queries, single-statement enforcement, read-only transactions, database user privilege audit (`SHOW GRANTS`), multi-database profile management, and verified server-side SQL dumps (`nova.db_export`) |
 | **[SSH File Transfer (SFTP)](sftp/README.md)** | SFTP over SSH-2 | `read`, `full` | Directory synchronization, resumable uploads/downloads, atomic commit recovery, parallel acceleration |
 | **[FTP & FTPS](ftp-and-ftps/README.md)** | FTP (RFC 959) & FTPS (RFC 4217) | `read`, `full` | Directory listing, explicit/implicit TLS transfers, passive mode negotiation, resumable single-file jobs |
 | **[SNMP: Hardware Telemetry](snmp/README.md)** | SNMPv2c & SNMPv3 USM (UDP 161) | `read` | Target-bounded hardware identification (`sysDescr`, `sysObjectID`, `sysName`), AES-128 encryption, SHA-256 signing, engine ID caching, network scanner integration (`nova.net_scan`) |
@@ -163,6 +163,7 @@ classDiagram
         +process.pty (Interactive Terminal / PTY)
         +db.read (Read-only Database Queries)
         +db.write (Opt-in Data Mutations)
+        +db.schema (Table Changes, upcoming in v1.0.0-alpha.25)
         +db.export (Isolated Database Backups & SQL Dumps)
         +db.restore (Restoring Nova's Exports, asks every time)
     }
@@ -187,6 +188,7 @@ classDiagram
   - `process.pty`: Opening a full interactive terminal / pseudo-terminal on the server (`nova.ssh_shell_open`) for full-screen programs and interactive prompts. The most powerful process stage; strictly opt-in and **never** inherits weaker grants.
   - `db.read`: Read-only queries against databases configured for the SFTP connection (`nova.db_query` with `mode='read'`). Evaluated independently of file access.
   - `db.write`: Data mutations (`INSERT`, `UPDATE`, `DELETE`) against configured databases (`nova.db_query` with `mode='write'`). Strictly opt-in; never inherits `db.read` or `process.exec`.
+  - `db.schema`: Changing tables, views and indexes (`nova.db_query` with `mode='schema'`). A change that can lose data needs a finished export and asks every time, also when set to `always`. *Upcoming in v1.0.0-alpha.25 - not in a published release yet.*
   - `db.export`: Creating verified server-side SQL dump exports (`nova.db_export`). Evaluated independently of `db.read` and `db.write`; the resulting file is a complete export of database data.
   - `db.restore`: Restoring one of Nova's exports into the database it was made from, or importing a foreign `.sql`/`.sql.gz` file from the server (`nova.db_restore`), after a backup of the current state. Every restore asks the user; `always` only means the stage is not blocked, and an unattended run never restores.
 

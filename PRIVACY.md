@@ -29,7 +29,7 @@ Where the GDPR applies, the following bases are used for the specified purposes;
 | License activation, renewal, device allocation and contract-related support (versions up to 1.0.0-alpha.20, and records of earlier activations) | Providing and administering the license agreement: Article 6(1)(b) GDPR. Required fields are necessary to activate and administer the licensed service; without them activation cannot be completed. |
 | License API security and event records | Preventing unauthorized activation, investigating errors, and defending the license service: Article 6(1)(f) GDPR, subject to the balancing of those legitimate interests and your rights. Records include event time, success/failure, license/activation identifiers, entered email where applicable, a hash of the IP address, request user agent, and the technical fields listed under License Activation. This is service-security logging, not browsing analytics. |
 | Nova version, sent with license activation up to version 1.0.0-alpha.20 (there also the profile-layout state), used to plan compatibility updates | Maintaining supported installations and avoiding data loss when retiring compatibility code: Article 6(1)(f) GDPR, subject to balancing your rights. |
-| Optional crash reports | Your specific, voluntary consent to send the displayed report: Article 6(1)(a) GDPR. Declining does not prevent normal use of Nova. You may withdraw consent for further processing by contacting us; withdrawal does not invalidate earlier lawful processing. |
+| Optional crash reports (versions up to 1.0.0-alpha.24) | Your specific, voluntary consent to send the displayed report: Article 6(1)(a) GDPR. Declining does not prevent normal use of Nova. You may withdraw consent for further processing by contacting us; withdrawal does not invalidate earlier lawful processing. |
 | Requests, objections, and privacy correspondence | Responding to a contract-related request: Article 6(1)(b); handling applicable legal duties or data-subject rights: Article 6(1)(c); other necessary correspondence: Article 6(1)(f), subject to balancing your rights. |
 
 The absence of usage analytics does not mean that the license service has no technical records. The server receives connection data when contacted. Necessary hosting or service providers may process it on our behalf; disclosure to other recipients requires an applicable legal basis. Your websites and AI providers receive data directly under their own practices, as described below.
@@ -52,7 +52,7 @@ License-status decisions are technical checks against the issued license. They d
 
 ### Overview
 
-Nova AI Workspace is designed to keep your data local. It does not collect usage analytics, does not track your browsing behavior, and does not build a behavioral profile of you. Nova contacts its own server (`nova-cognitive.com`) only for **optional, user-consented crash reports** after an unclean shutdown. From version 1.0.0-alpha.21 it checks its license offline against a signed license file and sends no license data; versions up to 1.0.0-alpha.20 also contact the server for **license activation and renewal** (see "License" below). A few features also connect directly to other services; they are listed under "Connections to Other Services". Nova keeps its browser profiles and stored workspace data locally. Data you send to websites, connected agents, or an optional crash report can leave your machine as described below.
+Nova AI Workspace is designed to keep your data local. It does not collect usage analytics, does not track your browsing behavior, and does not build a behavioral profile of you. From version 1.0.0-alpha.25 Nova sends no crash reports and does not contact its own server (`nova-cognitive.com`) for them; versions up to 1.0.0-alpha.24 offer an **optional, user-consented crash report** after an unclean shutdown. From version 1.0.0-alpha.21 it checks its license offline against a signed license file and sends no license data; versions up to 1.0.0-alpha.20 also contact the server for **license activation and renewal** (see "License" below). A few features also connect directly to other services; they are listed under "Connections to Other Services". Nova keeps its browser profiles and stored workspace data locally. Data you send to websites, connected agents, or (up to 1.0.0-alpha.24) an optional crash report can leave your machine as described below.
 
 ### What Nova Does NOT Collect
 
@@ -76,7 +76,7 @@ Versions up to 1.0.0-alpha.20 activate the license online. To activate your lice
 
 **What is sent during activation and renewal:**
 - The **email address** and **license key** you entered
-- A **Nova installation ID**, generated for the local installation; the same ID is used for crash-report correlation. It is pseudonymous, not anonymous, and an activation can associate it with license data.
+- A **Nova installation ID**, generated for the local installation; versions up to 1.0.0-alpha.24 use the same ID for crash-report correlation. It is pseudonymous, not anonymous, and an activation can associate it with license data.
 - A **device fingerprint hash** (SHA-256) derived from that Nova installation ID, Windows user SID, and Windows MachineGuid. The Windows SID and MachineGuid are not sent in plaintext; the Nova installation ID is sent separately. The hash identifies and counts license seats and is not used for browsing tracking.
 - Your **device name** (Windows hostname) in plain text, so you can recognize your own devices when managing activations
 - Basic **environment info**: Windows edition and build, CPU architecture, and UI language
@@ -96,9 +96,11 @@ You can deactivate a device at any time. Deactivation marks the server-side acti
 
 If you enable developer options and host performance timings, Nova records technical address-bar measurements in its local application log to investigate delays and flicker. These include elapsed times, suggestion counts, text lengths, cursor and selection positions, popup changes and navigation events. This diagnostic trace does not record the addresses or search phrases you type. It is off by default and stops collecting when host performance timings are disabled.
 
-These measurements are not automatically transmitted. If you choose to send a crash report, its application-log excerpt may include them, as described below.
+These measurements are not automatically transmitted. If you choose to send a crash report (versions up to 1.0.0-alpha.24), its application-log excerpt may include them, as described below.
 
-### Crash Reports (Opt-In Only)
+### Crash Reports (Versions up to 1.0.0-alpha.24, Opt-In Only)
+
+From version 1.0.0-alpha.25 Nova neither offers nor sends crash reports. Its logs stay on your computer; they leave it only if you, or an agent with your approval, put parts of them into a report. The rest of this section applies to versions up to 1.0.0-alpha.24.
 
 If Nova did not shut down cleanly (crash, forced termination, system failure), it will show a dialog on the next launch offering to send a crash report.
 
@@ -383,7 +385,7 @@ Lizenzstatusentscheidungen sind technische Prüfungen gegen die erteilte Lizenz.
 
 ### Überblick
 
-Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden keine Nutzungsanalysen gesammelt, dein Browserverhalten wird nicht getrackt und es wird kein Verhaltensprofil von dir erstellt. Nova kontaktiert seinen eigenen Server (`nova-cognitive.com`) nur für **optionale, von dir bestätigte Absturzberichte** nach einem unsauberen Beenden. Ab Version 1.0.0-alpha.21 prüft Nova seine Lizenz offline an einer signierten Lizenzdatei und sendet dafür keine Daten; Versionen bis 1.0.0-alpha.20 kontaktieren den Server außerdem für **Lizenzaktivierung und -verlängerung** (siehe „Lizenz“ unten). Einige Funktionen verbinden sich außerdem direkt mit anderen Diensten; sie stehen unter „Verbindungen zu anderen Diensten“. Nova hält Browserprofile und gespeicherte Workspace-Daten lokal. Daten, die du an Websites, verbundene Agenten oder über einen optionalen Crashbericht sendest, können deinen Rechner wie unten beschrieben verlassen.
+Nova AI Workspace ist darauf ausgelegt, deine Daten lokal zu halten. Es werden keine Nutzungsanalysen gesammelt, dein Browserverhalten wird nicht getrackt und es wird kein Verhaltensprofil von dir erstellt. Nova kontaktiert seinen eigenen Server (`nova-cognitive.com`) für Absturzberichte nur in Versionen bis 1.0.0-alpha.24, und dort nur für **optionale, von dir bestätigte Absturzberichte** nach einem unsauberen Beenden; ab Version 1.0.0-alpha.25 sendet Nova keine. Ab Version 1.0.0-alpha.21 prüft Nova seine Lizenz offline an einer signierten Lizenzdatei und sendet dafür keine Daten; Versionen bis 1.0.0-alpha.20 kontaktieren den Server außerdem für **Lizenzaktivierung und -verlängerung** (siehe „Lizenz“ unten). Einige Funktionen verbinden sich außerdem direkt mit anderen Diensten; sie stehen unter „Verbindungen zu anderen Diensten“. Nova hält Browserprofile und gespeicherte Workspace-Daten lokal. Daten, die du an Websites, verbundene Agenten oder (bis 1.0.0-alpha.24) über einen optionalen Absturzbericht sendest, können deinen Rechner wie unten beschrieben verlassen.
 
 ### Was Nova NICHT sammelt
 
@@ -427,9 +429,11 @@ Du kannst ein Gerät jederzeit deaktivieren. Die Deaktivierung markiert den serv
 
 Wenn du Entwickleroptionen und Host-Performance-Zeiten aktivierst, protokolliert Nova technische Messwerte der Adresszeile im lokalen Anwendungslog, um Verzögerungen und Flackern zu untersuchen. Dazu gehören verstrichene Zeiten, Vorschlagszahlen, Textlängen, Cursor- und Auswahlpositionen, Popup-Wechsel und Navigationsereignisse. Diese Diagnose zeichnet die eingegebenen Adressen oder Suchphrasen nicht auf. Sie ist standardmäßig aus und erfasst keine weiteren Messwerte, sobald Host-Performance-Zeiten deaktiviert sind.
 
-Diese Messwerte werden nicht automatisch übertragen. Wenn du einen Absturzbericht sendest, kann dessen Anwendungslog-Auszug sie enthalten, wie unten beschrieben.
+Diese Messwerte werden nicht automatisch übertragen. Wenn du einen Absturzbericht sendest (Versionen bis 1.0.0-alpha.24), kann dessen Anwendungslog-Auszug sie enthalten, wie unten beschrieben.
 
-### Absturzberichte (nur auf Zustimmung)
+### Absturzberichte (Versionen bis 1.0.0-alpha.24, nur auf Zustimmung)
+
+Ab Version 1.0.0-alpha.25 bietet Nova keine Absturzberichte mehr an und sendet keine. Die Logs bleiben auf deinem Computer; sie verlassen ihn nur, wenn du oder ein Agent mit deiner Zustimmung Teile davon in einen Bericht übernimmt. Der Rest dieses Abschnitts gilt für Versionen bis 1.0.0-alpha.24.
 
 Wenn Nova nicht sauber beendet wurde (Absturz, erzwungenes Beenden, Systemfehler), wird beim nächsten Start ein Dialog angezeigt, der das Senden eines Absturzberichts anbietet.
 

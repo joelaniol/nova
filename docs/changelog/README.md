@@ -4,7 +4,7 @@ All user-visible changes, features, improvements and fixes across Nova releases.
 
 ## Releases
 
-Only the newest release is offered for [download](https://github.com/joelaniol/nova/releases); the older entries stay here for reference.
+Only the newest release is offered for [download](https://github.com/joelaniol/nova-ai-workspace/releases); the older entries stay here for reference.
 
 | Version | Date | Highlights |
 |---|---|---|

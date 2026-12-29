@@ -138,7 +138,7 @@ To eliminate redundant tool calls during task initiation, Nova's guidance engine
 You have 3 stored memories for 'github.com':
 - [preference] User prefers compact view and reviews PR comments first.
 - [note] Search filter input #search requires waiting 300ms for debounce.
-- [context] Last visited: github.com/joelaniol/nova/pulls
+- [context] Last visited: github.com/joelaniol/nova-ai-workspace/pulls
 
 Use `nova.memory_recall(domain='github.com')` for more. Save new context with `nova.memory_note(content='...')`.
 ```

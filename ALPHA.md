@@ -44,9 +44,9 @@ Nova provides the instructions and templates; the guide itself does not collect 
 
 ### Without a connected agent or submission access
 
-Use the [crash form](https://github.com/joelaniol/nova/issues/new?template=crash-report.yml), [bug report form](https://github.com/joelaniol/nova/issues/new?template=bug-report.yml), or [feedback form](https://github.com/joelaniol/nova/issues/new?template=feedback.yml). Include the version from **Settings → About**, the goal, relevant steps, expected and observed behavior, and reviewed evidence.
+Use the [crash form](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=crash-report.yml), [bug report form](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=bug-report.yml), or [feedback form](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=feedback.yml). Include the version from **Settings → About**, the goal, relevant steps, expected and observed behavior, and reviewed evidence.
 
-**Security vulnerabilities always use the [private security form](https://github.com/joelaniol/nova/security/advisories/new)** (see [SECURITY.md](SECURITY.md)). Do not publish vulnerabilities or secrets in an ordinary issue.
+**Security vulnerabilities always use the [private security form](https://github.com/joelaniol/nova-ai-workspace/security/advisories/new)** (see [SECURITY.md](SECURITY.md)). Do not publish vulnerabilities or secrets in an ordinary issue.
 
 ## Guides and release notes
 
@@ -98,9 +98,9 @@ Nova liefert Anleitung und Vorlagen; die Anleitung selbst sammelt keine Logs und
 
 ### Ohne verbundenen Agenten oder Zugriff zum Absenden
 
-Nutze das [Absturz-Formular](https://github.com/joelaniol/nova/issues/new?template=crash-report.yml), [Fehler-Formular](https://github.com/joelaniol/nova/issues/new?template=bug-report.yml) oder [Feedback-Formular](https://github.com/joelaniol/nova/issues/new?template=feedback.yml). Ergänze die Version aus **Einstellungen → Info**, Ziel, relevante Schritte, erwartetes und beobachtetes Verhalten sowie geprüfte Belege.
+Nutze das [Absturz-Formular](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=crash-report.yml), [Fehler-Formular](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=bug-report.yml) oder [Feedback-Formular](https://github.com/joelaniol/nova-ai-workspace/issues/new?template=feedback.yml). Ergänze die Version aus **Einstellungen → Info**, Ziel, relevante Schritte, erwartetes und beobachtetes Verhalten sowie geprüfte Belege.
 
-**Sicherheitslücken gehören immer ins [private Sicherheitsformular](https://github.com/joelaniol/nova/security/advisories/new)** (siehe [SECURITY.md](SECURITY.md)). Veröffentliche Sicherheitslücken oder Geheimnisse nicht als normales Issue.
+**Sicherheitslücken gehören immer ins [private Sicherheitsformular](https://github.com/joelaniol/nova-ai-workspace/security/advisories/new)** (siehe [SECURITY.md](SECURITY.md)). Veröffentliche Sicherheitslücken oder Geheimnisse nicht als normales Issue.
 
 ## Anleitungen und Versionshinweise
 
