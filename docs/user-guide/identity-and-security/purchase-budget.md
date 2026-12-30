@@ -24,6 +24,8 @@ Agents never see the card number. Only you can set the limits.
 2. Choose **Set PIN**. With this Nova PIN you approve payments with a stored card.
 3. Choose **Add card**.
 
+**Available since 1.0.0-alpha.26:** each card in the list says whether agents pay with it without your PIN. When you change a card, the stored number stands masked in its field; leave it alone to keep it. **Show number and security code** shows both for 30 seconds after your PIN. During that time agents get no picture of Nova's window.
+
 If you leave out the security code, Nova asks for it at each fill. Cards are encrypted for your Windows account and never go into a backup.
 
 ---
@@ -37,9 +39,11 @@ On the same page, under **Purchase budget**, choose **Set limits**:
 3. **Budget applies:** *every month anew* (full again on the 1st, nothing left over is carried along) or *once, until used up*.
 4. **Card agents may use on their own** *(since 1.0.0-alpha.24)*: one of your stored cards, for example a prepaid or throwaway card. It pays without your PIN within the limits. Every other card asks you.
 5. **Also pay with what a shop has stored for you** *(since 1.0.0-alpha.24)*: tick this only if agents may also use a card or PayPal account you saved at a shop. Nova cannot see which one the shop charges.
-6. Enter your Nova PIN *(since 1.0.0-alpha.24)* and choose **Save and turn on**.
+6. Choose **Next**. Nova sums up what agents may then do without asking. Enter your Nova PIN and choose **Approve**.
 
 If you set a budget before 1.0.0-alpha.24, choose **Change limits** once and release a card. Until then every stored card asks for your PIN.
+
+**Available since 1.0.0-alpha.26:** when the budget is on but no card is released, a notice above the limits says so, and **Release card** takes you there. After you change the released card, Nova offers to release it again.
 
 The switch **Agents may buy on their own up to these limits** turns it off again at any time. Turning it on again asks for your PIN *(since 1.0.0-alpha.24)*. The budget stays when Nova restarts.
 
