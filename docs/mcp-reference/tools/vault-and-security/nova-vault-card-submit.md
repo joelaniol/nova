@@ -22,6 +22,8 @@ Close the tab afterwards and check the order in a new tab of the same sandbox.
 
 **Since 1.0.0-alpha.24:** if the shop still keeps its pay button locked, Nova waits up to 10 seconds for it. `card.submit_not_ready` means that nothing was clicked: call the tool once more, and tell the user if the button stays locked.
 
+**Since 1.0.0-alpha.26:** while the tab stays locked after the click, `paymentSign` on the tab in `nova.tabs` says `card_form_gone` when the card fields are gone, or `confirmation_shown` when the page also confirms an order. It is a sign, not a proof: check the order in a new tab.
+
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |

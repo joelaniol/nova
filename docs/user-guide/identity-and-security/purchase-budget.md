@@ -53,10 +53,12 @@ Nova asks you even with a budget when:
 * it is in another currency than the budget
 * the agent uses a card you did not release, or you changed the released card afterwards *(since 1.0.0-alpha.24)*
 * it is a subscription or another recurring charge
-* Nova cannot read a clear final total on the page
+* Nova cannot read a clear final total on the page, and the agent cannot show it either
 * the page hands on an amount it does not show, or Nova suspects manipulated text
 * the agent does not buy through a click Nova can check
 * the agent already has three purchases under way
+
+**Available since 1.0.0-alpha.26:** when Nova does not recognize the total, the agent names the amount and where it stands. Nova checks both on the page, and once more right before paying. After the purchase Nova remembers the place for this shop. If it does not fit, Nova asks you and shows the amount the agent named.
 
 The dialog names the reason. If the released card has no stored security code, Nova asks you only for that code.
 
