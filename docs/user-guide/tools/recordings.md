@@ -103,6 +103,8 @@ flowchart LR
     RenderPass --> FormattedClip["3. Styled Presentation Clip<br>(4:5 Scene Grid, Proof Callouts)"]
 ```
 
+*(since 1.0.0-alpha.26)* A clip does not need a recording: your agent can also make it from pictures, for example screenshots of Nova, with fades, captions, and a ring where it clicked.
+
 ### 1. Automated Storytelling from Timeline Marks (`fromMarks: true`)
 Rather than calculating manual millisecond cuts, agents instruct Nova to construct the narrative directly from chronological timeline markers dropped during execution:
 ```json
