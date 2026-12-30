@@ -11,6 +11,8 @@ Measures a finished recording like a mastering desk and compares it with recordi
 
 `nova.audio_analyze` reads an audio or video file on your computer and answers with figures: how loud it is, how much it varies, where its peaks lie, and how level, stereo width and phase are spread over ten frequency bands. With `compareWith` it sets the recording next to one to three references, for example a song whose sound you like, and names the difference per band.
 
+An agent cannot hear, but it can look: with `showTimeline=true` the answer also carries a picture with thumbnails of the video, how strongly it changes, the waveform and every onset on one time line. `sync.soundAfterPictureMs` says how much later than the picture the sound comes as a whole, and `marks` compares moments of your own, such as cuts or messages. It also names marks whose sound is in time but drowned by a louder one right after (`louderSoundAfterMs`), which makes a clip feel late. Without a clear answer it says `null` instead of guessing.
+
 It measures only. It does not listen, judge or change the file, and nothing leaves your computer. No other program such as ffmpeg is needed.
 
 * **Core Architecture Guide:** [Media Intelligence](../../../core-features/media-intelligence/README.md)
@@ -24,6 +26,10 @@ It measures only. It does not listen, judge or change the file, and nothing leav
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `path` | `string` | Yes | — | — | Absolute path of the audio or video file to measure. |
 | `compareWith` | `array` of `string` | No | — | 1–3 items | Absolute paths of 1 to 3 reference recordings; the file is compared with their mean. An earlier version of the same song works too. |
+| `showTimeline` | `boolean` | No | `false` | — | Adds a picture of the sound over time, for a video with what it shows at the same moment, and the figures in sync. About 10 seconds more for a minute of video. |
+| `marks` | `array` of `object` | No | — | 1–200 items | Moments a sound should land on (a cut, a message, an impact); drawn across the picture and compared with the onsets. Implies showTimeline. At least four are needed for sync.soundAfterMarksMs. |
+| `fromMs` | `integer` | No | — | ≥ 0 | The picture starts here, to look closely: 5 seconds show single frames. Implies showTimeline; the figures always cover the whole file. |
+| `toMs` | `integer` | No | — | ≥ 1 | The picture ends here; default the end of the file. |
 
 The tool also accepts the optional `_meta` object for call metadata, such as `_meta.intent` (a short reason for the call).
 

@@ -270,6 +270,7 @@ When an agent needs an excerpt of a recorded MP4 without re-encoding frames or a
   * **Structure:** Frameless presentation, 256-color palette quantization, automatic `maxBytes` enforcement (staying under GitHub's inline rendering limits).
 
 ### Custom Agent Templates
+* [`nova.beat_create`](../../../mcp-reference/tools/video-editing/nova-beat-create.md): Makes a beat whose sounds sit on the moments of a clip, as WAV and MIDI.
 * [`nova.video_template_save`](../../../mcp-reference/tools/video-editing/nova-video-template-save.md): Saves named presets (e.g. `team-release-clip`, `bug-repro-720p`). Built-in `nova-*` names are protected.
 * [`nova.video_template_list`](../../../mcp-reference/tools/video-editing/nova-video-template-list.md): Lists all available templates.
 * [`nova.video_template_delete`](../../../mcp-reference/tools/video-editing/nova-video-template-delete.md): Deletes obsolete custom presets.

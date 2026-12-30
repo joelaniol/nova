@@ -107,6 +107,8 @@ flowchart LR
 
 *(since 1.0.0-alpha.26)* A clip can also move like a film: your agent sends a camera through the picture, with calm rides, fast pans, hard hits onto a single word, leaning pictures, and cuts. Between two parts, the next one can swipe in. Just say what you like, for example "make it livelier and zoom in on the button".
 
+*(since 1.0.0-alpha.26)* You can put music or a sound track under a clip: give your agent the file and say how loud it should be. It can also make a beat of its own for the clip, with a sound on every message, cut and impact. Your agent cannot hear it, but Nova shows it picture and sound side by side and measures whether a beat lands on its picture. Nova also points out places that may flicker, so your agent can fix them before you share the clip.
+
 ### 1. Automated Storytelling from Timeline Marks (`fromMarks: true`)
 Rather than calculating manual millisecond cuts, agents instruct Nova to construct the narrative directly from chronological timeline markers dropped during execution:
 ```json
@@ -167,6 +169,7 @@ AI coding agents leverage session, screen recording, and video rendering tools f
 * **Video Composition & Rendering Tools:**
   * [`nova.video_render`](../../mcp-reference/tools/video-editing/nova-video-render.md): Compiles screen recordings into styled MP4, WebM, or GIF presentation clips, contact sheets, or lossless cuts.
   * [`nova.video_template_list`](../../mcp-reference/tools/video-editing/nova-video-template-list.md): Lists all built-in and user-saved video rendering presets.
+  * [`nova.beat_create`](../../mcp-reference/tools/video-editing/nova-beat-create.md): Makes music for a clip from the moments of its picture.
   * [`nova.video_template_save`](../../mcp-reference/tools/video-editing/nova-video-template-save.md): Saves reusable aspect ratio, speed, and styling templates.
   * [`nova.video_template_delete`](../../mcp-reference/tools/video-editing/nova-video-template-delete.md): Deletes custom video templates.
 
