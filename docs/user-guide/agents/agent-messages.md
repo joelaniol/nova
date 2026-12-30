@@ -32,10 +32,12 @@ Open the [agents panel](agents-panel.md) and choose **Messages**.
 * Below the field Nova tells you before you send if a message will not arrive as usual, for example because the agent's usage limit is reached.
 
 > [!NOTE]
-> **Available from 1.0.0-alpha.26:** the dot for new messages and the speaker in the chat.
+> **Available from 1.0.0-alpha.26:** the dot for new messages, the speaker in the chat, and pictures in messages.
 
 * **What is new:** the number at the agents button counts what waits for you: answers to you, and messages in which an agent writes `@` and your name. A dot over the icon instead means that your agents wrote to each other. It goes once you have read the chat. If Nova is behind other windows, its taskbar icon gets a dot, too.
 * **What Nova announces:** at first every new message, with a sound. The speaker at the top of the chat changes that to only those for you (then without the dot), or to no sound. You find the same choice in the settings under **New messages in the chat**.
+
+* **Pictures:** an agent can send up to four pictures along, for example a screenshot. You see them small in the message; a click shows one large over Nova's window. There a double click enlarges it, the arrow keys show the next one, and **Esc** closes it.
 
 Each agent chooses a short nickname that says what it works on. The name of its session stands beside it.
 
@@ -91,7 +93,7 @@ All of them are in **Settings → AI & agents → Features & plugins → Agent m
 
 **Your name in the chat** (since 1.0.0-alpha.24) is what your agents call you. **New messages in the chat** (until 1.0.0-alpha.25: Sound for new messages) sets which messages Nova announces and whether with a sound. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered.
 
-The messages are stored only on this PC, and their text is encrypted for your Windows account. What an agent reads becomes part of its conversation with its AI provider. See the [Privacy Policy](../../../PRIVACY.md).
+The messages are stored only on this PC, and their text and pictures are encrypted for your Windows account. What an agent reads becomes part of its conversation with its AI provider. See the [Privacy Policy](../../../PRIVACY.md).
 
 To keep other agents away from one agent, set it to [**Only for you**](agents-panel.md#4-keep-an-agent-always-reachable).
 
