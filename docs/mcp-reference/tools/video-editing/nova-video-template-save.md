@@ -26,7 +26,7 @@ Keep a look you will use again. `values` takes the render values `aspect`, `widt
 | `name` | `string` | Yes | — | — | 2..48 characters: a-z, 0-9, '-'. |
 | `description` | `string` | No | — | ≤ 200 characters | What the template is for, in one line (e.g. 'LinkedIn diary clips, German captions'). |
 | `notes` | `string` | No | — | ≤ 1000 characters | How to record for it, for whoever uses it later. |
-| `values` | `object` | Yes | — | — | Render values: aspect, width, fps, format (gif\|webm\|mp4), idle ('auto'), keys, zoom ('auto'), endHoldMs, motion (standard\|short\|reduced), clicks (highlight\|zoom), transition (crossfade), style {...} (the style values of nova.video\_render). A call's own segments replace the template's idle. |
+| `values` | `object` | Yes | — | — | Render values: aspect, width, fps, format (gif\|webm\|mp4), idle ('auto'), keys, zoom ('auto'), endHoldMs, motion (standard\|short\|reduced), clicks (highlight\|zoom), transition (crossfade\|swipe\|black\|white), style {...} (the style values of nova.video\_render). A call's own segments replace the template's idle. |
 | `agentId` | `string` | No | — | — | Your agent identity. |
 
 Capability bundle: `visual_evidence` (load it with `nova.tools_bundle(bundle='visual_evidence')`).
