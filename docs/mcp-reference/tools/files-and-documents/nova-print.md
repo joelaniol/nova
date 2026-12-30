@@ -46,6 +46,8 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `duplex` | `string` | No | — | `none`, `long_edge`, `short_edge` | Both sides of the paper: long\_edge (turned like a book), short\_edge (like a calendar), or none. Default: what is set for the printer in Windows. |
 | `background` | `boolean` | No | `false` | — | Web pages only: also print background colours and images, which a browser's print dialog leaves out as well. |
 | `printAnyway` | `array` of `string` | No | — | ≤ 5 items | Print in spite of these reason codes. Only after the preview shows that the sheet is right, or when the user wants it so. |
+| `template` | `string` | No | — | ≤ 60 characters | The name of a print template from nova.printers\_list: its printer, paper, size and part of the page are taken. Any argument given here goes before the template's. |
+| `saveTemplate` | `string` | No | — | ≤ 60 characters | Only with preview=true: save the settings of this preview (printer, paper, scaling, region, ...) under this name, for example 'DHL label 62x100'. An own template of that name is replaced, one of the user's is not. The document itself is not saved. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

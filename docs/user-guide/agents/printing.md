@@ -37,7 +37,23 @@ There you also set how many sheets a printer may print for agents within an hour
 
 ---
 
-## 4. What Nova checks before it uses paper
+## 4. Templates and notes: what worked stays
+
+When a preview looks right, let your agent keep its settings:
+
+```text
+Save this as the print template "Parcel label".
+```
+
+Next time one sentence is enough: *Print this with the template "Parcel label".* The template holds the printer, the paper and the size, not the document. It does not release a printer: Nova still asks you as set.
+
+Agents also write down what they find out about a printer, for example which roll is loaded or why it stopped. Every agent reads these notes the next time.
+
+You find both in [Nova's explorer](../tools/explorer.md) under **Printing**, sorted by printer. There you can write notes yourself, change or delete them, and rename or delete templates. What you wrote or changed, no agent can change.
+
+---
+
+## 5. What Nova checks before it uses paper
 
 Nova prints nothing and tells your agent why when:
 
@@ -51,7 +67,7 @@ Nova prints nothing and tells your agent why when:
 
 ---
 
-## 5. When nothing comes out
+## 6. When nothing comes out
 
 Nova asks a USB or network printer directly whether it answers. Windows sometimes shows a printer as ready although its USB socket hangs. Then:
 
@@ -59,6 +75,8 @@ Nova asks a USB or network printer directly whether it answers. Windows sometime
 2. Ask your agent to print again.
 
 Windows may now list the printer twice, for example with *(Copy 1)* behind its name. Nova recognizes such a copy of a printer with a serial number, takes the one that answers, and keeps your release.
+
+If a printer reports an error Nova does not know, your agent gets the exact message and can look up what it means.
 
 Nova can see that the printer has taken a job. It cannot see the paper: check the first label yourself, and which roll is loaded.
 

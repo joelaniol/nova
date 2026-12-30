@@ -15,6 +15,7 @@ Click the folder button in Nova's toolbar. The explorer opens as a tab of its ow
 | **Files** | Look into a project folder on your disk; changes nothing | [Files](project-files.md) |
 | **Notes** | Your own Markdown notes | [Notes](notes.md) |
 | **Domain notes** | Instructions for agents on one website. They moved here from the settings | [Domain Notes](../agents/domain-notes.md) |
+| **Printing** (from 1.0.0-alpha.26) | Print templates and notes about your printers | [Printing](../agents/printing.md#4-templates-and-notes-what-worked-stays) |
 
 The question mark beside an area opens its page in this guide.
 

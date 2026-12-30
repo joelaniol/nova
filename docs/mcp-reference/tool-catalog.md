@@ -13,7 +13,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [4. Input & Interaction](#4-input--interaction) (21)
 - [5. Guarded Actions & Blocker Clearance](#5-guarded-actions--blocker-clearance) (8)
 - [6. Visual Evidence & Screenshots](#6-visual-evidence--screenshots) (16)
-- [7. Local Files, Documents & Archives](#7-local-files-documents--archives) (26)
+- [7. Local Files, Documents & Archives](#7-local-files-documents--archives) (28)
 - [8. Knowledge & Phenomenological Store (PKS)](#8-knowledge--phenomenological-store-pks) (21)
 - [9. Credentials & Secure Vault](#9-credentials--secure-vault) (15)
 - [10. Terminal Workspaces & Headless CLI](#10-terminal-workspaces--headless-cli) (12)
@@ -218,8 +218,10 @@ Reading and reshaping files on disk: documents as Markdown, CSV/Excel tables wit
 | **[`nova.ocr_stop`](tools/files-and-documents/nova-ocr-stop.md)** | `jobId` | Stops a running OCR job and keeps the pages read so far. |
 | **[`nova.pdf_compose`](tools/files-and-documents/nova-pdf-compose.md)** | `sources`, `outputPath?` | Builds one new PDF from pages of local PDFs: merge files, keep or drop pages, change their order. |
 | **[`nova.pdf_split`](tools/files-and-documents/nova-pdf-split.md)** | `path`, `ranges`, `outputDir?` | Splits a local PDF into several new PDFs, one per page range. |
-| **[`nova.print`](tools/files-and-documents/nova-print.md)** | `targetId?`, `path?`, `printer?`, `preview?`, `pages?`, `copies?`, `paper?`, `orientation?`, `scaling?`, `minScale?`, `region?`, `trimBorders?`, `color?`, `duplex?`, `background?`, `printAnyway?` | Prints a tab, a PDF or an image on a printer installed in Windows, without a Windows dialog. |
+| **[`nova.print`](tools/files-and-documents/nova-print.md)** | `targetId?`, `path?`, `printer?`, `preview?`, `pages?`, `copies?`, `paper?`, `orientation?`, `scaling?`, `minScale?`, `region?`, `trimBorders?`, `color?`, `duplex?`, `background?`, `printAnyway?`, `template?`, `saveTemplate?` | Prints a tab, a PDF or an image on a printer installed in Windows, without a Windows dialog. |
 | **[`nova.print_job`](tools/files-and-documents/nova-print-job.md)** | `printId?`, `action?`, `waitSeconds?` | Tells how a print is doing, waits for its end, or withdraws it. |
+| **[`nova.print_template_delete`](tools/files-and-documents/nova-print-template-delete.md)** | `name` | Deletes a saved print template. |
+| **[`nova.printer_note`](tools/files-and-documents/nova-printer-note.md)** | `printer`, `key`, `text?`, `remove?` | Saves what was found out about a printer, for every later agent and the user. |
 | **[`nova.printers_list`](tools/files-and-documents/nova-printers-list.md)** | `printer?` | Lists the printers installed in Windows, whether each one answers, and whether it prints for agents without a question. |
 | **[`nova.read_pdf`](tools/files-and-documents/nova-read-pdf.md)** | `path`, `pages?`, `maxChars?`, `includePages?` | Extracts the text of a local PDF file, optionally per page and for selected pages only. |
 | **[`nova.xlsx_create`](tools/files-and-documents/nova-xlsx-create.md)** | `sheets?`, `sourcePath?`, `sheet?`, `sheetName?`, `autoFormat?`, `currencySymbol?`, `openInTab?`, `fitToData?`, `outputPath?` | Writes an Excel workbook from data or from a CSV file, without Microsoft Office. |
