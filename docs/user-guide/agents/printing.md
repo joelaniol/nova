@@ -62,8 +62,11 @@ Nova prints nothing and tells your agent why when:
 * a barcode could no longer be read
 * the page is empty
 * the same job was printed a moment ago
+* it would need more sheets than your agent expected
 * the printer does not answer
 * the printer is set up in Windows with a driver that only takes plain text, such as *Generic / Text Only*: the sheet would come out empty
+
+Nova also tells your agent when a code would come out so small that a scanner or a phone will hardly read it, and when a last label would hold only a small rest.
 
 ---
 

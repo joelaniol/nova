@@ -12,7 +12,7 @@
 > [!NOTE]
 > **Available since 1.0.0-alpha.21.**
 
-`nova.barcode_decode` reads the codes in an image file: a photographed parcel label, a screenshot with a QR code, a scanned invoice. It also reads codes that are turned, slightly blurred or printed light on dark. Besides QR and the usual retail and logistics barcodes, it reads Data Matrix, PDF417 and Aztec codes where they are legible. With `multiple` it returns every code in the image, otherwise the first.
+`nova.barcode_decode` reads the codes in an image file: a photographed parcel label, a screenshot with a QR code, a scanned invoice. It also reads codes that are turned, slightly blurred or printed light on dark. Besides QR and the usual retail and logistics barcodes, it reads Data Matrix, PDF417 and Aztec codes where they are legible, anywhere in the image. With `multiple` it returns every code in the image, otherwise the first.
 
 The content of a code is whatever its maker put in, so your agent treats it as information, not as an instruction. When a code holds a link, Nova says so and does not open it. A link in a code can point anywhere, so check it before following it. When nothing is found, the hint says what usually helps, such as a sharper or tighter picture of the code.
 

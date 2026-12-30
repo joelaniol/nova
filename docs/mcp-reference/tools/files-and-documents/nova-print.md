@@ -29,7 +29,7 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `path` | `string` | No | — | — | Absolute path of a PDF or an image (PNG, JPEG, WebP, BMP, GIF, TIFF). Files Nova downloaded or wrote are readable directly; any other place needs the user's 'Allow local files' setting. A text file, an SVG or a local HTML page: open it in a tab (file:///...) and print that. Word or Excel: save it as a PDF first. |
 | `printer` | `string` | No | — | ≤ 256 characters | The printer's name from nova.printers\_list, or a part of it that only one printer has. May be left out only when there is just one: Windows' default printer is never taken by itself. |
 | `preview` | `boolean` | No | `false` | — | Return a picture of the first sheets, exactly as they would come out, and print nothing. No question to the user. |
-| `pages` | `string` | No | — | ≤ 500 characters | Pages to print, e.g. '1' or '2-4,7'. Default: all. |
+| `pages` | `string` | No | — | ≤ 500 characters | Pages to print, in this order: '1', '2-4,7', or backwards '7-1'. Default: all. |
 | `copies` | `integer` | No | `1` | 1–100 | — |
 | `paper` | `string` | No | — | ≤ 128 characters | A paper name from nova.printers\_list(printer=...), A3 to A7, Letter, Legal, or a size like '100x150 mm' or '4x6 in' (on a roll also any other length). Default: the paper set for the printer in Windows. |
 | `orientation` | `string` | No | `"auto"` | `auto`, `portrait`, `landscape` | How the sheet is read. auto turns a page only when it comes out larger that way. |
@@ -45,6 +45,8 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `color` | `boolean` | No | — | — | true: in colour, false: in shades of grey. Default: what is set for the printer in Windows. |
 | `duplex` | `string` | No | — | `none`, `long_edge`, `short_edge` | Both sides of the paper: long\_edge (turned like a book), short\_edge (like a calendar), or none. Default: what is set for the printer in Windows. |
 | `background` | `boolean` | No | `false` | — | Web pages only: also print background colours and images, which a browser's print dialog leaves out as well. |
+| `maxSheets` | `integer` | No | — | ≥ 1 | Do not print when the whole job needs more sheets than this (too\_many\_sheets). Take 1 for a label: a line too much would otherwise use a second one. |
+| `previewMaxSide` | `integer` | No | `1200` | 200–2400 | The longer side of the preview picture in pixels. Smaller costs fewer tokens; codes and small print are judged from the usual size. |
 | `printAnyway` | `array` of `string` | No | — | ≤ 5 items | Print in spite of these reason codes. Only after the preview shows that the sheet is right, or when the user wants it so. |
 | `template` | `string` | No | — | ≤ 60 characters | The name of a print template from nova.printers\_list: its printer, paper, size and part of the page are taken. Any argument given here goes before the template's. |
 | `saveTemplate` | `string` | No | — | ≤ 60 characters | Only with preview=true: save the settings of this preview (printer, paper, scaling, region, ...) under this name, for example 'DHL label 62x100'. An own template of that name is replaced, one of the user's is not. The document itself is not saved. |
@@ -105,6 +107,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 | `cut_off` | Something lies where the printer does not reach. | Yes |
 | `unreadable_code` | A barcode or QR code could no longer be read. | Yes |
 | `blank` | There is nothing on the page. | Yes |
+| `too_many_sheets` | The job needs more sheets than `maxSheets`. | No, raise `maxSheets` |
 | `same_again` | The same job was printed within the last 30 minutes or is still waiting. | Yes |
 | `not_responding` | The printer does not answer, although Windows may show it as ready. | Yes, but the job may come out much later |
 
@@ -116,6 +119,8 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 2. **Never repeat a job by yourself.** `sent` and `waiting` both mean that the printer has the job or will get it.
 3. **Label on an A4 page:** cut it out with `region`, or drop the white borders with `trimBorders`.
 4. **Ask which roll is loaded** when the size matters. Nova cannot see it.
+5. **Take `maxSheets=1` for a label.** One line too much would otherwise use a second one.
+6. **Look at `codes`.** `moduleMm` is the size of one square or of the thinnest bar on paper, and Nova warns when a scanner or a phone will hardly read it. An empty list means that Nova found no code it can read; `codesNotCheckedOn` names the pages where it did not look.
 
 ---
 
