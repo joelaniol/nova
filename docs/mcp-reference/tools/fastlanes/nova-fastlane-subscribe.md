@@ -28,6 +28,7 @@ The answer also carries `wait`: a background waiter the agent starts as its own 
 **Since 1.0.0-alpha.24:**
 
 * The waiter also ends when a human check (captcha) that one of the session's tabs stands at is gone (`reason: "page_check_gone"`). An agent that has asked its user can end its turn instead of looking again and again. `pageChecks` in the answer lists these tabs; with one of them open, the call hands out a waiter even when no fastlane wakes the session.
+* From 1.0.0-alpha.26 it also ends when a print the session left in a printer's queue is through or was withdrawn (`reason: "print_done"`). `printWaiting` in the answer says that such a print is still open.
 
 ---
 

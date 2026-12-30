@@ -70,7 +70,37 @@ Nova also tells your agent when a code would come out so small that a scanner or
 
 ---
 
-## 6. When nothing comes out
+## 6. The queue: see what waits and clear it
+
+When a printer is stuck, ask your agent:
+
+```text
+What is waiting at my label printer? Delete everything that hangs.
+```
+
+It sees every waiting job and what holds up the queue. It can delete, pause, resume or restart single jobs or all of them.
+
+* **Jobs of your agents:** the agent may change them without asking.
+* **Your own jobs and those of other programs:** Nova asks you once for all of them together and shows you their names. The agent does not learn the names.
+* **A job that cannot be deleted:** Windows' print service has to be restarted. Nova asks you, and then Windows asks for administrator rights.
+
+When a job waits because the printer is off or out of paper, Nova notifies you. Once it has been printed, Nova wakes the agent if it can, and the agent goes on.
+
+---
+
+## 7. What was already printed
+
+Nova remembers what your agents printed, also after a restart:
+
+```text
+Was the label for this order already printed?
+```
+
+Agents find a print by its title, its file name or the file itself. Nova keeps the title, printer and time, not what is on the paper. You set how many days in **Settings → AI & agents → Access & rules → Access permissions**, under **Printing**. The setting starts at 90.
+
+---
+
+## 8. When nothing comes out
 
 Nova asks a USB or network printer directly whether it answers. Windows sometimes shows a printer as ready although its USB socket hangs. Then:
 

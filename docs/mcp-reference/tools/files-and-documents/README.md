@@ -14,7 +14,7 @@ Reading and reshaping files that already lie on disk: PDF, Word, Excel, PowerPoi
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (28 Tools)
+## Tool Inventory (29 Tools)
 
 Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
 
@@ -42,7 +42,8 @@ Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
 | **[`nova.pdf_compose`](nova-pdf-compose.md)** | Builds one new PDF from pages of local PDFs: merge files, keep or drop pages, change their order. |
 | **[`nova.pdf_split`](nova-pdf-split.md)** | Splits a local PDF into several new PDFs, one per page range. |
 | **[`nova.print`](nova-print.md)** | Prints a tab, a PDF or an image on a printer installed in Windows, without a Windows dialog. |
-| **[`nova.print_job`](nova-print-job.md)** | Tells how a print is doing, waits for its end, or withdraws it. |
+| **[`nova.print_job`](nova-print-job.md)** | Tells how a print is doing, waits for its end, withdraws it, or finds earlier prints. |
+| **[`nova.print_queue`](nova-print-queue.md)** | Shows everything that waits at the printers and what blocks it, and clears it. |
 | **[`nova.print_template_delete`](nova-print-template-delete.md)** | Deletes a saved print template. |
 | **[`nova.printer_note`](nova-printer-note.md)** | Saves what was found out about a printer, for every later agent and the user. |
 | **[`nova.printers_list`](nova-printers-list.md)** | Lists the printers installed in Windows, whether each one answers, and whether it prints for agents without a question. |
