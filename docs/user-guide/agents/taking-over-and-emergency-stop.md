@@ -42,7 +42,8 @@ If you want to take over manual control of a tab without aborting the agent's en
 1. Look at the tab strip or the window title bar.
 2. Click the **Release agent** button located on the tab's sandbox pill, or open the toolbar activity indicator and click **Release agent**.
 3. **Direct Click Takeover:** Clicking directly into the active viewport prompts: **Take over control?** Clicking **Take over** revokes the agent's lease immediately, even mid-step.
-4. The agent's claim ends and any action it had running there is cancelled; its next tool call is stopped once with a `tab_taken_over` notice telling it not to continue in that tab without asking.
+4. The agent's claim ends and any action it had running there is cancelled; its next call in that tab is stopped once with a `tab_taken_over` notice telling it not to continue in that tab without asking.
+5. **Just browse on:** open another page in the tab, for example with a link, the address bar or **Back**, and the tab is yours without a question. A short notice says which agent you took it from. **Give back** hands the tab to the agent again; your page stays open, and the agent is told so.
 
 ### 2.3 Cancelling One Action
 
