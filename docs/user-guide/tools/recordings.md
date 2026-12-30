@@ -105,7 +105,9 @@ flowchart LR
 
 *(since 1.0.0-alpha.26)* A clip does not need a recording: your agent can also make it from pictures, for example screenshots of Nova, with fades, captions, and a ring where it clicked.
 
-*(since 1.0.0-alpha.26)* A clip can also move like a film: your agent sends a camera through the picture, with calm rides, fast pans, hard hits onto a single word, leaning pictures, and cuts. Between two parts, the next one can swipe in. Just say what you like, for example "make it livelier and zoom in on the button".
+*(since 1.0.0-alpha.26)* A clip can also move like a film: your agent sends a camera through the picture, with calm rides, fast pans, hard hits onto a single word, a sweep to the side, leaning pictures, and cuts. Between two parts, the next one can swipe in. Just say what you like, for example "make it livelier and zoom in on the button".
+
+*(since 1.0.0-alpha.26)* A conversation becomes a clip without any recording: give your agent the lines and who says them, for example "make a video of this dialogue". Nova draws the chat, types the messages at reading speed, and moves the camera from line to line. Pictures and emojis work too.
 
 *(since 1.0.0-alpha.26)* You can put music, a voice, and effects under a clip, up to eight files: give them to your agent and say what belongs where. Music goes down by itself while somebody speaks, one song changes smoothly into the next, and a finished song is made as long as your clip, with its last hit on the picture you name. The clip can also open and close in black or white. Your agent can also sketch an idea for the music, for example with piano and strings, and write the description that goes with it. Give both to a music service such as Suno, which makes the real piece from them. Your agent cannot hear music, but Nova shows it picture and sound side by side and measures whether a beat lands on its picture. Nova also points out places that may flicker, so your agent can fix them before you share the clip.
 

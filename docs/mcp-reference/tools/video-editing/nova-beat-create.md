@@ -30,7 +30,7 @@ Beside the WAV file lies a MIDI file with the same notes, for a music program. T
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `durationMs` | `integer` | Yes | — | 1000–300000 | Length of the piece; for a clip its durationMs. |
-| `marks` | `array` of `object` | No | — | ≤ 200 items | Moments that get a sound of their own. |
+| `marks` | `array` of `object` | No | — | ≤ 200 items | Moments that get a sound of their own. beatMarks in the result of nova.video\_render (also with dryRun) lists a clip's cuts, camera moves, clicks and messages in this form. |
 | `sections` | `array` of `object` | No | — | ≤ 60 items | The parts of the music, each up to the next one; before the first there is only what marks play. Default: a light start, the full part, an ending. Change the part where the story turns. |
 | `instruments` | `array` of `string` | No | — | 1–10 items | Who plays, e.g. \['piano','strings'\] or \['strings','brass','choir','bass','drums'\]. The first of piano, strings, guitar, pluck, music\_box, brass carries the tune. pad and choir hold chords, pluck is pizzicato. Default: pluck, bass and drums. |
 | `mood` | `string` | No | `"sneaky"` | `sneaky`, `bright`, `tense`, `calm`, `sad`, `epic` | sneaky: minor, a walk on tiptoe (funny, curious). bright: major (a product, a success). tense: slower and dark (a problem, a warning). calm: slow major (a story, background). sad: slow minor. epic: big minor (a trailer). |
