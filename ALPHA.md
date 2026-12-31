@@ -50,7 +50,7 @@ Use the [crash form](https://github.com/joelaniol/nova-ai-workspace/issues/new?t
 
 ## Guides and release notes
 
-Start with [Quickstart](docs/getting-started/quickstart.md), use the [User guide](docs/user-guide/README.md) for everyday browsing, and see [release notes](docs/changelog/README.md) for version-specific changes. Feature pages describe capabilities; the alpha limitations above still apply. [Feature videos](README.md#-cognitive-architecture-beyond-generic-memory) and the [interactive demo](demos/README.md) give examples.
+Start with [Quickstart](docs/getting-started/quickstart.md), use the [User guide](docs/user-guide/README.md) for everyday browsing, and see [release notes](docs/changelog/README.md) for version-specific changes. Feature pages describe capabilities; the alpha limitations above still apply. The [interactive demo](demos/README.md) gives an example.
 
 ---
 
