@@ -111,6 +111,8 @@ flowchart LR
 
 *(since 1.0.0-alpha.26)* Your agent can lay your own pictures and texts over a clip: a sticker, a figure, a logo or a speech bubble from a PNG with a transparent background. Each one comes in, moves and leaves as you like, or sticks to a place in the recording and follows the camera. Just say what you want to see, for example "put my logo in the top right corner and let a coffee cup pop up at second three".
 
+Videos work as well, including ones filmed in front of a green or blue screen: Nova removes the background, even around hair, and shows the person over your clip. Say for example "put me in the bottom right corner and take out the green screen".
+
 *(since 1.0.0-alpha.26)* You can put music, a voice, and effects under a clip, up to eight files: give them to your agent and say what belongs where. Music goes down by itself while somebody speaks, one song changes smoothly into the next, and a finished song is made as long as your clip, with its last hit on the picture you name. The clip can also open and close in black or white. Your agent can also sketch an idea for the music, for example with piano and strings, and write the description that goes with it. Give both to a music service such as Suno, which makes the real piece from them. Your agent cannot hear music, but Nova shows it picture and sound side by side and measures whether a beat lands on its picture. Nova also points out places that may flicker, so your agent can fix them before you share the clip.
 
 ### 1. Automated Storytelling from Timeline Marks (`fromMarks: true`)
