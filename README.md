@@ -22,10 +22,10 @@ Windows 10 / 11 · Works with Claude Code, Codex and other MCP clients · [480+ 
 
 <div align="center">
 
-<a href="assets/clips/agents-at-work-en.mp4"><img src="assets/clips/agents-at-work-en.webp" width="340" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
+<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md"><img src="assets/clips/agents-at-work-en.webp" width="340" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
 
 **Your company runs. Even when you’re not there.**  
-Where Nova is heading, in 20 seconds: [watch it with music](assets/clips/agents-at-work-en.mp4) · [auf Deutsch](assets/clips/agents-at-work-de.mp4)
+Where Nova is heading, in 20 seconds: [watch it with music](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md) · [auf Deutsch](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md#deutsch)
 
 </div>
 
@@ -171,10 +171,10 @@ Explore the comprehensive documentation for operators, developers, and AI agents
 
 <div align="center">
 
-<a href="assets/clips/agents-at-work-de.mp4"><img src="assets/clips/agents-at-work-de.webp" width="340" alt="Animierte Zeichnung: ein Bürohaus bei Nacht. Hinter den Fenstern arbeiten KI-Agenten in Kundenservice, Buchhaltung, Verkauf, Einkauf und Technik. Die Chefin geht zu ihrer Familie, und das Licht brennt weiter."></a>
+<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md#deutsch"><img src="assets/clips/agents-at-work-de.webp" width="340" alt="Animierte Zeichnung: ein Bürohaus bei Nacht. Hinter den Fenstern arbeiten KI-Agenten in Kundenservice, Buchhaltung, Verkauf, Einkauf und Technik. Die Chefin geht zu ihrer Familie, und das Licht brennt weiter."></a>
 
 **Deine Firma läuft. Auch wenn du nicht da bist.**  
-Wohin die Reise mit Nova geht, in 20 Sekunden: [mit Musik ansehen](assets/clips/agents-at-work-de.mp4)
+Wohin die Reise mit Nova geht, in 20 Sekunden: [mit Musik ansehen](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md#deutsch)
 
 </div>
 
