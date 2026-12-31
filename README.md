@@ -20,21 +20,53 @@ Nova is a Windows program in which AI agents work for you. You tell each agent o
 
 ## What your agents do
 
-Every agent looks after one area. Click on one to see how it works.
+<a href="https://nova-cognitive.com/en/customer-service"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: the agent hears a voice message and answers it"></a>
 
-<p align="center">
-<a href="https://nova-cognitive.com/en/customer-service"><img src="assets/agents/card-support-en.webp" width="124" alt="Support: the agent hears a voice message and answers the customer"></a>
-<a href="https://nova-cognitive.com/en/invoices"><img src="assets/agents/card-accounting-en.webp" width="124" alt="Accounting: the agent checks an invoice and finds a mistake"></a>
-<a href="https://nova-cognitive.com/en/selling"><img src="assets/agents/card-sales-en.webp" width="124" alt="Sales: the agent sells on several platforms and keeps the stock right"></a>
-<a href="https://nova-cognitive.com/en/purchasing"><img src="assets/agents/card-purchasing-en.webp" width="124" alt="Purchasing: the agent reorders and asks first when it costs more than your limit"></a>
-<a href="https://nova-cognitive.com/en/website-monitoring"><img src="assets/agents/card-it-en.webp" width="124" alt="IT and quality (QA): the agent notices an outage, repairs it and tells the team"></a>
-</p>
+<br>
 
-Nova isn’t made for one industry. Almost anything you do in a browser, with files or by email can become an agent’s job.
+**Customer service**<br>Reads messages, listens to voice messages and answers your customers.<br>[See how](https://nova-cognitive.com/en/customer-service)
 
-<p align="center">
-<img src="assets/clips/many-agents-en.webp" width="640" alt="Animation: Nova’s star wakes fifteen more agents one after the other. They do research, appointments, social media, videos, programming, spreadsheets, translating, documents, shipping, price checks, reports, travel, backups, product photos and newsletters.">
-</p>
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/invoices"><img align="left" src="assets/agents/accounting-en.webp" width="138" alt="Animation: the agent finds a mistake in an invoice"></a>
+
+<br>
+
+**Accounting**<br>Enters invoices, checks the sums and notices when one is too high.<br>[See how](https://nova-cognitive.com/en/invoices)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/selling"><img align="left" src="assets/agents/sales-en.webp" width="138" alt="Animation: the agent sells a mug on four platforms"></a>
+
+<br>
+
+**Sales**<br>Lists your items on several platforms and keeps the stock right everywhere.<br>[See how](https://nova-cognitive.com/en/selling)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/purchasing"><img align="left" src="assets/agents/purchasing.webp" width="138" alt="Animation: the agent asks for your OK and orders shipping boxes"></a>
+
+<br>
+
+**Purchasing**<br>Reorders before you run out. Above your limit it asks you first.<br>[See how](https://nova-cognitive.com/en/purchasing)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/website-monitoring"><img align="left" src="assets/agents/it.webp" width="138" alt="Animation: the agent gets a server back online and writes to the team"></a>
+
+<br>
+
+**IT and quality (QA)**<br>Tests your website and your software, notices when something fails, fixes it and lets everyone know.<br>[See how](https://nova-cognitive.com/en/website-monitoring)
+
+<br clear="left">
+
+<a href="docs/README.md"><img align="left" src="assets/agents/everything.webp" width="138" alt="Animation: the jobs on the agent’s screen keep changing, from reports and appointments to videos, spreadsheets, research and travel"></a>
+
+<br>
+
+**Everything else**<br>Research, appointments, reports, videos: almost anything you do in a browser, with files or by email.<br>[See what Nova can do](docs/README.md)
+
+<br clear="left">
 
 ## What makes Nova special: it has a brain
 

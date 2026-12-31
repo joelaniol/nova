@@ -20,21 +20,53 @@ Nova ist ein Windows-Programm, in dem KI-Agenten für dich arbeiten. Du sagst je
 
 ## Was deine Agenten machen
 
-Jeder Agent kümmert sich um einen Bereich. Klick auf einen und sieh dir an, wie er arbeitet.
+<a href="https://nova-cognitive.com/kundenservice"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: Der Agent hört eine Sprachnachricht ab und antwortet"></a>
 
-<p align="center">
-<a href="https://nova-cognitive.com/kundenservice"><img src="assets/agents/card-support-de.webp" width="124" alt="Kundenservice: Der Agent hört eine Sprachnachricht ab und antwortet"></a>
-<a href="https://nova-cognitive.com/rechnungen"><img src="assets/agents/card-accounting-de.webp" width="124" alt="Buchhaltung: Der Agent prüft eine Rechnung und findet einen Fehler"></a>
-<a href="https://nova-cognitive.com/verkauf"><img src="assets/agents/card-sales-de.webp" width="124" alt="Verkauf: Der Agent verkauft auf mehreren Plattformen und hält den Bestand aktuell"></a>
-<a href="https://nova-cognitive.com/einkauf"><img src="assets/agents/card-purchasing-de.webp" width="124" alt="Einkauf: Der Agent bestellt nach und fragt vorher, wenn es über dein Limit geht"></a>
-<a href="https://nova-cognitive.com/technik"><img src="assets/agents/card-it-de.webp" width="124" alt="Technik und Qualität (QM): Der Agent bemerkt einen Ausfall, behebt ihn und sagt dem Team Bescheid"></a>
-</p>
+<br>
 
-Nova ist nicht für eine einzige Branche gemacht. Fast alles, was du im Browser, mit Dateien oder per E-Mail erledigst, kann ein Agent übernehmen.
+**Kundenservice**<br>Liest Nachrichten, hört Sprachnachrichten ab und antwortet deinen Kunden.<br>[So geht’s](https://nova-cognitive.com/kundenservice)
 
-<p align="center">
-<img src="assets/clips/many-agents-de.webp" width="640" alt="Animation: Novas Stern weckt nacheinander fünfzehn weitere Agenten. Sie machen Recherche, Termine, Social Media, Videos, Programmieren, Tabellen, Übersetzen, Dokumente, Versand, Preisvergleich, Berichte, Reisen, Datensicherung, Produktfotos und Newsletter.">
-</p>
+<br clear="left">
+
+<a href="https://nova-cognitive.com/rechnungen"><img align="left" src="assets/agents/accounting-de.webp" width="138" alt="Animation: Der Agent findet einen Fehler in einer Rechnung"></a>
+
+<br>
+
+**Buchhaltung**<br>Trägt Rechnungen ein, rechnet nach und merkt, wenn eine zu hoch ist.<br>[So geht’s](https://nova-cognitive.com/rechnungen)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/verkauf"><img align="left" src="assets/agents/sales-de.webp" width="138" alt="Animation: Der Agent verkauft eine Tasse auf vier Plattformen"></a>
+
+<br>
+
+**Verkauf**<br>Stellt deine Artikel auf mehreren Plattformen ein und hält den Bestand überall aktuell.<br>[So geht’s](https://nova-cognitive.com/verkauf)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/einkauf"><img align="left" src="assets/agents/purchasing.webp" width="138" alt="Animation: Der Agent holt dein OK und bestellt Versandkartons"></a>
+
+<br>
+
+**Einkauf**<br>Bestellt nach, bevor etwas fehlt. Über deinem Limit fragt er dich vorher.<br>[So geht’s](https://nova-cognitive.com/einkauf)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/technik"><img align="left" src="assets/agents/it.webp" width="138" alt="Animation: Der Agent bringt einen Server wieder online und schreibt dem Team"></a>
+
+<br>
+
+**Technik und Qualität (QM)**<br>Testet deine Website und deine Software, merkt, wenn etwas ausfällt, repariert es und sagt allen Bescheid.<br>[So geht’s](https://nova-cognitive.com/technik)
+
+<br clear="left">
+
+<a href="docs/README.md"><img align="left" src="assets/agents/everything.webp" width="138" alt="Animation: Auf dem Bildschirm des Agenten wechseln die Aufgaben, von Berichten und Terminen bis zu Videos, Tabellen, Recherche und Reisen"></a>
+
+<br>
+
+**Alles andere**<br>Recherche, Termine, Berichte, Videos: fast alles, was du im Browser, mit Dateien oder per E-Mail erledigst.<br>[Das kann Nova alles (Englisch)](docs/README.md)
+
+<br clear="left">
 
 ## Das Besondere: Nova hat ein Gehirn
 
