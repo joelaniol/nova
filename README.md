@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# AI employees for your small business
+# AI employees for your business
 
 You may be small, but you can be huge.
 
-**[Download for Windows](https://github.com/joelaniol/nova-ai-workspace/releases)** · **[Website](https://nova-cognitive.com/en)** · **[Deutsch](README.de.md)**
+**[Download for Windows](https://github.com/joelaniol/nova-ai-workspace/releases)** · **[Changelog](docs/changelog/README.md)** · **[Website](https://nova-cognitive.com/en)** · **[Deutsch](README.de.md)**
 
 <a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md"><img src="assets/clips/agents-at-work-en.webp" width="400" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
 
@@ -18,36 +18,77 @@ Where Nova is heading, in 20 seconds. [Watch it with music](https://github.com/j
 
 Nova is a Windows program in which AI agents work for you. You tell each agent once what it is responsible for. From then on Nova keeps an eye on what comes in and wakes the right one. The agent does the work, and you can watch or take over at any time.
 
+## What makes Nova special: it has a brain
+
+Nova doesn’t just hand out the work, it thinks along. Every one of your agents benefits, whether it’s Claude, Codex or Antigravity.
+
+<div align="center">
+
+<img src="assets/clips/brain-en.webp" width="480" alt="Animation: Nova’s brain glows above two agents. One finds the way through a new website and the other knows it right away. Nova keeps watch while both sleep and wakes one when mail arrives. Nova notices that an order did not go through.">
+
+</div>
+
+- **Nova remembers how it’s done.** When one agent figures out how a website works, it helps all the others too. So today Codex knows what Claude learned yesterday.
+- **Nova saves you AI costs.** It waits for emails, messages and orders without using any AI. An agent is only woken when there is something to do.
+- **Nova checks that it worked.** Clicked doesn’t mean ordered. If nothing happened after a click, Nova tells the agent right away.
+
+The memory is on your PC, not in a cloud. [How Nova learns](docs/core-features/learning/README.md)
+
 ## What your agents do
 
-<table>
-<tr>
-<td width="130"><a href="https://nova-cognitive.com/en/customer-service"><img src="assets/agents/support.webp" width="110" alt="Agent 1 with a headset"></a></td>
-<td><b>Customer service</b><br>Reads messages, listens to voice messages and answers your customers.<br><a href="https://nova-cognitive.com/en/customer-service">See how</a></td>
-</tr>
-<tr>
-<td><a href="https://nova-cognitive.com/en/invoices"><img src="assets/agents/accounting-en.webp" width="110" alt="Agent 2 finds a mistake in an invoice"></a></td>
-<td><b>Accounting</b><br>Enters invoices, checks the sums and notices when one is too high.<br><a href="https://nova-cognitive.com/en/invoices">See how</a></td>
-</tr>
-<tr>
-<td><a href="https://nova-cognitive.com/en/selling"><img src="assets/agents/sales-en.webp" width="110" alt="Agent 3 sells a mug on four platforms"></a></td>
-<td><b>Sales</b><br>Lists your items on several platforms and keeps the stock right everywhere.<br><a href="https://nova-cognitive.com/en/selling">See how</a></td>
-</tr>
-<tr>
-<td><a href="https://nova-cognitive.com/en/purchasing"><img src="assets/agents/purchasing.webp" width="110" alt="Agent 4 with new shipping boxes"></a></td>
-<td><b>Purchasing</b><br>Reorders before you run out. Above your limit it asks you first.<br><a href="https://nova-cognitive.com/en/purchasing">See how</a></td>
-</tr>
-<tr>
-<td><a href="https://nova-cognitive.com/en/website-monitoring"><img src="assets/agents/it.webp" width="110" alt="Agent 5, the server is online again"></a></td>
-<td><b>IT</b><br>Notices when your website goes down, fixes it and lets everyone know.<br><a href="https://nova-cognitive.com/en/website-monitoring">See how</a></td>
-</tr>
-</table>
+<a href="https://nova-cognitive.com/en/customer-service"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: agent 1 hears a voice message and answers it"></a>
+
+<br>
+
+**Customer service**<br>Reads messages, listens to voice messages and answers your customers.<br>[See how](https://nova-cognitive.com/en/customer-service)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/invoices"><img align="left" src="assets/agents/accounting-en.webp" width="138" alt="Animation: agent 2 finds a mistake in an invoice"></a>
+
+<br>
+
+**Accounting**<br>Enters invoices, checks the sums and notices when one is too high.<br>[See how](https://nova-cognitive.com/en/invoices)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/selling"><img align="left" src="assets/agents/sales-en.webp" width="138" alt="Animation: agent 3 sells a mug on four platforms"></a>
+
+<br>
+
+**Sales**<br>Lists your items on several platforms and keeps the stock right everywhere.<br>[See how](https://nova-cognitive.com/en/selling)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/purchasing"><img align="left" src="assets/agents/purchasing.webp" width="138" alt="Animation: agent 4 asks for your OK and orders shipping boxes"></a>
+
+<br>
+
+**Purchasing**<br>Reorders before you run out. Above your limit it asks you first.<br>[See how](https://nova-cognitive.com/en/purchasing)
+
+<br clear="left">
+
+<a href="https://nova-cognitive.com/en/website-monitoring"><img align="left" src="assets/agents/it.webp" width="138" alt="Animation: agent 5 gets a server back online and writes to the team"></a>
+
+<br>
+
+**IT and quality (QA)**<br>Tests your website and your software, notices when something fails, fixes it and lets everyone know.<br>[See how](https://nova-cognitive.com/en/website-monitoring)
+
+<br clear="left">
+
+## And whatever else you need
+
+Nova isn’t made for one industry. Almost anything you do in a browser, with files or by email can become an agent’s job.
+
+<div align="center">
+
+<img src="assets/clips/many-agents-en.webp" width="800" alt="Animation: Nova’s star wakes fifteen more agents one after the other. They do research, appointments, social media, videos, programming, quality, translating, documents, shipping, price checks, reports, travel, backups, product photos and newsletters.">
+
+</div>
 
 ## Why Nova
 
 - **You have the last word.** You set how much an agent may spend. It asks when it needs a decision, and one click stops them all.
-- **Nova remembers how it’s done.** When one agent has figured out how a website works, the others can use it too.
-- **Waiting costs nothing.** Nova can watch for new emails, messages and orders without using any AI. An agent is only woken when there is something to do.
 - **One team.** Claude, Codex and Antigravity work side by side and ask each other.
 - **Your data stays with you.** Logins, cookies and history are on your PC. What an agent reads goes to the provider of your AI. [Privacy](PRIVACY.md)
 
@@ -70,20 +111,12 @@ Right now it still takes some technical interest. The next big step on the way t
 **Would you like to invest or work with us?** Joel Aniol, who develops Nova, looks forward to your message on [LinkedIn](https://www.linkedin.com/in/joelaniol/).
 
 <a name="ethics--my-promise"></a>
-## My promise
-
-- **Never a software subscription.** Later you buy the license once, and it stays valid.
-- **Always free for those who need it:** people without income, people facing disadvantage, and students. A checkmark is enough, I won’t ask for proof.
-- **Your privacy comes first.** I don’t analyze your behavior and never sell personal data.
-
-[Read all promises](docs/promise.md)
-
 ## Read more
 
-- **Use Nova:** [Documentation](docs/README.md) · [What’s new](docs/changelog/README.md) · [Help](docs/troubleshooting/README.md)
+- **Use Nova:** [Documentation](docs/README.md) · [Changelog](docs/changelog/README.md) · [Help](docs/troubleshooting/README.md)
 - **For developers:** [How Nova works inside](docs/how-nova-works.md) · [All tools](docs/mcp-reference/tool-catalog.md) · [Interactive demo](demos/README.md)
 - **Ideas and bugs:** Tell your agent **“Nova feedback”**. It writes the report and sends it only after your OK. [Security issues](SECURITY.md) go a private way.
-- **Legal:** [License](LICENSE) · [EULA](EULA.md) · [Privacy](PRIVACY.md) · [Acceptable use](ACCEPTABLE-USE.md) · [Legal notice](docs/legal-notice.md)
+- **Legal:** [What we promise](docs/promise.md) · [License](LICENSE) · [EULA](EULA.md) · [Privacy](PRIVACY.md) · [Acceptable use](ACCEPTABLE-USE.md) · [Legal notice](docs/legal-notice.md)
 - **Follow us:** [Website](https://nova-cognitive.com/en) · [YouTube](https://www.youtube.com/@novacognitive) · [LinkedIn](https://www.linkedin.com/company/nova-cognitive/)
 
 <sub>Nova is independent of Anthropic (Claude), OpenAI (Codex) and Google (Antigravity). The shops, names and prices in the pictures are examples.</sub>
