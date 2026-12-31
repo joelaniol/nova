@@ -1,5 +1,7 @@
 # Learning
 
+Think of this as Nova's brain. It is modeled on human memory: Nova learns from experience, and what one agent finds out is there for the next one, whether that is Claude Code, Codex or Antigravity. What is used often stays present, while unused session details fade over time. The memory is stored on your PC, not in a Nova cloud.
+
 Nova preserves several kinds of experience: observations that may become learning candidates, verified website playbooks, task progress and site notes. This overview groups the core features and explains which kind of knowledge each one holds.
 
 ## How the Parts Relate
