@@ -32,12 +32,13 @@ Open the [agents panel](agents-panel.md) and choose **Messages**.
 * Below the field Nova tells you before you send if a message will not arrive as usual, for example because the agent's usage limit is reached.
 
 > [!NOTE]
-> **Available from 1.0.0-alpha.26:** the dot for new messages, the speaker in the chat, and pictures in messages.
+> **Available from 1.0.0-alpha.26:** the dot for new messages, the speaker in the chat, pictures in messages, and buttons for the files a message names.
 
 * **What is new:** the number at the agents button counts what waits for you: answers to you, and messages in which an agent writes `@` and your name. A dot over the icon instead means that your agents wrote to each other. It goes once you have read the chat. If Nova is behind other windows, its taskbar icon gets a dot, too.
 * **What Nova announces:** at first every new message, with a sound. The speaker at the top of the chat changes that to only those for you (then without the dot), or to no sound. You find the same choice in the settings under **New messages in the chat**.
 
 * **Pictures:** an agent can send up to four pictures along, for example a screenshot. You see them small in the message; a click shows one large over Nova's window. There a double click enlarges it, the arrow keys show the next one, and **Esc** closes it.
+* **Files:** when a message names a file or folder on this PC with its whole path, a button below the text shows it in its folder. Nothing is opened by that click.
 
 Each agent chooses a short nickname that says what it works on. The name of its session stands beside it.
 

@@ -17,7 +17,7 @@ Looking for a tool by what it does rather than by area? The [tool catalog](../to
 | [DOM Perception & Semantic Extraction](dom-and-reading/README.md) | 27 | Token-efficient text extraction, structured landmark reading, typed DOM attributes, and multi-modal fusion perception. |
 | [Desktop Notifications & Alerts](notifications/README.md) | 11 | Native OS notification dispatch, unread inbox management, and per-origin notification permissions. |
 | [Device Emulation & Responsive Testing](device-emulation/README.md) | 12 | Mobile viewport simulation, touch event emulation, user agent overriding, and dark mode toggles. |
-| [Downloads Management & Queue Control](downloads/README.md) | 17 | Download tracking, pause/resume, security prompt resolution, and directory management. |
+| [Downloads Management & Queue Control](downloads/README.md) | 18 | Download tracking, pause/resume, security prompt resolution, and directory management. |
 | [Episodic Task Memory & Guidance](task-memory/README.md) | 37 | Task instance tracking, guidance logs, coverage scans, and operator domain notes. |
 | [External MCP Servers & Site-Provided Automation](external-mcp/README.md) | 14 | Registering, running, and dynamically calling secondary MCP servers through Nova's unified host, plus the probes that find the automation a website offers itself (MCP endpoints, agent cards, `llms.txt`). |
 | [Fastlanes: Events, Conditions & Actions](fastlanes/README.md) | 17 | > [!NOTE] |
@@ -34,5 +34,5 @@ Looking for a tool by what it does rather than by area? The [tool catalog](../to
 | [Video Editing](video-editing/README.md) | 5 | Nova's video editor: screen recordings turned into GIF, WebM and MP4 clips or stills, with cuts, speed, captions, end cards, zoom, framing for feeds and reusable templates. |
 | [Visual Evidence, Screenshots & Archiving](visual-evidence/README.md) | 12 | Lossless cropped screenshots, pixel-by-pixel diffing, persistent baselines, and print-to-PDF generation. |
 
-**544 tools in total.**
+**545 tools in total.**
 <!-- /generated:area-list -->

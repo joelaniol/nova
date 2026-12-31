@@ -17,7 +17,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [8. Knowledge & Phenomenological Store (PKS)](#8-knowledge--phenomenological-store-pks) (21)
 - [9. Credentials & Secure Vault](#9-credentials--secure-vault) (15)
 - [10. Terminal Workspaces & Headless CLI](#10-terminal-workspaces--headless-cli) (12)
-- [11. Downloads Management & Queue Control](#11-downloads-management--queue-control) (17)
+- [11. Downloads Management & Queue Control](#11-downloads-management--queue-control) (18)
 - [12. Desktop Notifications & Alerts](#12-desktop-notifications--alerts) (11)
 - [13. Device Emulation & Responsive Testing](#13-device-emulation--responsive-testing) (12)
 - [14. External MCP Servers & Site-Provided Automation](#14-external-mcp-servers--site-provided-automation) (14)
@@ -316,6 +316,7 @@ Download tracking, pause/resume, security prompt resolution, and directory manag
 | **[`nova.downloads_wait`](tools/downloads/nova-downloads-wait.md)** | `id?`, `sinceMs?`, `timeoutMs?`, `resumable?` | Blocks until downloads reach a terminal state (completed, failed, or cancelled) and returns disk file paths. |
 | **[`nova.wait_continue`](tools/downloads/nova-wait-continue.md)** | `watchId`, `timeoutMs?` | Continues a wait that a wait tool started with `resumable=true`, keeping everything the wait already knew. |
 | **[`nova.wait_cancel`](tools/downloads/nova-wait-cancel.md)** | `watchId` | Ends a resumable wait that is no longer needed. |
+| **[`nova.exports`](tools/downloads/nova-exports.md)** | `action?`, `path?`, `isWorkingFile?`, `query?`, `includeWorkingFiles?`, `limit?` | Lists the finished files Nova and its agents made, or shows the user a file the agent made itself. |
 | **[`nova.downloads_cancel`](tools/downloads/nova-downloads-cancel.md)** | `id` | Cancels an active in-progress or queued download by ID. |
 | **[`nova.downloads_cancel_all`](tools/downloads/nova-downloads-cancel-all.md)** | *(none)* | Cancels every non-terminal download currently queued, in progress, or paused. |
 | **[`nova.downloads_pause`](tools/downloads/nova-downloads-pause.md)** | `id` | Pauses an active WebView2-native download by ID. |

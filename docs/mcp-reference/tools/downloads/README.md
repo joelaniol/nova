@@ -8,7 +8,7 @@ Download tracking, pause/resume, security prompt resolution, and directory manag
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (17 Tools)
+## Tool Inventory (18 Tools)
 
 Capability bundles of these tools: `app_shell_recovery`, `browser_automation`, `form_submission`, `notifications`, `page_read_debug`, `vault_auth`, `visual_evidence`.
 
@@ -29,6 +29,7 @@ Capability bundles of these tools: `app_shell_recovery`, `browser_automation`, `
 | **[`nova.downloads_resume_all`](nova-downloads-resume-all.md)** | Resumes all paused downloads, and interrupted ones that can continue where they stopped, when their underlying WebView2 operation supports resumption. |
 | **[`nova.downloads_retry`](nova-downloads-retry.md)** | Retries a failed download by re-navigating to its original URL. |
 | **[`nova.downloads_wait`](nova-downloads-wait.md)** | Blocks until downloads reach a terminal state (completed, failed, or cancelled) and returns disk file paths. |
+| **[`nova.exports`](nova-exports.md)** | Lists the finished files Nova and its agents made, or shows the user a file the agent made itself. |
 | **[`nova.wait_cancel`](nova-wait-cancel.md)** | Ends a resumable wait that is no longer needed. |
 | **[`nova.wait_continue`](nova-wait-continue.md)** | Continues a wait that a wait tool started with `resumable=true`, keeping everything the wait already knew. |
 <!-- /generated:tool-list -->
