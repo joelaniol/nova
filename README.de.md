@@ -18,73 +18,37 @@ Wohin die Reise mit Nova geht, in 20 Sekunden. [Mit Musik ansehen](https://githu
 
 Nova ist ein Windows-Programm, in dem KI-Agenten für dich arbeiten. Du sagst jedem Agenten einmal, wofür er zuständig ist. Danach achtet Nova auf das, was reinkommt, und weckt den richtigen. Die Arbeit macht der Agent, und du kannst jederzeit zusehen oder übernehmen.
 
+## Was deine Agenten machen
+
+Jeder Agent kümmert sich um einen Bereich. Klick auf einen und sieh dir an, wie er arbeitet.
+
+<p align="center">
+<a href="https://nova-cognitive.com/kundenservice"><img src="assets/agents/card-support-de.webp" width="124" alt="Kundenservice: Der Agent hört eine Sprachnachricht ab und antwortet"></a>
+<a href="https://nova-cognitive.com/rechnungen"><img src="assets/agents/card-accounting-de.webp" width="124" alt="Buchhaltung: Der Agent prüft eine Rechnung und findet einen Fehler"></a>
+<a href="https://nova-cognitive.com/verkauf"><img src="assets/agents/card-sales-de.webp" width="124" alt="Verkauf: Der Agent verkauft auf mehreren Plattformen und hält den Bestand aktuell"></a>
+<a href="https://nova-cognitive.com/einkauf"><img src="assets/agents/card-purchasing-de.webp" width="124" alt="Einkauf: Der Agent bestellt nach und fragt vorher, wenn es über dein Limit geht"></a>
+<a href="https://nova-cognitive.com/technik"><img src="assets/agents/card-it-de.webp" width="124" alt="Technik und Qualität (QM): Der Agent bemerkt einen Ausfall, behebt ihn und sagt dem Team Bescheid"></a>
+</p>
+
+Nova ist nicht für eine einzige Branche gemacht. Fast alles, was du im Browser, mit Dateien oder per E-Mail erledigst, kann ein Agent übernehmen.
+
+<p align="center">
+<img src="assets/clips/many-agents-de.webp" width="640" alt="Animation: Novas Stern weckt nacheinander fünfzehn weitere Agenten. Sie machen Recherche, Termine, Social Media, Videos, Programmieren, Tabellen, Übersetzen, Dokumente, Versand, Preisvergleich, Berichte, Reisen, Datensicherung, Produktfotos und Newsletter.">
+</p>
+
 ## Das Besondere: Nova hat ein Gehirn
 
 Nova verteilt nicht nur die Arbeit, sie denkt mit. Davon hat jeder deiner Agenten etwas, egal ob Claude, Codex oder Antigravity.
 
-<div align="center">
-
-<img src="assets/clips/brain-de.webp" width="480" alt="Animation: Novas Gehirn leuchtet über zwei Agenten. Einer findet den Weg durch eine neue Website, und der andere kennt ihn sofort. Nova passt auf, während beide schlafen, und weckt einen, wenn Post kommt. Nova merkt, dass eine Bestellung nicht geklappt hat.">
-
-</div>
+<p align="center">
+<img src="assets/clips/brain-de.webp" width="400" alt="Animation: Novas Gehirn leuchtet über zwei Agenten. Einer findet den Weg durch eine neue Website, und der andere kennt ihn sofort. Nova passt auf, während beide schlafen, und weckt einen, wenn Post kommt. Nova merkt, dass eine Bestellung nicht geklappt hat.">
+</p>
 
 - **Nova merkt sich, wie es geht.** Findet ein Agent heraus, wie eine Website funktioniert, hilft das auch allen anderen. So weiß Codex heute, was Claude gestern gelernt hat.
 - **Nova spart dir KI-Kosten.** Auf Mails, Nachrichten und Bestellungen wartet Nova ganz ohne KI. Ein Agent wird erst geweckt, wenn es etwas zu tun gibt.
 - **Nova schaut nach, ob es geklappt hat.** Geklickt ist noch nicht bestellt. Ist nach einem Klick nichts passiert, sagt Nova dem Agenten sofort Bescheid.
 
 Das Gedächtnis liegt auf deinem PC, nicht in einer Cloud. [So lernt Nova (Englisch)](docs/core-features/learning/README.md)
-
-## Was deine Agenten machen
-
-<a href="https://nova-cognitive.com/kundenservice"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: Agent 1 hört eine Sprachnachricht ab und antwortet"></a>
-
-<br>
-
-**Kundenservice**<br>Liest Nachrichten, hört Sprachnachrichten ab und antwortet deinen Kunden.<br>[So geht’s](https://nova-cognitive.com/kundenservice)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/rechnungen"><img align="left" src="assets/agents/accounting-de.webp" width="138" alt="Animation: Agent 2 findet einen Fehler in einer Rechnung"></a>
-
-<br>
-
-**Buchhaltung**<br>Trägt Rechnungen ein, rechnet nach und merkt, wenn eine zu hoch ist.<br>[So geht’s](https://nova-cognitive.com/rechnungen)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/verkauf"><img align="left" src="assets/agents/sales-de.webp" width="138" alt="Animation: Agent 3 verkauft eine Tasse auf vier Plattformen"></a>
-
-<br>
-
-**Verkauf**<br>Stellt deine Artikel auf mehreren Plattformen ein und hält den Bestand überall aktuell.<br>[So geht’s](https://nova-cognitive.com/verkauf)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/einkauf"><img align="left" src="assets/agents/purchasing.webp" width="138" alt="Animation: Agent 4 holt dein OK und bestellt Versandkartons"></a>
-
-<br>
-
-**Einkauf**<br>Bestellt nach, bevor etwas fehlt. Über deinem Limit fragt er dich vorher.<br>[So geht’s](https://nova-cognitive.com/einkauf)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/technik"><img align="left" src="assets/agents/it.webp" width="138" alt="Animation: Agent 5 bringt einen Server wieder online und schreibt dem Team"></a>
-
-<br>
-
-**Technik und Qualität (QM)**<br>Testet deine Website und deine Software, merkt, wenn etwas ausfällt, repariert es und sagt allen Bescheid.<br>[So geht’s](https://nova-cognitive.com/technik)
-
-<br clear="left">
-
-## Und alles, was du sonst noch brauchst
-
-Nova ist nicht für eine einzige Branche gemacht. Fast alles, was du im Browser, mit Dateien oder per E-Mail erledigst, kann ein Agent übernehmen.
-
-<div align="center">
-
-<img src="assets/clips/many-agents-de.webp" width="800" alt="Animation: Novas Stern weckt nacheinander fünfzehn weitere Agenten. Sie machen Recherche, Termine, Social Media, Videos, Programmieren, Qualität, Übersetzen, Dokumente, Versand, Preisvergleich, Berichte, Reisen, Datensicherung, Produktfotos und Newsletter.">
-
-</div>
 
 ## Warum Nova
 

@@ -18,73 +18,37 @@ Where Nova is heading, in 20 seconds. [Watch it with music](https://github.com/j
 
 Nova is a Windows program in which AI agents work for you. You tell each agent once what it is responsible for. From then on Nova keeps an eye on what comes in and wakes the right one. The agent does the work, and you can watch or take over at any time.
 
+## What your agents do
+
+Every agent looks after one area. Click on one to see how it works.
+
+<p align="center">
+<a href="https://nova-cognitive.com/en/customer-service"><img src="assets/agents/card-support-en.webp" width="124" alt="Support: the agent hears a voice message and answers the customer"></a>
+<a href="https://nova-cognitive.com/en/invoices"><img src="assets/agents/card-accounting-en.webp" width="124" alt="Accounting: the agent checks an invoice and finds a mistake"></a>
+<a href="https://nova-cognitive.com/en/selling"><img src="assets/agents/card-sales-en.webp" width="124" alt="Sales: the agent sells on several platforms and keeps the stock right"></a>
+<a href="https://nova-cognitive.com/en/purchasing"><img src="assets/agents/card-purchasing-en.webp" width="124" alt="Purchasing: the agent reorders and asks first when it costs more than your limit"></a>
+<a href="https://nova-cognitive.com/en/website-monitoring"><img src="assets/agents/card-it-en.webp" width="124" alt="IT and quality (QA): the agent notices an outage, repairs it and tells the team"></a>
+</p>
+
+Nova isn’t made for one industry. Almost anything you do in a browser, with files or by email can become an agent’s job.
+
+<p align="center">
+<img src="assets/clips/many-agents-en.webp" width="640" alt="Animation: Nova’s star wakes fifteen more agents one after the other. They do research, appointments, social media, videos, programming, spreadsheets, translating, documents, shipping, price checks, reports, travel, backups, product photos and newsletters.">
+</p>
+
 ## What makes Nova special: it has a brain
 
 Nova doesn’t just hand out the work, it thinks along. Every one of your agents benefits, whether it’s Claude, Codex or Antigravity.
 
-<div align="center">
-
-<img src="assets/clips/brain-en.webp" width="480" alt="Animation: Nova’s brain glows above two agents. One finds the way through a new website and the other knows it right away. Nova keeps watch while both sleep and wakes one when mail arrives. Nova notices that an order did not go through.">
-
-</div>
+<p align="center">
+<img src="assets/clips/brain-en.webp" width="400" alt="Animation: Nova’s brain glows above two agents. One finds the way through a new website and the other knows it right away. Nova keeps watch while both sleep and wakes one when mail arrives. Nova notices that an order did not go through.">
+</p>
 
 - **Nova remembers how it’s done.** When one agent figures out how a website works, it helps all the others too. So today Codex knows what Claude learned yesterday.
 - **Nova saves you AI costs.** It waits for emails, messages and orders without using any AI. An agent is only woken when there is something to do.
 - **Nova checks that it worked.** Clicked doesn’t mean ordered. If nothing happened after a click, Nova tells the agent right away.
 
 The memory is on your PC, not in a cloud. [How Nova learns](docs/core-features/learning/README.md)
-
-## What your agents do
-
-<a href="https://nova-cognitive.com/en/customer-service"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: agent 1 hears a voice message and answers it"></a>
-
-<br>
-
-**Customer service**<br>Reads messages, listens to voice messages and answers your customers.<br>[See how](https://nova-cognitive.com/en/customer-service)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/en/invoices"><img align="left" src="assets/agents/accounting-en.webp" width="138" alt="Animation: agent 2 finds a mistake in an invoice"></a>
-
-<br>
-
-**Accounting**<br>Enters invoices, checks the sums and notices when one is too high.<br>[See how](https://nova-cognitive.com/en/invoices)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/en/selling"><img align="left" src="assets/agents/sales-en.webp" width="138" alt="Animation: agent 3 sells a mug on four platforms"></a>
-
-<br>
-
-**Sales**<br>Lists your items on several platforms and keeps the stock right everywhere.<br>[See how](https://nova-cognitive.com/en/selling)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/en/purchasing"><img align="left" src="assets/agents/purchasing.webp" width="138" alt="Animation: agent 4 asks for your OK and orders shipping boxes"></a>
-
-<br>
-
-**Purchasing**<br>Reorders before you run out. Above your limit it asks you first.<br>[See how](https://nova-cognitive.com/en/purchasing)
-
-<br clear="left">
-
-<a href="https://nova-cognitive.com/en/website-monitoring"><img align="left" src="assets/agents/it.webp" width="138" alt="Animation: agent 5 gets a server back online and writes to the team"></a>
-
-<br>
-
-**IT and quality (QA)**<br>Tests your website and your software, notices when something fails, fixes it and lets everyone know.<br>[See how](https://nova-cognitive.com/en/website-monitoring)
-
-<br clear="left">
-
-## And whatever else you need
-
-Nova isn’t made for one industry. Almost anything you do in a browser, with files or by email can become an agent’s job.
-
-<div align="center">
-
-<img src="assets/clips/many-agents-en.webp" width="800" alt="Animation: Nova’s star wakes fifteen more agents one after the other. They do research, appointments, social media, videos, programming, quality, translating, documents, shipping, price checks, reports, travel, backups, product photos and newsletters.">
-
-</div>
 
 ## Why Nova
 
