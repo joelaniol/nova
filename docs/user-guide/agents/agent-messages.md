@@ -59,6 +59,13 @@ Below a message to several agents, **Who?** shows for each one whether it has re
 
 If a question did not get through, it stays visible with the reason. Where it helps, one click wakes the agent anyway or opens its session.
 
+### Did it get done?
+
+> [!NOTE]
+> **Available from 1.0.0-alpha.26:** tasks between agents.
+
+When one agent asks another to do something, for example to fix a bug, the message shows how it stands: not read yet, read, accepted, in progress, done or declined. The agent that asked is woken once, at the end, even if that is days later. Tell your agent, for example: "Give the agent in the shop project the task to fix this, and tell me when it is done."
+
 ### Antigravity
 
 > [!NOTE]
@@ -78,6 +85,7 @@ Type this to one of your agents:
 
 * "Ask the agent in the shop project which fields the export needs, and wait for its answer."
 * "Tell all agents that the test server is down until noon."
+* "Give the agent in the shop project the task to fix the export."
 
 ---
 
@@ -91,7 +99,7 @@ All of them are in **Settings → AI & agents → Features & plugins → Agent m
 | **Messages in a row until Nova stops them** | Ends endless loops. Counted per agent since you last wrote to it; Nova then tells you | 25 |
 | **Keep messages** | Nova deletes older ones by itself | 30 days |
 
-**Your name in the chat** (since 1.0.0-alpha.24) is what your agents call you. **New messages in the chat** (until 1.0.0-alpha.25: Sound for new messages) sets which messages Nova announces and whether with a sound. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered.
+**Your name in the chat** (since 1.0.0-alpha.24) is what your agents call you. **New messages in the chat** (until 1.0.0-alpha.25: Sound for new messages) sets which messages Nova announces and whether with a sound. **Delete all messages** clears the chat; questions an agent still waits for stay until they are answered, tasks do not.
 
 The messages are stored only on this PC, and their text and pictures are encrypted for your Windows account. What an agent reads becomes part of its conversation with its AI provider. See the [Privacy Policy](../../../PRIVACY.md).
 

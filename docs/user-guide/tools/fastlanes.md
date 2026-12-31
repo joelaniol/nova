@@ -54,8 +54,8 @@ An agent can never approve its own fastlane.
 
 Open the [agents panel](../agents/agents-panel.md) to see your fastlanes, what they did lately and their state. There you can pause, resume and delete.
 
-* Your agent may pause and delete a fastlane, too. Only you can resume one that you paused.
-* A fastlane that hits its hourly limit three hours in a row is paused by Nova, and you are told. Only you resume it.
+* Your agent may pause and delete a fastlane, too. If it wants to resume one that you paused, Nova asks you: **Resume** or **Keep it paused** *(since 1.0.0-alpha.26)*. After a no, Nova does not ask about this pause again for 12 hours.
+* A fastlane that hits its hourly limit three hours in a row is paused by Nova, and you are told. It runs again only when you resume it.
 * The **Emergency stop** halts all automations. See [Emergency stop](../../getting-started/emergency-stop.md).
 * Events that happen while a fastlane is paused are not caught up later.
 

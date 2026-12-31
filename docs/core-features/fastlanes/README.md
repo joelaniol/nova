@@ -48,7 +48,7 @@ Unanswered proposals expire after a week. Both questions can be switched off in 
 
 ## 3. Control and Safety
 
-* **Pause and delete:** agents may pause and delete fastlanes. Only the user resumes what the user paused.
+* **Pause and delete:** agents may pause and delete fastlanes. What the user paused runs again only when the user says so; an agent can ask for it.
 * **Overload protection:** a fastlane that reaches its hourly limit in each of three hours in a row is paused by Nova and reported to the user. Only the user resumes it.
 * **Emergency stop:** while it is active, no fastlane runs, and what falls due in that time is not caught up afterwards. See [Emergency stop](../../getting-started/emergency-stop.md).
 * **Changes:** a changed fastlane is a new revision. The approved revision keeps running until the user answers.

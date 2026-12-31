@@ -12,7 +12,12 @@
 > [!NOTE]
 > **Available since 1.0.0-alpha.21.**
 
-Pausing is always allowed and needs no approval; events while paused are not caught up later. Resuming works only for a fastlane an agent paused: one the user paused answers `paused_by_user` and stays paused until the user resumes it. One Nova paused answers `paused_for_overload` (its hourly limit reached three hours in a row) or `paused_for_refusal` (its recipe made a call that was refused); only the user resumes those too. A fastlane without an approved revision answers `not_approved`.
+Pausing is always allowed and needs no approval; events while paused are not caught up later. Resuming works at once for a fastlane an agent paused. A fastlane without an approved revision answers `not_approved`.
+
+> [!NOTE]
+> The question to the user is available since 1.0.0-alpha.26. Before, only the user could resume such a fastlane, in Nova.
+
+For a fastlane the user or Nova paused, `state: "active"` asks the user, and `_meta.intent` is shown as your reason. The click resumes it at once. While the question is open the call answers `approval_pending`, and its waiter ends with the answer. If the user keeps it paused, the answer is `paused_by_user`, `paused_for_overload` (its hourly limit reached three hours in a row) or `paused_for_refusal` (its recipe made a call that was refused), and `askAgainAfterUtc` says until when Nova does not ask again.
 
 > [!NOTE]
 > `user_answers` and `agent_answers` are available since 1.0.0-alpha.23.
