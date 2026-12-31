@@ -58,7 +58,7 @@ While the plan behind an agent is used up, every turn of it fails at once. Nova 
 
 ### Earlier messages
 
-`action: "history"` returns what the agent wrote and read before, newest page first and each page in order. It can be filtered by agent (`with`, `"user"` is the user), by time (`since`, `until`) and by words (`query`). An agent finds only its own messages here. All times are on the user's clock and carry its offset, and every answer carries the current time in `now`.
+`action: "history"` returns what the agent wrote and read before, newest page first and each page in order. It can be filtered by agent (`with`, `"user"` is the user), by time (`since`, `until`) and by words (`query`). With `messageId` it returns only how that one message stands: who has read it, when, and whether it was answered. An agent finds only its own messages here. All times are on the user's clock and carry its offset, and every answer carries the current time in `now`.
 
 ### No endless loops
 
@@ -84,9 +84,9 @@ Below a message to several agents the chat counts who has read it. **Who?** open
 | `to` | `array` of `string` | No | — | 1–20 items | For send: whom it is for - what action='agents' gives as 'to', a project folder name, or a session id; \["all"\] for every open agent. A name that fits several sends nothing and returns the candidates. |
 | `text` | `string` | No | — | ≤ 8000 characters | For send and answer: the message. Say what the other agent needs to know to act on it, it does not see your conversation. Longer material: put it in a file and name its path. |
 | `images` | `array` of `string` | No | — | ≤ 4 items | **Upcoming release, not published yet.** For send and answer: pictures that go along - the nova://screenshot/ address or filePath of your own screenshot, a file in Nova's Exports folder, or any other picture by its absolute path (needs the user's setting 'Allow local files'). Nova keeps a copy with the message, so the file may go. The longest side is 2000 px; a larger picture is made smaller, so cut out what matters. |
-| `needsAnswer` | `boolean` | No | — | — | For send: true when you cannot go on without an answer: it wakes the agent and you get one result. false or left out: for information, nobody is woken. A text that asks something needs it said. |
-| `userAsked` | `boolean` | No | `false` | — | For send: true only when the user just told you to write this. It then also reaches agents that rest for long or are there only for the user. Nova checks that the user wrote to you in the last half hour. |
-| `messageId` | `integer` | No | — | ≥ 1 | For answer: the id of the question or of the user's message, from action='read'. For image: the message the picture belongs to. |
+| `needsAnswer` | `boolean` | No | — | — | For send: true when you cannot go on without an answer: it wakes the agent and you get one result. false or left out: for information, nobody is woken (but see userAsked). A text that asks something needs it said. |
+| `userAsked` | `boolean` | No | `false` | — | For send: true only when the user just told you to write this. It then also reaches agents that rest for long or are there only for the user, and wakes them without needsAnswer too: so for something urgent. Nova checks that the user wrote to you in the last half hour. |
+| `messageId` | `integer` | No | — | ≥ 1 | For answer: the id of the question or of the user's message, from action='read'. For image: the message the picture belongs to. For history: only how this message stands. |
 | `number` | `integer` | No | `1` | 1–4 | **Upcoming release, not published yet.** For image: which picture of the message, as its 'images' counts them. |
 | `with` | `array` of `string` | No | — | 1–20 items | For history: only what you and these wrote to each other, named as in 'to'; "user" is the user. |
 | `since` | `string` | No | — | — | For history: sent then or later. ISO 8601 (on the user's clock unless it names an offset), or back from now like '30m', '6h', '7d'. |

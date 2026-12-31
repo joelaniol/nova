@@ -42,13 +42,13 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `region.height` | `number` | Yes | — | — | — |
 | `region.unit` | `string` | No | `"mm"` | `mm`, `fraction` | — |
 | `trimBorders` | `boolean` | No | `false` | — | Leave out the blank borders of each page, so that what is on it can come out larger. |
-| `color` | `boolean` | No | — | — | true: in colour, false: in shades of grey. Default: what is set for the printer in Windows. |
+| `color` | `boolean` | No | — | — | true: in colour, false: in shades of grey, also on a colour printer. Default: what is set for the printer in Windows. A printer that has only black prints grey in any case; a warning says so when something on the page is coloured. |
 | `duplex` | `string` | No | — | `none`, `long_edge`, `short_edge` | Both sides of the paper: long\_edge (turned like a book), short\_edge (like a calendar), or none. Default: what is set for the printer in Windows. |
 | `background` | `boolean` | No | `false` | — | Web pages only: also print background colours and images, which a browser's print dialog leaves out as well. |
 | `maxSheets` | `integer` | No | — | ≥ 1 | Do not print when the whole job needs more sheets than this (too\_many\_sheets). Take 1 for a label: a line too much would otherwise use a second one. |
 | `expectCodes` | `integer` | No | — | 1–100 | Do not print unless Nova finds at least this many barcodes and QR codes on the pages together that a scanner can read (codes\_missing); the same code twice counts once. Take the number of codes for a shipping label or a stamp: a code that is missing, blurred or too small would otherwise only be noticed at the counter. |
 | `previewMaxSide` | `integer` | No | `1200` | 200–2400 | The longer side of the preview picture in pixels. Smaller costs fewer tokens; codes and small print are judged from the usual size. |
-| `printAnyway` | `array` of `string` | No | — | ≤ 5 items | Print in spite of these reason codes. Only after the preview shows that the sheet is right, or when the user wants it so. |
+| `printAnyway` | `array` of `string` | No | — | ≤ 6 items | Print in spite of these reason codes. Only after the preview shows that the sheet is right, or when the user wants it so. |
 | `template` | `string` | No | — | ≤ 60 characters | The name of a print template from nova.printers\_list: its printer, paper, size and part of the page are taken. Any argument given here goes before the template's. |
 | `saveTemplate` | `string` | No | — | ≤ 60 characters | Only with preview=true: save the settings of this preview (printer, paper, scaling, region, ...) under this name, for example 'DHL label 62x100'. An own template of that name is replaced, one of the user's is not. The document itself is not saved. |
 
@@ -112,6 +112,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 | `codes_missing` | Fewer codes that can be scanned than `expectCodes`. | No, change `expectCodes` |
 | `same_again` | The same job was printed within the last 30 minutes or is still waiting. | Yes |
 | `not_responding` | The printer does not answer, although Windows may show it as ready. | Yes, but the job may come out much later |
+| `paper_mismatch` | The printer says that another paper or roll is loaded. The message names it. | Yes, when the printer is wrong |
 
 ---
 
@@ -120,7 +121,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 1. **Preview the first label.** After that the same settings give the same result.
 2. **Never repeat a job by yourself.** `sent` and `waiting` both mean that the printer has the job or will get it.
 3. **Label on an A4 page:** cut it out with `region`, or drop the white borders with `trimBorders`.
-4. **Ask which roll is loaded** when the size matters. Nova cannot see it.
+4. **Print on what is loaded.** `loadedPaper` is what the printer itself reports; many network printers and label printers do. When it is `null`, ask the user which roll is in.
 5. **Take `maxSheets=1` for a label.** One line too much would otherwise use a second one.
 6. **Look at `codes`.** `moduleMm` is the size of one square or of the thinnest bar on paper, and Nova warns when a scanner or a phone will hardly read it. An empty list means that Nova found no code it can read; `unreadCode` then shows a square that looks like one, and `codesNotCheckedOn` names the pages where Nova did not look.
 7. **Say how many codes belong on the label** with `expectCodes`. A code that is missing, blurred or too small stops the job before a label is used.

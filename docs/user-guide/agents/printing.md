@@ -47,7 +47,7 @@ Save this as the print template "Parcel label".
 
 Next time one sentence is enough: *Print this with the template "Parcel label".* The template holds the printer, the paper and the size, not the document. It does not release a printer: Nova still asks you as set.
 
-Agents also write down what they find out about a printer, for example which roll is loaded or why it stopped. Every agent reads these notes the next time.
+Agents also write down what they find out about a printer, for example why it stopped or which roll it takes. Every agent reads these notes the next time.
 
 You find both in [Nova's explorer](../tools/explorer.md) under **Printing**, sorted by printer. There you can write notes yourself, change or delete them, and rename or delete templates. What you wrote or changed, no agent can change.
 
@@ -111,7 +111,9 @@ Windows may now list the printer twice, for example with *(Copy 1)* behind its n
 
 If a printer reports an error Nova does not know, your agent gets the exact message and can look up what it means.
 
-Nova can see that the printer has taken a job. It cannot see the paper: check the first label yourself, and which roll is loaded.
+Nova can see that the printer has taken a job. It cannot see the paper, so check the first label yourself.
+
+Many network printers and label printers report which paper or roll is loaded. If it does not match the job, Nova stops before printing and tells your agent the right size. If your printer does not report it, your agent has to ask you.
 
 ---
 

@@ -12,7 +12,7 @@
 > [!NOTE]
 > **Available from 1.0.0-alpha.26.**
 
-`nova.printers_list` names every printer set up in Windows, of any maker. With `printer` it returns the details of one: its papers and labels with their sizes, resolution, colour, printing on both sides, and its queue.
+`nova.printers_list` names every printer set up in Windows, of any maker. With `printer` it returns the details of one: its papers and labels with their sizes, the paper or roll that is loaded if the printer reports it (`loadedPaper`), resolution, colour, printing on both sides, and its queue.
 
 `connection.state` comes from the printer itself, because Windows sometimes shows a printer as ready although its USB socket hangs:
 
@@ -82,7 +82,7 @@ Tool category: `safe` (lowest risk class in Nova's agent permission settings).
 
 1. **Entries with `usable: false` do not print on paper.** `note` says what they do instead.
 2. **`access` tells whether the user is asked:** `ask`, `allow`, `allow_session` or `deny`.
-3. **Nova cannot see which paper or roll is loaded.** Ask the user when it matters.
+3. **`loadedPaper` is `null` when the printer does not say what is loaded.** Ask the user when it matters. `paperSetInWindows` is only the setting.
 
 ---
 
