@@ -21,6 +21,17 @@ Print the label from this tab on my label printer. Show me a preview first.
 
 The preview is a picture of the sheet as it will come out. It uses no paper.
 
+More examples:
+
+```text
+Print the labels for all open orders in one go.
+Print the four labels on this page one by one.
+The label comes out upside down. Turn it around.
+Print three empty labels.
+```
+
+Several files become one job: you see one question, not one per label.
+
 ---
 
 ## 3. Who decides
@@ -60,7 +71,7 @@ Nova prints nothing and tells your agent why when:
 * the page would come out much smaller than it is
 * something lies at the edge, where the printer does not reach
 * a barcode could no longer be read
-* the page is empty
+* a page is empty, unless you asked for empty labels
 * the same job was printed a moment ago
 * it would need more sheets than your agent expected
 * the printer does not answer

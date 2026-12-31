@@ -20,6 +20,15 @@ Windows 10 / 11 · Works with Claude Code, Codex and other MCP clients · [480+ 
 
 ---
 
+<div align="center">
+
+<a href="assets/clips/agents-at-work-en.mp4"><img src="assets/clips/agents-at-work-en.webp" width="340" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
+
+**Your company runs. Even when you’re not there.**  
+Where Nova is heading, in 20 seconds: [watch it with music](assets/clips/agents-at-work-en.mp4) · [auf Deutsch](assets/clips/agents-at-work-de.mp4)
+
+</div>
+
 ## 🌟 What is Nova AI Workspace?
 
 Nova AI Workspace gives your AI agent a real browser workspace on Windows, with tabs you can see and use yourself. Connect Claude Code, Codex or another MCP client. Let it browse, inspect pages and complete tasks in Nova while you watch, take over individual tabs or stop it. Nova also keeps browser sessions separate, gives agents tools to check results and stores website procedures that are checked again when a page changes.
@@ -83,17 +92,17 @@ Persistent website learning needs the local HTTP setup in the demo guide; the fu
 
 Clicking a button is only part of an agent's job. Nova also gives agents tools to check whether the intended result happened, keeps useful website procedures between sessions and checks them again when a page changes. The components below explain how.
 
-| Cognitive Function | What Nova Contributes | Architecture Guide | Video Demo |
-| :--- | :--- | :--- | :---: |
-| **Agent-Native Interface** | Built with agents: familiar action names and scoped aliases connect learned expectations to Nova's canonical tools | [Agent-Native Affordances](docs/core-features/agent-native-affordances/README.md) | — |
-| **Evidence-Based Research** | Supplies claim tests, source requirements and tools to capture and compare visible evidence | [Evidence Verification Mode (EVM) & Visual Evidence](docs/research/evidence-verification-mode-evm/README.md) | — |
-| **Procedural Memory** | Remembers website interaction recipes, state, health, and visual drift | [Phenomenological Knowledge Store (PKS)](docs/core-features/learning/phenomenological-knowledge-store-pks/README.md) | [Watch](https://www.youtube.com/watch?v=7NwRGC3l-r8) |
-| **Operational Awareness** | Login state, plan and active model of a site, preserved as reported observations | [Operational Knowledge (OK) & Real-Time Environment State](docs/core-features/learning/operational-knowledge-ok/README.md) | [Watch](https://www.youtube.com/watch?v=LgShkPaSW7I) |
-| **Episodic Task Memory** | Preserves recurring tasks, work units, progress, and learned guidance | [Episodic Task Memory (ETM)](docs/core-features/learning/episodic-task-memory-etm/README.md) | [Watch](https://www.youtube.com/watch?v=9qXrleOhPAw) |
-| **User Context** | Opt-in domain notes and preferences preserved across sessions | [Browser Memory](docs/core-features/learning/browser-memory/README.md) | — |
-| **Executive Control** | Goal Register and safety/reflection gates keep intent and steps visible | [Agent Awareness Gates (AAG)](docs/core-features/agent-awareness-gates-aag/README.md) | [Watch](https://www.youtube.com/watch?v=xhicSiFxPdY) |
-| **Closed-Loop Verification** | Expected state → action → verified outcome; evidence-based claims | [Closed-Loop System (CLS)](docs/core-features/closed-loop-system-cls/README.md) | [Watch](https://www.youtube.com/watch?v=aKNp_74B8DE) |
-| **Adaptive Learning** | Candidate promotion pipeline that validates and re-checks on site drift | [Agent Learning Pipeline (ALP)](docs/core-features/learning/agent-learning-pipeline-alp/README.md) | [Watch](https://www.youtube.com/watch?v=6iM3TbOL9o0) |
+| Cognitive Function | What Nova Contributes | Architecture Guide |
+| :--- | :--- | :--- |
+| **Agent-Native Interface** | Built with agents: familiar action names and scoped aliases connect learned expectations to Nova's canonical tools | [Agent-Native Affordances](docs/core-features/agent-native-affordances/README.md) |
+| **Evidence-Based Research** | Supplies claim tests, source requirements and tools to capture and compare visible evidence | [Evidence Verification Mode (EVM) & Visual Evidence](docs/research/evidence-verification-mode-evm/README.md) |
+| **Procedural Memory** | Remembers website interaction recipes, state, health, and visual drift | [Phenomenological Knowledge Store (PKS)](docs/core-features/learning/phenomenological-knowledge-store-pks/README.md) |
+| **Operational Awareness** | Login state, plan and active model of a site, preserved as reported observations | [Operational Knowledge (OK) & Real-Time Environment State](docs/core-features/learning/operational-knowledge-ok/README.md) |
+| **Episodic Task Memory** | Preserves recurring tasks, work units, progress, and learned guidance | [Episodic Task Memory (ETM)](docs/core-features/learning/episodic-task-memory-etm/README.md) |
+| **User Context** | Opt-in domain notes and preferences preserved across sessions | [Browser Memory](docs/core-features/learning/browser-memory/README.md) |
+| **Executive Control** | Goal Register and safety/reflection gates keep intent and steps visible | [Agent Awareness Gates (AAG)](docs/core-features/agent-awareness-gates-aag/README.md) |
+| **Closed-Loop Verification** | Expected state → action → verified outcome; evidence-based claims | [Closed-Loop System (CLS)](docs/core-features/closed-loop-system-cls/README.md) |
+| **Adaptive Learning** | Candidate promotion pipeline that validates and re-checks on site drift | [Agent Learning Pipeline (ALP)](docs/core-features/learning/agent-learning-pipeline-alp/README.md) |
 
 ---
 
@@ -159,6 +168,15 @@ Explore the comprehensive documentation for operators, developers, and AI agents
 
 <a name="nova-ai-workspace-deutsch"></a>
 ## 🇩🇪 Nova AI Workspace (Deutsch)
+
+<div align="center">
+
+<a href="assets/clips/agents-at-work-de.mp4"><img src="assets/clips/agents-at-work-de.webp" width="340" alt="Animierte Zeichnung: ein Bürohaus bei Nacht. Hinter den Fenstern arbeiten KI-Agenten in Kundenservice, Buchhaltung, Verkauf, Einkauf und Technik. Die Chefin geht zu ihrer Familie, und das Licht brennt weiter."></a>
+
+**Deine Firma läuft. Auch wenn du nicht da bist.**  
+Wohin die Reise mit Nova geht, in 20 Sekunden: [mit Musik ansehen](assets/clips/agents-at-work-de.mp4)
+
+</div>
 
 **Dein KI-Agent kann einen Browser bedienen. Deshalb musst du die Kontrolle nicht abgeben.**  
 Sieh deinem Agenten in echten, angemeldeten Browser-Tabs bei der Arbeit zu. Übernimm, wenn nötig. Halte Konten getrennt und lass Nova sich nützliche Abläufe auf Websites merken.

@@ -12,7 +12,7 @@
 > [!NOTE]
 > **Available from 1.0.0-alpha.26.**
 
-`nova.print` prints a web page, the PDF a tab shows, a PDF file or an image on any printer set up in Windows, from an office printer to a label printer. Say what with exactly one of `targetId` and `path`, and where with `printer`. Windows' default printer is never taken by itself when there are several.
+`nova.print` prints a web page, the PDF a tab shows, a PDF file or an image on any printer set up in Windows, from an office printer to a label printer. Say what with exactly one of `targetId`, `path`, `items` and `blankSheets`, and where with `printer`. Windows' default printer is never taken by itself when there are several.
 
 Everything keeps its real size as long as what is on the page fits on the paper. A label alone on an A4 page therefore comes out on a small label as large as it is. `preview=true` returns the sheet as a picture and uses no paper.
 
@@ -27,9 +27,11 @@ The user decides per printer: this job, this session, always, or never. A releas
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `targetId` | `string` | No | — | — | The tab to print, from nova.tabs. There is no default: without it Nova needs 'path'. A web page is laid out for the paper with 10 mm of white around it (less on a label); a page that sets its own size (CSS @page) keeps it. A tab that shows a PDF prints the PDF itself. |
 | `path` | `string` | No | — | — | Absolute path of a PDF or an image (PNG, JPEG, WebP, BMP, GIF, TIFF). Files Nova downloaded or wrote are readable directly; any other place needs the user's 'Allow local files' setting. A text file, an SVG or a local HTML page: open it in a tab (file:///...) and print that. Word or Excel: save it as a PDF first. |
+| `items` | `array` of `object` | No | — | 1–20 items | Several files as one job, in this order: one preview, one question to the user, one entry in the printer's queue. When something speaks against one of them, nothing is printed, and the message names the item. The same file may come more than once. pages, region, regions and rotate of the call hold for every item that does not say its own; everything else holds for the whole job. |
+| `blankSheets` | `integer` | No | — | 1–50 | So many empty labels or sheets instead of a document, for example to cover something. |
 | `printer` | `string` | No | — | ≤ 256 characters | The printer's name from nova.printers\_list, or a part of it that only one printer has. May be left out only when there is just one: Windows' default printer is never taken by itself. |
 | `preview` | `boolean` | No | `false` | — | Return a picture of the first sheets, exactly as they would come out, and print nothing. No question to the user. |
-| `pages` | `string` | No | — | ≤ 500 characters | Pages to print, in this order: '1', '2-4,7', or backwards '7-1'. Default: all. |
+| `pages` | `string` | No | — | ≤ 500 characters | Pages to print, in this order: '1', '2-4,7', or backwards '7-1'. A page named twice comes out twice. Default: all. |
 | `copies` | `integer` | No | `1` | 1–100 | — |
 | `paper` | `string` | No | — | ≤ 128 characters | A paper name from nova.printers\_list(printer=...), A3 to A7, Letter, Legal, or a size like '100x150 mm' or '4x6 in' (on a roll also any other length). Default: the paper set for the printer in Windows. |
 | `orientation` | `string` | No | `"auto"` | `auto`, `portrait`, `landscape` | How the sheet is read. auto turns a page only when it comes out larger that way. |
@@ -41,6 +43,8 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `region.width` | `number` | Yes | — | — | — |
 | `region.height` | `number` | Yes | — | — | — |
 | `region.unit` | `string` | No | `"mm"` | `mm`, `fraction` | — |
+| `regions` | `array` of `object` | No | — | 1–20 items | Instead of region: several parts of every page, each on a sheet of its own, in this order - for example the four labels on one A4 page. |
+| `rotate` | `integer` | No | `0` | `0`, `90`, `180`, `270` | Turn what is printed by so many degrees clockwise, compared with the preview without it. 180: the other end comes out first, for a label that would stick upside down. 90 and 270 lay it across the sheet, where it may have less room. |
 | `trimBorders` | `boolean` | No | `false` | — | Leave out the blank borders of each page, so that what is on it can come out larger. |
 | `color` | `boolean` | No | — | — | true: in colour, false: in shades of grey, also on a colour printer. Default: what is set for the printer in Windows. A printer that has only black prints grey in any case; a warning says so when something on the page is coloured. |
 | `duplex` | `string` | No | — | `none`, `long_edge`, `short_edge` | Both sides of the paper: long\_edge (turned like a book), short\_edge (like a calendar), or none. Default: what is set for the printer in Windows. |
@@ -71,6 +75,26 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
   }
 }
 ```
+
+### Several Labels in One Job
+
+`items` prints up to 20 files as one job, with one preview and one question to the user. Only `path` is needed; `pages`, `region`, `regions` and `rotate` of the call hold for every item that does not name its own.
+
+```json
+{
+  "name": "nova_print",
+  "arguments": {
+    "items": [
+      { "path": "C:\\Users\\you\\Downloads\\order-1.pdf" },
+      { "path": "C:\\Users\\you\\Downloads\\order-2.pdf", "pages": "1", "rotate": 180 }
+    ],
+    "printer": "Label printer",
+    "maxSheets": 2
+  }
+}
+```
+
+If something speaks against one item, nothing is printed, and the message names the item. The answer sums up every file in `items`, and `pages[].item` says which file a page came from.
 
 ### JSON-RPC Response
 
@@ -107,7 +131,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 | `too_small` | The page would come out smaller than `minScale` allows. | No, lower `minScale` |
 | `cut_off` | Something lies where the printer does not reach. | Yes |
 | `unreadable_code` | A barcode or QR code could no longer be read. | Yes |
-| `blank` | There is nothing on the page. | Yes |
+| `blank` | There is nothing on the page, or on one of several items or regions. | Yes |
 | `too_many_sheets` | The job needs more sheets than `maxSheets`. | No, raise `maxSheets` |
 | `codes_missing` | Fewer codes that can be scanned than `expectCodes`. | No, change `expectCodes` |
 | `same_again` | The same job was printed within the last 30 minutes or is still waiting. | Yes |
@@ -120,11 +144,13 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 
 1. **Preview the first label.** After that the same settings give the same result.
 2. **Never repeat a job by yourself.** `sent` and `waiting` both mean that the printer has the job or will get it.
-3. **Label on an A4 page:** cut it out with `region`, or drop the white borders with `trimBorders`.
+3. **Label on an A4 page:** cut it out with `region`, or drop the white borders with `trimBorders`. Several labels on one page: list them in `regions`, and each comes out on a label of its own.
 4. **Print on what is loaded.** `loadedPaper` is what the printer itself reports; many network printers and label printers do. When it is `null`, ask the user which roll is in.
 5. **Take `maxSheets=1` for a label.** One line too much would otherwise use a second one.
 6. **Look at `codes`.** `moduleMm` is the size of one square or of the thinnest bar on paper, and Nova warns when a scanner or a phone will hardly read it. An empty list means that Nova found no code it can read; `unreadCode` then shows a square that looks like one, and `codesNotCheckedOn` names the pages where Nova did not look.
 7. **Say how many codes belong on the label** with `expectCodes`. A code that is missing, blurred or too small stops the job before a label is used.
+8. **Turn a label with `rotate=180`** when the wrong end comes out first. 90 and 270 lay it across the label, where it often has less room.
+9. **Take `blankSheets` for empty labels.** It needs no file and no `printAnyway`.
 
 ---
 
