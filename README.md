@@ -14,11 +14,19 @@ Where Nova is heading, in 20 seconds. [Watch it with music](https://github.com/j
 
 </div>
 
+<br>
+
 ## What is Nova?
+
+<br>
 
 Nova is a Windows program in which AI agents work for you. You tell each agent once what it is responsible for. From then on Nova keeps an eye on what comes in and wakes the right one. The agent does the work, and you can watch or take over at any time.
 
+<br>
+
 ## What your agents do
+
+<br>
 
 <a href="https://nova-cognitive.com/en/customer-service"><img align="left" src="assets/agents/support.webp" width="138" alt="Animation: the agent hears a voice message and answers it"></a>
 
@@ -70,6 +78,8 @@ Nova is a Windows program in which AI agents work for you. You tell each agent o
 
 ## What makes Nova special: it has a brain
 
+<br>
+
 Nova doesn’t just hand out the work, it thinks along. Every one of your agents benefits, whether it’s Claude, Codex or Antigravity.
 
 <p align="center">
@@ -82,13 +92,21 @@ Nova doesn’t just hand out the work, it thinks along. Every one of your agents
 
 The memory is on your PC, not in a cloud. [How Nova learns](docs/core-features/learning/README.md)
 
+<br>
+
 ## Why Nova
+
+<br>
 
 - **You have the last word.** You set how much an agent may spend. It asks when it needs a decision, and one click stops them all.
 - **One team.** Claude, Codex and Antigravity work side by side and ask each other.
 - **Your data stays with you.** Logins, cookies and history are on your PC. What an agent reads goes to the provider of your AI. [Privacy](PRIVACY.md)
 
+<br>
+
 ## Get started
+
+<br>
 
 1. **[Download Nova](https://github.com/joelaniol/nova-ai-workspace/releases)** and install it. Under **Assets**, take the file `NovaAIWorkspace-x64-Setup-…exe`. No key, no sign-up.
 2. **Connect your AI program.** Nova finds Claude Code, Claude Desktop, Codex and Antigravity on your PC. Click **Connect** and restart the AI program.
@@ -98,7 +116,11 @@ You need Windows 10 or 11 and an AI program, which has its own prices. Nova itse
 
 <sub>Windows may warn about the setup, because Nova is still new. [How to check the file](docs/getting-started/installation.md#2-download-and-install). Nova may not be downloaded or used to the extent EU or German sanctions law prohibits it. Nova is not offered to the government of Russia, to companies and organizations established in Russia, or for Crimea, Sevastopol and the Russian-occupied territories of Ukraine.</sub>
 
+<br>
+
 ## Where Nova stands today
+
+<br>
 
 Nova is a public alpha. Much of it runs every day, some things still change or crash, so start small and keep backups. [What to expect](ALPHA.md) · [Risks](DISCLAIMER.md)
 
@@ -106,8 +128,12 @@ Right now it still takes some technical interest. The next big step on the way t
 
 **Would you like to invest or work with us?** Joel Aniol, who develops Nova, looks forward to your message on [LinkedIn](https://www.linkedin.com/in/joelaniol/).
 
+<br>
+
 <a name="ethics--my-promise"></a>
 ## Read more
+
+<br>
 
 - **Use Nova:** [Documentation](docs/README.md) · [Changelog](docs/changelog/README.md) · [Help](docs/troubleshooting/README.md)
 - **For developers:** [How Nova works inside](docs/how-nova-works.md) · [All tools](docs/mcp-reference/tool-catalog.md) · [Interactive demo](demos/README.md)
