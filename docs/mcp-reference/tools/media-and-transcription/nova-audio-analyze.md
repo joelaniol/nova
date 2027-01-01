@@ -28,7 +28,7 @@ It measures only. It does not listen, judge or change the file, and nothing leav
 | `compareWith` | `array` of `string` | No | — | 1–3 items | Absolute paths of 1 to 3 reference recordings; the file is compared with their mean. An earlier version of the same song works too. |
 | `showTimeline` | `boolean` | No | `false` | — | Adds a picture of the sound over time, for a video with what it shows at the same moment, and the figures in sync. About 10 seconds more for a minute of video. |
 | `marks` | `array` of `object` | No | — | 1–200 items | Moments a sound should land on (a cut, a message, an impact); drawn across the picture and compared with the onsets. Implies showTimeline. At least four are needed for sync.soundAfterMarksMs. |
-| `musicMap` | `boolean` | No | `false` | — | Adds how a piece of music is built: tempo, bars, quiet and full parts, stops, last hit, end. About 1 second more for a song. |
+| `musicMap` | `boolean` | No | `false` | — | Adds how a piece of music is built: tempo, bars, quiet and full parts, stops, last hit, end, key, and where to listen first for a possibly wrong note. About 1 second more for a song. |
 | `fromMs` | `integer` | No | — | ≥ 0 | The picture starts here, to look closely: 5 seconds show single frames. Implies showTimeline; the figures always cover the whole file. |
 | `toMs` | `integer` | No | — | ≥ 1 | The picture ends here; default the end of the file. |
 
