@@ -19,6 +19,8 @@ Not every dialog offers all of these:
 | **Deny** | No |
 | **Later** | Hides the dialog. The question stays open and the agent keeps waiting |
 
+If Nova is set to ask every time about a kind of action, the dialog leaves out **For this session**, because Nova would ask again anyway. You change that in **Settings → AI & agents → Access & rules → Access permissions**.
+
 ---
 
 ## 2. Tell the agent why
