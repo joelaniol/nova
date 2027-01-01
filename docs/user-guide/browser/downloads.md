@@ -94,6 +94,7 @@ Every transfer card indicates its current lifecycle phase:
 Whenever a Nova tool writes a file for you, it appears here, wherever the file lies: PDFs, labels, spreadsheets, charts, images, clips, screen recordings, transcripts, extracted archives and your own page screenshots. An agent can also list a file it made with its own script.
 
 * **At a glance:** a small preview of pictures and clips, the length of a clip, who made it, when, how large it is, and when an agent last printed it.
+* **While it is being made:** the file stands on top under *Running now*. When an agent films a page as a clip, its row shows how far it is and about how long it still takes.
 * **A click opens the file.** The folder button beside it shows it in Windows Explorer. Programs and scripts are never started from here, only shown in their folder.
 * **The `...` menu:** Open, Show in folder, Print (PDFs and pictures), Save a copy as, Copy path, Remove from the list, Delete file. **Delete file** asks first and moves the file to the recycle bin; **Remove from the list** leaves the file where it is.
 * **A notice when it is ready:** when an agent finishes a file while the panel is closed, a notice offers **Open** and **Show in folder**. Several files in a row become one notice.
