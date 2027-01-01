@@ -125,7 +125,7 @@ A paused download never finishes on its own. Waiting for a paused download would
 If a website attempts to download multiple files automatically and the browser blocks them due to permissions:
 * The blocked downloads never become active downloads.
 * `nova.downloads_wait` queries `BlockedAutomaticDownloads`. If no downloads registered but a refusal was logged, it halts immediately.
-* Returns `status: "blocked"`, `reasonCode: "download_wait.automatic_downloads_blocked"`, and includes an actionable `blockedHint` explaining how to grant permissions via `nova.media_permission_set`.
+* Returns `status: "blocked"`, `reasonCode: "automatic_downloads_blocked"`, and includes an actionable `blockedHint` explaining how to grant permissions via `nova.media_permission_set`.
 
 ---
 

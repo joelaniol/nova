@@ -88,7 +88,7 @@ sequenceDiagram
     
     Agent->>Nova: nova.downloads_wait(sinceMs=10000)
     Nova->>Gate: Query active drops
-    Nova-->>Agent: status: "blocked", reasonCode: "download_wait.automatic_downloads_blocked", blockedHint: "Grant via nova.media_permission_set"
+    Nova-->>Agent: status: "blocked", reasonCode: "automatic_downloads_blocked", blockedHint: "Grant via nova.media_permission_set"
     
     Agent->>Nova: nova.media_permission_set(origin="https://erp.corp", automaticDownloads="allow_once")
     Nova-->>Agent: Permission updated!
@@ -106,7 +106,7 @@ When Chromium refuses an automatic download, Nova captures the event in an inter
 {
   "ok": false,
   "status": "blocked",
-  "reasonCode": "download_wait.automatic_downloads_blocked",
+  "reasonCode": "automatic_downloads_blocked",
   "blockedHint": "At least 1 automatic download(s) from https://erp.corp were refused and never started because multiple automatic downloads are blocked. Grant permission via nova.media_permission_set(origin='https://erp.corp', automaticDownloads='allow_once')."
 }
 ```

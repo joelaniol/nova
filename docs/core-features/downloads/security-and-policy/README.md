@@ -103,7 +103,7 @@ In unattended or automated environments, this permission defaults to `Deny`. Con
    {
      "ok": false,
      "status": "blocked",
-     "reasonCode": "download_wait.automatic_downloads_blocked",
+     "reasonCode": "automatic_downloads_blocked",
      "blockedHint": "At least 1 automatic download(s) from https://example.com were refused and never started... Grant permission via nova.media_permission_set."
    }
    ```

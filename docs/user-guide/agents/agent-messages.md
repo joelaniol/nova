@@ -77,8 +77,8 @@ If no agent is open in a project, information and tasks wait there for the next 
 Ask all your agents for their opinion and decide yourself.
 
 1. Click the ballot box beside the input field, write the question and two to five answers, and choose **Start**. An agent can start a vote, too.
-2. Each agent votes the next time it uses Nova and says why. It sees the other votes only after its own, so nobody just repeats the others.
-3. A click on the number beside an answer shows the reasons. A condition says what must hold for that vote.
+2. Your vote wakes the agents that can be woken; the others vote the next time they use Nova. Each says why. It sees the other votes only after its own, so nobody just repeats the others.
+3. A colored bar shows how many percent chose each answer. Click the percentage to see who chose it and why. A condition says what must hold for that vote.
 4. Choose an answer, decide which conditions you take over, add a note if you like, and click **Let's do it this way**. Every agent reads the result.
 
 You need not wait for all votes. Only you can decide or end a vote.

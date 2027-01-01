@@ -81,7 +81,7 @@ flowchart TD
     CheckPaused -- "No" --> ActiveStreaming["Continue Monitoring Active Streams"]
 
     AnyActive -- "No" --> CheckBlocked{"BlockedAutomaticDownloads registry entry?"}
-    CheckBlocked -- "Yes" --> ExitBlocked["EARLY EXIT: status: 'blocked'<br/>reasonCode: 'download_wait.automatic_downloads_blocked'<br/>(Emit actionable permission remediation)"]
+    CheckBlocked -- "Yes" --> ExitBlocked["EARLY EXIT: status: 'blocked'<br/>reasonCode: 'automatic_downloads_blocked'<br/>(Emit actionable permission remediation)"]
     CheckBlocked -- "No" --> CheckTimeout{"stopwatch >= timeoutMs?"}
 ```
 
