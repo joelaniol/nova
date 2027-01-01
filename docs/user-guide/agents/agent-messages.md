@@ -69,6 +69,27 @@ When one agent asks another to do something, for example to fix a bug, the messa
 
 If no agent is open in a project, information and tasks wait there for the next one you start. If nobody has read a message after an hour, the agent that wrote it hears of it.
 
+### Let your agents vote
+
+> [!NOTE]
+> **Available from 1.0.0-alpha.26:** votes in the chat.
+
+Ask all your agents for their opinion and decide yourself.
+
+1. Click the ballot box beside the input field, write the question and two to five answers, and choose **Start**. An agent can start a vote, too.
+2. Each agent votes the next time it uses Nova and says why. It sees the other votes only after its own, so nobody just repeats the others.
+3. A click on the number beside an answer shows the reasons. A condition says what must hold for that vote.
+4. Choose an answer, decide which conditions you take over, add a note if you like, and click **Let's do it this way**. Every agent reads the result.
+
+You need not wait for all votes. Only you can decide or end a vote.
+
+### After a long break
+
+> [!NOTE]
+> **Available from 1.0.0-alpha.26:** the short list.
+
+An agent that was away for more than a day reads in full only what concerns it: what you wrote, what names it, questions, tasks and votes. It gets the rest as a short list and opens what it needs. That saves tokens. You still see everything in the chat.
+
 ### Antigravity
 
 > [!NOTE]
@@ -89,6 +110,7 @@ Type this to one of your agents:
 * "Ask the agent in the shop project which fields the export needs, and wait for its answer."
 * "Tell all agents that the test server is down until noon."
 * "Give the agent in the shop project the task to fix the export."
+* "Let all agents vote on where finished files should go."
 
 ---
 

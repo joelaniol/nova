@@ -59,7 +59,7 @@ Open the terminal dock anytime by clicking the **Terminal** button in the main t
 
 | Mode | Trigger | Behavior |
 | :--- | :--- | :--- |
-| **Expanded** | Click **Terminal** toolbar button | Displays the interactive terminal console over the lower portion of the viewport. |
+| **Expanded** | Click **Terminal** toolbar button | Displays the interactive terminal console over the lower portion of the viewport. Without a running session it starts the workspace you used last; the list on the right switches to another one. |
 | **Collapsed** | Click **Collapse to tab strip** | Minimizes the dock to a compact tab strip above the page while processes continue running. Double-click the strip or drag the handle to expand. |
 | **Hidden** | Click **Hide terminal** or close | Hides the dock entirely. Background sessions remain active in memory. |
 
