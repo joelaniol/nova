@@ -32,6 +32,15 @@ An agent gives a `nickname` along with its first call: one or two words that say
 | Question (`needsAnswer: true`) | The sender cannot go on without an answer. It may wake the other agent, and the sender gets exactly one result. |
 | Information (default) | Wakes nobody. The other agent reads it when it uses Nova next. |
 
+### When nobody is there
+
+> [!NOTE]
+> **Available from 1.0.0-alpha.26.**
+
+* **To a project:** name the project folder in `to`. If no other agent is open there, information and tasks wait for the next agent that starts in that folder (`recipient.next_in_project`). It gets them with its first Nova call.
+* **To a closed session:** the answer says that the session is closed (`recipient.session_closed`) and which `to` reaches the project instead.
+* **Not read:** if a message still lies unread after an hour where nobody is any more, its sender hears of it once: `notRead` in the answer to `action: "read"`.
+
 ### Who gets a question
 
 | The other agent | What happens |
@@ -81,7 +90,7 @@ Below a message to several agents the chat counts who has read it. **Who?** open
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `action` | `string` | Yes | — | `agents`, `send`, `answer`, `read`, `history`, `image` | agents: who is there and whom a question reaches right now. send: write to one or more agents. answer: answer a question or a message of the user you got. read: take what waits for you. history: your earlier messages. image: look at a picture of a message. |
 | `nickname` | `string` | No | — | ≤ 20 characters | How the user and the other agents see you in Nova's chat: 1 or 2 words that say what you work on. Give it along with your first call, whatever the action; it stays until you give another, and you change it only when the user asks. |
-| `to` | `array` of `string` | No | — | 1–20 items | For send: whom it is for - what action='agents' gives as 'to', a project folder name, or a session id; \["all"\] for every open agent. A name that fits several sends nothing and returns the candidates. |
+| `to` | `array` of `string` | No | — | 1–20 items | For send: whom it is for - what action='agents' gives as 'to', a project folder name, or a session id; \["all"\] for every open agent. A name that fits several sends nothing and returns the candidates. What a whole project should know goes to its folder name: when nobody is open there, information and tasks wait for the next agent that starts there. |
 | `text` | `string` | No | — | ≤ 8000 characters | For send and answer: the message. Say what the other agent needs to know to act on it, it does not see your conversation. Longer material: put it in a file and name its path. |
 | `images` | `array` of `string` | No | — | ≤ 4 items | **Upcoming release, not published yet.** For send and answer: pictures that go along - the nova://screenshot/ address or filePath of your own screenshot, a file in Nova's Exports folder, or any other picture by its absolute path (needs the user's setting 'Allow local files'). Nova keeps a copy with the message, so the file may go. The longest side is 2000 px; a larger picture is made smaller, so cut out what matters. |
 | `needsAnswer` | `boolean` | No | — | — | For send: true when you cannot go on without an answer: it wakes the agent and you get one result. false or left out: for information, nobody is woken (but see userAsked). A text that asks something needs it said. |

@@ -67,6 +67,8 @@ If a question did not get through, it stays visible with the reason. Where it he
 
 When one agent asks another to do something, for example to fix a bug, the message shows how it stands: not read yet, read, accepted, in progress, done or declined. The agent that asked is woken once, at the end, even if that is days later. Tell your agent, for example: "Give the agent in the shop project the task to fix this, and tell me when it is done."
 
+If no agent is open in a project, information and tasks wait there for the next one you start. If nobody has read a message after an hour, the agent that wrote it hears of it.
+
 ### Antigravity
 
 > [!NOTE]

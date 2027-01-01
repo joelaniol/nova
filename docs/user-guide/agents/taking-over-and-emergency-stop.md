@@ -41,17 +41,29 @@ When an AI agent interacts with a webpage—such as clicking buttons, selecting 
 If you want to take over manual control of a tab without aborting the agent's entire session:
 1. Look at the tab strip or the window title bar.
 2. Click the **Release agent** button located on the tab's sandbox pill, or open the toolbar activity indicator and click **Release agent**.
-3. **Direct Click Takeover:** Clicking directly into the active viewport prompts: **Take over control?** Clicking **Take over** revokes the agent's lease immediately, even mid-step.
+3. **Direct Click Takeover:** Clicking directly into the active viewport offers **Help briefly** and **Take over**. **Take over** revokes the agent's lease immediately, even mid-step. A click beside the card closes it, and the agent goes on.
 4. The agent's claim ends and any action it had running there is cancelled; its next call in that tab is stopped once with a `tab_taken_over` notice telling it not to continue in that tab without asking.
 5. **Just browse on:** open another page in the tab, for example with a link, the address bar or **Back**, and the tab is yours without a question. A short notice says which agent you took it from. **Give back** hands the tab to the agent again; your page stays open, and the agent is told so.
 
-### 2.3 Cancelling One Action
+### 2.3 Helping an Agent in Its Tab
+
+> **Available since 1.0.0-alpha.26.**
+
+Sometimes an agent needs one thing from you: a check that wants a human, a sign-in, a button only you should press.
+
+1. The agent asks, and its request stands over the page with two buttons. You can also help without being asked: click into a tab an agent is working in.
+2. Choose **Help briefly**. The agent waits, the tab stays its own, and you can do anything in it. A bar above the page shows what it asked for.
+3. Choose **Done, back to ...** in the bar. The agent is told and goes on in the same tab. With **Note** you can write it a sentence first, and with **Keep tab** the tab becomes yours.
+
+Nova never gives the tab back by itself. When a check has gone, the bar says so and the decision stays with you. If you chose **Take over**, you can still return the tab later: right-click it, or its sandbox pill, and choose **Give back to ...** for as long as the agent is there and nobody else works in the tab.
+
+### 2.4 Cancelling One Action
 
 > **Available since 1.0.0-alpha.23.**
 
 To end a single action and let the agent go on with the rest, click the activity display in the address bar and choose **Cancel** beside the running action. The agent is told that you stopped it and what had already happened, so it does not simply repeat it. The action stays in the list as *Cancelled by you*.
 
-### 2.4 Programmatic Release ([`nova.tab_release`](../../mcp-reference/tools/browser-automation/nova-tab-release.md))
+### 2.5 Programmatic Release ([`nova.tab_release`](../../mcp-reference/tools/browser-automation/nova-tab-release.md))
 Agents release claims cleanly when their subtask completes:
 
 ```json

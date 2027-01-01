@@ -49,6 +49,6 @@ To stop a single agent without stopping everything, open the agents panel from t
 
 ## Take over one tab instead
 
-Moving your mouse or typing does not pause the agent. To take over a single claimed tab, click into it and answer **Take over control?** with **Take over**, or choose **Release agent** on its sandbox pill or in the activity details. The agent's running actions on that tab are stopped and the tab is yours, even while the agent is in the middle of a step. This releases that claim and is distinct from the global Emergency stop.
+Moving your mouse or typing does not pause the agent. To take over a single claimed tab, click into it and choose **Take over**, or choose **Release agent** on its sandbox pill or in the activity details. The agent's running actions on that tab are stopped and the tab is yours, even while the agent is in the middle of a step. This releases that claim and is distinct from the global Emergency stop.
 
 See [AI visualization and staying in control](../user-guide/agents/taking-over-and-emergency-stop.md#3-global-emergency-stop) for activity markers and tab controls. Continue with [Your first five minutes](quickstart.md) or [What's next?](whats-next.md).

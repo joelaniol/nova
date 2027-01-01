@@ -13,6 +13,18 @@ A notification can carry a small icon (`iconPath`), a preview picture (`imagePat
 With `reply`, the notification becomes a question the user answers right in the toast: a text field (for example for a one-time code) and/or up to three buttons with your own ids. `structuredContent.reply` carries a `watchId`; call [`nova.wait_continue`](../downloads/nova-wait-continue.md) with it until the status is `replied` (with `actionId` and `text`), `expired` or `dismissed` (the user removed the question without answering; do not ask the same again by notification). The user can answer in the toast or in Nova's notification list, where the same question shows its text field and buttons. To ask a follow-up, send the next question with `followUpOf` set to the earlier `interactionId`: Nova's list then shows your questions and the user's answers as one chat in one card. Only the agent session that asked receives the answer, and it answers this question only. When the toast cannot be seen (notifications off, Do Not Disturb), Nova does not send the question and answers `status: "not_sent"`; ask in your chat then.
 
 
+*Since 1.0.0-alpha.26:* when the user has to do something in your tab, for example sign in or answer a check, name the tab as `targetId` and set `needsUser: true`. Your title and body stand over the page, the user helps there and gives the tab back to you. `structuredContent.help` says whether that worked (`status`), whether Nova wakes you (`wakesYou`) and what to do until then (`message`). You get exactly one result, with the user's note in `userNote`:
+
+| `outcome` | Meaning |
+| :--- | :--- |
+| `done_tab_back` | Done, and the tab is yours again. Read the page first. |
+| `done_tab_kept` | Done, and the user keeps the tab. |
+| `declined_tab_taken` | The user took the tab instead. Do not ask for the same again. |
+| `given_back` | The user had taken the tab and has given it back. |
+| `tab_gone` | The tab was closed or is no longer yours. |
+
+While the user helps, your calls on that tab are held up with `reasonCode: "user_helps_in_tab"`; other tabs are not affected.
+
 ---
 
 ## 2. Parameter Reference
@@ -41,6 +53,7 @@ With `reply`, the notification becomes a question the user answers right in the 
 | `context.fastlaneId` | `string` | Yes | — | — | *Since 1.0.0-alpha.23.* — |
 | `context.deliveryId` | `integer` | No | — | ≥ 1 | *Since 1.0.0-alpha.23.* — |
 | `followUpOf` | `string` | No | — | — | Only with reply: the interactionId of your earlier question (structuredContent.reply.interactionId). This question continues that conversation, and Nova's notification list shows the questions and the user's answers as one chat. An unanswered earlier question gives way to this one. |
+| `needsUser` | `boolean` | No | — | — | **Upcoming release, not published yet.** true: the user has to do something in your tab (targetId; left out, the one tab you have claimed). title and body stand over the page, the user helps there and gives the tab back, and you hear how it ended. Left out: Nova assumes it when that tab shows a human check you stopped at. false: only a message. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.
 
