@@ -20,7 +20,9 @@
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `site` | `string` | Yes | — | — | Domain (e.g. 'github.com'). |
 | `username` | `string` | Yes | — | — | Username or email for this credential. |
-| `password` | `string` | Yes | — | — | Password to store. Encrypted at rest via DPAPI. |
+| `password` | `string` | No | — | — | Password to store. Encrypted at rest via DPAPI. Required unless passwordFromFile is used. |
+| `passwordFromFile` | `string` | No | — | — | **Upcoming release, not published yet.** Instead of password, when it already stands in a file on this computer (.env, notes, a list of logins): the file's full path. Do not open the file to get the password - Nova reads the one entry itself and you never see it. The user confirms each time in a dialog that shows the file, the entry and where the password goes; without a user -32033, declined -32036, and nothing is stored. Needs passwordFileEntry. The answer's passwordFile {line, took} says where the value stood and whether it was taken after the name or as the whole line. |
+| `passwordFileEntry` | `string` | No | — | ≤ 200 characters | **Upcoming release, not published yet.** Which password in passwordFromFile: the name in front of it ('MAIL\_PASSWORD' for MAIL\_PASSWORD=..., 'Password' for Password: ... or a two-column table row), or the line number ('12') when several entries share a name. To find the name without seeing a value, print only the names: grep -n -o -E '^\[^=:\|\]+\[=:\]' \<file\>. |
 | `createdBy` | `string` | No | `"agent"` | — | Client/agent name. Defaults to 'agent'. |
 
 **`_meta.intent` is required.** Pass a short reason for the call, e.g. `"_meta": { "intent": "why this call is needed" }`; calls without it are rejected.

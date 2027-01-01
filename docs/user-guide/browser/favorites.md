@@ -92,10 +92,11 @@ Every time you open a new tab (`Ctrl+T`), Nova displays a clean New Tab Page wit
 
 ---
 
-## 6. Importing & Exporting Bookmarks
+## 6. Bookmarks Manager in Settings & Importing/Exporting
 
-Migrating bookmarks from or to another browser is seamless:
+Open **Menu → Settings → Bookmarks** to manage your folder tree and bookmarks in a split view:
 
+* **Split Layout:** The folder tree sits on the left and the selected bookmark or folder details on the right (stacked on narrow windows).
 * **Importing:** Open **Menu → Settings → General** and click **Import favorites**. Select an exported standard `bookmarks.html` file from Chrome, Edge, Safari, or Firefox. Nova preserves your existing folder hierarchy.
 * **Exporting:** In Settings, click **Export favorites** to generate a portable `bookmarks.html` backup file.
 

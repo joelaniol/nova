@@ -156,6 +156,14 @@ When preparing bug reports or minimal reproduction attachments:
 * Setting `lossless: true` with `format: "mp4"` triggers an instantaneous keyframe stream copy via `Mp4Remux`.
 * Retains original H.264 video bytes and synchronized AAC audio with zero re-encoding loss.
 
+### 5. Audio, Music Sketches & Sync (`nova.beat_create`, `nova.audio_analyze`)
+
+*Upcoming in 1.0.0-alpha.26, not published yet.*
+
+* **Music & multi-track sound (`audioTracks`, `music`, `recordedSound`):** Lay up to eight audio tracks under an MP4 or WebM clip with `crossfadeMs`, automatic ducking while speech plays (`duckDb`), `volumePoints`, `fit` (matching clip length by whole bars), and `anchor` (aligning a hit to a frame). With `lossless=true` on an existing MP4, Nova replaces or adds sound in seconds without re-encoding the video frames.
+* **Music sketches (`nova.beat_create`):** Generates a local WAV and MIDI sketch from `instruments`, `sections`, and `marks` (such as `beatMarks` from `nova.video_render`), plus a matching `musicPrompt` for music models like Suno.
+* **Audio measurement & sync (`nova.audio_analyze`):** Measures loudness, true peaks, frequency balance, and stereo width of an audio or video file, compares it against up to three references (`compareWith`), and with `showTimeline=true` and `marks` shows picture and sound on one timeline with the measured offset (`sync`).
+
 ---
 
 ## 8. AI Agent Integration

@@ -26,12 +26,12 @@ When an agent leaves a job in the queue, its waiter ends with `reason: "print_do
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `printId` | `string` | No | — | ≤ 64 characters | The printId from nova.print. Leave out to list what agents printed. |
-| `action` | `string` | No | `"status"` | `status`, `cancel` | — |
+| `action` | `string` | No | `"status"` | `status`, `cancel` | status: check the job's state (or list history when printId is omitted). cancel: withdraw the job from the queue. |
 | `waitSeconds` | `integer` | No | `0` | 0–25 | How long this call waits for the job to end. |
 | `search` | `string` | No | — | ≤ 200 characters | Without printId: only prints with this in the title, file name, printer or agent, or whose file's SHA-256 begins with it (at least 8 characters). |
 | `printer` | `string` | No | — | ≤ 256 characters | Without printId: only this printer, by its name or a part of it. |
 | `days` | `integer` | No | — | 1–3650 | Without printId: not older than so many days. Default: everything that is kept. |
-| `limit` | `integer` | No | `30` | 1–200 | — |
+| `limit` | `integer` | No | `30` | 1–200 | Without printId: maximum number of print history entries to return. |
 
 Capability bundle: `page_read_debug` (load it with `nova.tools_bundle(bundle='page_read_debug')`).
 Tool category: `normal` (standard risk class in Nova's agent permission settings).

@@ -132,6 +132,12 @@ Open the terminal dock using the **Terminal** toolbar button:
 ### 4.2 AI Assist Visual Overlay
 When an agent is actively controlling a tab, Nova projects an animated **AI Assist Cursor**, target reticle, HUD action captions (*Searching target...*, *Target locked*), and a multi-step **Step Card** directly over the page. See [AI Visualization](../agents/watching-agent-work.md).
 
+### 4.3 Image Viewer Tab
+*(Since 1.0.0-alpha.21)* When you open an image in its own tab, Nova displays it with a built-in viewer: rotate (<kbd>R</kbd> / <kbd>Shift</kbd>+<kbd>R</kbd>), mirror, switch the backdrop behind transparency (checkerboard by default, dark, or light), and copy the image as shown (<kbd>Ctrl</kbd>+<kbd>C</kbd>).
+
+### 4.4 Read-Only Tab Protection & Smoke Testing
+*(Since 1.0.0-alpha.23)* Agents can put a tab into read-only mode ([`nova.tab_protect`](../../mcp-reference/tools/proxy-and-network/nova-tab-protect.md)) so clicking and typing stay free while write requests (anything other than GET, HEAD, and OPTIONS), printing, file choosers, and clipboard writes are blocked. On a protected tab, [`nova.page_smoke_click`](../../mcp-reference/tools/layout-and-qa/nova-page-smoke-click.md) clicks every visible button once to report script errors, HTTP errors, and buttons without effect.
+
 ---
 
 ## 5. Window Behavior & Background Execution

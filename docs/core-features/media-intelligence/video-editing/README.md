@@ -252,6 +252,20 @@ When an agent needs an excerpt of a recorded MP4 without re-encoding frames or a
 * Starts at the keyframe at or before `startMs` and preserves all B-frames and reference frames up to `endMs`.
 * Synchronizes audio samples with edit lists and fragment timestamps, guaranteeing **0.0 ms audio/video drift**.
 
+### Composition from Images, Chats, Animated Pages, Layers & Audio (`1.0.0-alpha.26`)
+
+*Upcoming in 1.0.0-alpha.26, not published yet.*
+
+Beyond screen recordings, `nova.video_render` supports several additional input and compositing modes:
+
+* **Image Sequences (`images`):** Builds a clip directly from screenshots or other local images, returning each image's `startMs` and `endMs` in `pictures`.
+* **Chat Clips (`chat`):** Renders a structured dialogue (`template='nova-chat'`) with automatic reading-speed pacing, typing animation, and `calm` or `lively` camera styles.
+* **Animated Web Pages (`page`):** Opens a URL or local HTML scene in a hidden private tab and steps its clock frame-by-frame up to 60 fps (`setup`, `frame`, `scale`), with `checkMotion` enabled by default to detect `render.motion_jolt` and `render.motion_turn`.
+* **Free Camera (`camera`):** Moves directly between shots (`ride`, `whip`, `punch`, `sweep`, `cut` with `tilt`, `drift`, and `heading`) and `transition='swipe'`.
+* **Overlays & Chroma Keying (`layers`, `chroma`):** Composites transparent PNG/WebP images, text, or video layers (pinned to screen positions or to recording coordinates via `on`), with optional green/blue/custom background removal (`chroma`).
+* **Multi-Track Audio & Lossless Replacement (`audioTracks`, `music`, `recordedSound`, `fade`):** Mixes up to eight audio tracks with `crossfadeMs`, `duckDb`, `volumePoints`, `fit`, and `anchor`. With `lossless=true`, new audio can be placed under an existing MP4 without re-encoding video frames.
+* **Audio/Beat Integration (`beatMarks`, `acceptChecks`):** Exports clip cuts, camera moves, clicks, and messages as `beatMarks` for `nova.beat_create`, and allows acknowledging specific `checks` warnings with `acceptChecks`.
+
 ### Audio Synchronization & 5 ms Micro-Fading
 * Normal speed (1.0x) segments retain their original captured audio.
 * Accelerated segments (including `idle: "auto"`), holds, and end cards are automatically silenced.

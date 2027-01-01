@@ -132,6 +132,9 @@ Right-click a pill and choose **Clear sandbox data...** to selectively wipe:
 ### 5.3 Resilience via Disk Anchors
 Nova writes lightweight disk metadata anchors into each sandbox directory on disk. If an unexpected Windows power failure or application crash occurs, Nova automatically discovers existing disk anchors during the next boot and reconciles your sandboxes, ensuring your configured accounts are never dropped into an orphaned state.
 
+### 5.4 Keeping Session-Cookie Logins Across Restarts
+*(Since 1.0.0-alpha.21)* Sites whose login lives in session cookies (without an expiry date) can stay signed in across clean restarts of Nova once you or an agent enable keeping the login for that site and profile (**Settings → AI & agents → Confirmations & audit**, or via [`nova.cookie_keep_login`](../../mcp-reference/tools/site-data-and-identity/nova-cookie-keep-login.md)). Kept logins expire after 7 days and are dropped after a crash.
+
 ---
 
 ## 6. Working Beside AI Agents in Sandboxes

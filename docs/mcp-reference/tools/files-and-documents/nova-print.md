@@ -32,17 +32,17 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `printer` | `string` | No | — | ≤ 256 characters | The printer's name from nova.printers\_list, or a part of it that only one printer has. May be left out only when there is just one: Windows' default printer is never taken by itself. |
 | `preview` | `boolean` | No | `false` | — | Return a picture of the first sheets, exactly as they would come out, and print nothing. No question to the user. |
 | `pages` | `string` | No | — | ≤ 500 characters | Pages to print, in this order: '1', '2-4,7', or backwards '7-1'. A page named twice comes out twice. Default: all. |
-| `copies` | `integer` | No | `1` | 1–100 | — |
+| `copies` | `integer` | No | `1` | 1–100 | Number of copies to print. |
 | `paper` | `string` | No | — | ≤ 128 characters | A paper name from nova.printers\_list(printer=...), A3 to A7, Letter, Legal, or a size like '100x150 mm' or '4x6 in' (on a roll also any other length). Default: the paper set for the printer in Windows. |
 | `orientation` | `string` | No | `"auto"` | `auto`, `portrait`, `landscape` | How the sheet is read. auto turns a page only when it comes out larger that way. |
 | `scaling` | `string` | No | `"auto"` | `auto`, `fit`, `actual` | auto: the real size whenever everything on the page fits, otherwise as large as possible. fit: fill the paper, also enlarged. actual: the real size in the middle of the sheet in any case. |
 | `minScale` | `number` | No | — | 0.05–1 | The smallest size a page may come out at; 1 is its real size. A smaller one is not printed (too\_small). Default 0.9 for documents, no limit for images and for scaling='fit'. Take 1 for a label whose codes must keep their size. |
 | `region` | `object` | No | — | — | Print only this part of every page, measured from its top left - for example the label on an A4 page. In millimetres, or with unit='fraction' in parts of the page from 0 to 1. |
-| `region.x` | `number` | Yes | — | ≥ 0 | — |
-| `region.y` | `number` | Yes | — | ≥ 0 | — |
-| `region.width` | `number` | Yes | — | — | — |
-| `region.height` | `number` | Yes | — | — | — |
-| `region.unit` | `string` | No | `"mm"` | `mm`, `fraction` | — |
+| `region.x` | `number` | Yes | — | ≥ 0 | Left edge from the page's left side, in 'unit'. |
+| `region.y` | `number` | Yes | — | ≥ 0 | Top edge from the page's top, in 'unit'. |
+| `region.width` | `number` | Yes | — | — | Width of the region, in 'unit'. |
+| `region.height` | `number` | Yes | — | — | Height of the region, in 'unit'. |
+| `region.unit` | `string` | No | `"mm"` | `mm`, `fraction` | Measurement unit: 'mm' (millimetres) or 'fraction' (0 to 1 of the page). |
 | `regions` | `array` of `object` | No | — | 1–20 items | Instead of region: several parts of every page, each on a sheet of its own, in this order - for example the four labels on one A4 page. |
 | `rotate` | `integer` | No | `0` | `0`, `90`, `180`, `270` | Turn what is printed by so many degrees clockwise, compared with the preview without it. 180: the other end comes out first, for a label that would stick upside down. 90 and 270 lay it across the sheet, where it may have less room. |
 | `trimBorders` | `boolean` | No | `false` | — | Leave out the blank borders of each page, so that what is on it can come out larger. |

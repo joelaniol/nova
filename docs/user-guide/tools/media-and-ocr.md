@@ -246,7 +246,30 @@ Before starting sensitive media tasks (such as joining web meetings, recording a
 
 ---
 
-## 6. Related Documentation
+## 6. Saving Streamed Video & Audio
+
+*(Since 1.0.0-alpha.21)* Right-clicking a streamed video or audio player lets you choose **Save video** or **Save audio** directly in Nova:
+
+* **Streamed Video (HLS, DASH, WebM):** Nova downloads the streamed segments, joins separate picture and sound tracks into one synchronized `.mp4` file, and saves available subtitles as `.vtt` files beside it. Encrypted or copy-protected streams are never recorded.
+* **Streamed Audio:** Audio players (such as podcasts or radio streams) can be saved as `.m4a` files.
+* **Agent Automation:** Agents use [`nova.media_capture_start`](../../mcp-reference/tools/media-and-transcription/nova-media-capture-start.md) (`mode='save'`) and wait for completion with [`nova.downloads_wait`](../../mcp-reference/tools/downloads/nova-downloads-wait.md). Can be switched off under **Settings → General → Downloads**.
+
+---
+
+## 7. Local Audio Analysis (`nova.audio_analyze`)
+
+*Upcoming in 1.0.0-alpha.26, not published yet.*
+
+Nova can measure local audio and video files directly on your computer without external tools:
+
+* **Loudness & Mastering Metrics:** Reports integrated loudness (EBU R128), loudness range, true peak, crest factor, stereo correlation, highest active frequency, and per-band level/stereo width (`nova.audio_analyze`).
+* **Reference Comparison (`compareWith`):** Compares your file against one to three reference recordings and reports the difference per frequency band.
+* **Song Structure (`musicMap=true`):** Identifies tempo, bars, quiet and full sections, stops, and the last hit of a song.
+* **Picture-to-Sound Sync (`showTimeline=true`, `marks`):** Renders video frames alongside the audio waveform and onsets, and measures the offset (`sync`) between visual marks and sound.
+
+---
+
+## 8. Related Documentation
 
 * **[Tools Overview](README.md)** — Master hub for all built-in workspace tools.
 * **[Hardware Routing & Real-Time Diagnostics](../../core-features/media-intelligence/devices-and-permissions/hardware-routing-and-diagnostics/README.md)** — Architectural specification of ConPTY, WebRTC diagnostics, and AudioGraph VU meters.

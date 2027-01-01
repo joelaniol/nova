@@ -24,7 +24,7 @@ Jobs that agents printed (`ofAgent`) can be changed without a question. For jobs
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `printer` | `string` | No | — | ≤ 256 characters | The printer's name from nova.printers\_list, or a part of it that only one printer has. Needed for every action but list and restart\_service. |
-| `action` | `string` | No | `"list"` | `list`, `cancel`, `pause`, `resume`, `restart`, `pause_printer`, `resume_printer`, `restart_service`, `open_window` | — |
+| `action` | `string` | No | `"list"` | `list`, `cancel`, `pause`, `resume`, `restart`, `pause_printer`, `resume_printer`, `restart_service`, `open_window` | Queue action: list, cancel/pause/resume/restart jobs, pause\_printer/resume\_printer, restart\_service (spooler), or open\_window. |
 | `jobs` | `array` of `integer` | No | — | 1–200 items | The jobId numbers from action='list'. |
 | `which` | `string` | No | — | `mine`, `all` | Instead of jobs. mine: what this session printed. all: everything at this printer, also jobs of the user and of other programs. |
 | `window` | `string` | No | `"queue"` | `queue`, `settings`, `properties` | For action='open\_window'. queue: the waiting jobs. settings: paper, quality and colour for this user. properties: port, driver, sharing. |

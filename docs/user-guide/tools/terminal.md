@@ -73,7 +73,7 @@ Open the terminal dock anytime by clicking the **Terminal** button in the main t
 
 The terminal dock organizes execution environments into named **Workspaces**:
 
-* **New Workspace:** Click `+` to create a dedicated environment with a custom **Workspace name** and **Working directory** (`cwd`).
+* **New Workspace:** Click `+` to open the workspace picker with your recent workspaces, project folders, and shell choices, or create a dedicated environment with a custom **Workspace name** and **Working directory** (`cwd`). The dock and picker use a compact layout with quick access to terminal settings.
 * **Shell Selection:** Choose from detected shell installations:
   * PowerShell 7 (`pwsh.exe`) or Windows PowerShell (`powershell.exe`).
   * Command Prompt (`cmd.exe`).

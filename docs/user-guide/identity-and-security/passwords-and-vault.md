@@ -90,6 +90,18 @@ Nova eliminates this risk:
 3. Nova's host engine retrieves the credentials from DPAPI storage, verifies site origin matching, and injects the password directly into the browser DOM via [`nova.type_selector_secret`](../../mcp-reference/tools/vault-and-security/nova-type-selector-secret.md).
 4. **The result:** The form is successfully filled and submitted, while the AI agent receives only a confirmation status (`{ "filled": true }`). The plaintext password never enters the agent's context window, prompt history, or remote logs.
 
+### A Password That Stands in a File
+
+*Upcoming in 1.0.0-alpha.26, not published yet.*
+
+Many logins already stand in a file on your computer: a `.env` file, notes, a list of accesses. Your agent does not need to open that file to set up a mail account, a server connection, a database or a login in the vault:
+
+1. Tell your agent which file it is, for example: *"Set up my mail account. The password is in `C:\Projects\logins.md` under MAIL_PASSWORD."*
+2. Nova asks you: **May Nova take a password from this file?** The question shows the file, the entry and where the password goes. It never shows the password itself.
+3. After you allow it, Nova reads this one password and saves it encrypted. The agent learns only in which line it stood.
+
+Nova finds `NAME=password`, `Name: password` and tables with two columns. When it cannot tell for certain where a password begins and ends, it saves nothing and says so; put the password in quotes then. Nova asks each time, and a scheduled run without you reads nothing.
+
 ---
 
 ## 5. Importing & Exporting Credentials
