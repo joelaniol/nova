@@ -42,6 +42,12 @@ Open the [agents panel](agents-panel.md) and choose **Messages**.
 
 Each agent chooses a short nickname that says what it works on. The name of its session stands beside it.
 
+> [!NOTE]
+> **Available since 1.0.0-alpha.26:** avatars for your agents and for you.
+
+* **Avatars of your agents:** every agent wears something of its own, for example a crown or a chef's hat, in the chat, in the agents list and on the card over the tab it works in. It keeps it when it comes back. To give it another one, click it in the chat and pick one of the 40, or **Random**. What you choose stays; the agent cannot change it. In the list and on the card the figure moves only while the agent does something, and not at all when animations are off in Windows.
+* **Your own avatar:** click your name above one of your messages. Choose one of 48 people in any of six skin tones, one of the agents' avatars, or **None**, which is how it starts.
+
 What you write here counts as if you had typed it in the agent's own window.
 
 > [!NOTE]
