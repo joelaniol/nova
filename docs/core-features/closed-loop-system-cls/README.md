@@ -452,7 +452,8 @@ flowchart TD
 1. **Local-Only Learning:** Operates purely on the local machine within `OutcomeCandidateStore`. No external network backchannel exists.
 2. **Promotion Threshold:** Assertions must be shadow-evaluated at least **10 times** with an agreement rate $\ge 90\%$ before being promoted.
 3. **No False Failures:** A learned contract populates *only* `ExpectedOutcome.Success.All`. It has **no preconditions**, **no forbidden bucket**, and **no ambiguous bucket**. Consequently, the verifier can return only `VerifiedSuccess` or `Indeterminate`—a learned assertion that stops matching will *never* falsely fail an action!
-4. **Commit Point Exclusion:** Learned contracts are strictly prohibited on commit points. Critical operations require explicit agent or compound tool contracts.
+4. **Bound to One Control:** What was learned applies to the control it was learned on, named by the selector together with `expectText`. A selector that only names a tag, such as `button`, learns nothing without `expectText`.
+5. **Commit Point Exclusion:** Learned contracts are strictly prohibited on commit points. Critical operations require explicit agent or compound tool contracts.
 
 ---
 

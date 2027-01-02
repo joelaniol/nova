@@ -40,7 +40,7 @@
 | `y` | `number` | Yes | — | — | Y coordinate in CSS pixels relative to viewport top edge. |
 | `button` | `string` | No | `"left"` | `left`, `middle`, `right` | Mouse button to click. |
 | `clickCount` | `integer` | No | `1` | 1–3 | Click count: 1=single, 2=double, 3=triple click. |
-| `waitForNavigation` | `boolean` | No | `false` | — | If true, wait for URL change + page load after clicking. |
+| `waitForNavigation` | `boolean` | No | `false` | — | If true, wait for the navigation the click starts (another address, or the same page loaded again) + page load. |
 | `waitForNavigationTimeoutMs` | `integer` | No | `5000` | 0–30000 | Max ms to wait for navigation (0-30000). Only used when waitForNavigation=true. |
 | `includeScreenshot` | `boolean` | No | `false` | — | If true and navigation completes, include a screenshot in the response. |
 | `screenshotMaxWidth` | `integer` | No | — | — | Max screenshot width px. Above 512 (or screenshotMaxHeight above 320) the screenshot comes inline at that size instead of as a 512 px preview plus resource link. |

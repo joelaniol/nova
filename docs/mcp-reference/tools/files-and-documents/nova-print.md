@@ -37,7 +37,7 @@ The user decides per printer: this job, this session, always, or never. A releas
 | `orientation` | `string` | No | `"auto"` | `auto`, `portrait`, `landscape` | How the sheet is read. auto turns a page only when it comes out larger that way. |
 | `scaling` | `string` | No | `"auto"` | `auto`, `fit`, `actual` | auto: the real size whenever everything on the page fits, otherwise as large as possible. fit: fill the paper, also enlarged. actual: the real size in the middle of the sheet in any case. |
 | `minScale` | `number` | No | — | 0.05–1 | The smallest size a page may come out at; 1 is its real size. A smaller one is not printed (too\_small). Default 0.9 for documents, no limit for images and for scaling='fit'. Take 1 for a label whose codes must keep their size. |
-| `region` | `object` | No | — | — | Print only this part of every page, measured from its top left - for example the label on an A4 page. In millimetres, or with unit='fraction' in parts of the page from 0 to 1. |
+| `region` | `object` | No | — | — | Print only this part of every page, measured from its top left - for example the label on an A4 page. When a page that comes out smaller has crop marks, the answer names the part between them (pages\[\].betweenCropMarks). In millimetres, or with unit='fraction' in parts of the page from 0 to 1. |
 | `region.x` | `number` | Yes | — | ≥ 0 | Left edge from the page's left side, in 'unit'. |
 | `region.y` | `number` | Yes | — | ≥ 0 | Top edge from the page's top, in 'unit'. |
 | `region.width` | `number` | Yes | — | — | Width of the region, in 'unit'. |

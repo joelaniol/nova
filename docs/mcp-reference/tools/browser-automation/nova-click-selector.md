@@ -70,7 +70,7 @@ If multiple visible elements match the selector and `strict: true` is passed, No
 | `pksAdviceMode` | `string` | No | `"match"` | `off`, `match`, `telemetry` | PKS advice lines: 'match' names problems only (failed or drifted selector, file dialog); 'telemetry' adds what an action that worked could teach PKS; 'off' none. |
 | `verify` | `string` | No | — | — | JS expression polled after the click until truthy - proves the effect. E.g. 'document.querySelector(".modal") === null'. |
 | `verifyTimeout` | `integer` | No | `3000` | 0–30000 | Max ms to wait for verify (default 3000). |
-| `waitForNavigation` | `boolean` | No | `false` | — | Wait for URL change + page load after the click. |
+| `waitForNavigation` | `boolean` | No | `false` | — | Wait for a new page (another address, or the same one loaded again) + page load after the click. |
 | `navigationStrict` | `boolean` | No | `false` | — | With waitForNavigation: ok only if the navigation happened too. |
 | `strict` | `boolean` | No | `false` | — | Click only if exactly one visible element matches; otherwise refuse (selector.ambiguous / selector.uniqueness\_unverified), nothing clicked. Default: click best visible match and warn. |
 | `expectText` | `string` | No | — | 1–300 characters | Click the element that reads this text (visible text, else aria-label/value/title; case and spacing ignored). When the selector matches several, Nova picks the one with this text - a whole-label match wins over partial ones - so 'li \> button' plus expectText clicks one entry of a list. None reads it: Nova waits for it like for a missing element (pass timeoutMs when a window opens later), then selector.text\_mismatch; several do: selector.text\_ambiguous; nothing clicked either way. Also guards buttons that share generic classes ('Move to list' vs 'Delete selected'). Selector clicks only, not ctaRef. |
@@ -95,7 +95,7 @@ If multiple visible elements match the selector and `strict: true` is passed, No
 | `transitionContract.postconditions` | `object` | No | — | — | Assertions checked after dispatch. Commit-point actions must include at least one non-empty success/forbidden/ambiguous bucket so Nova can verify the outcome instead of skipping verification. |
 | `transitionContract.retryPolicy` | `string` | No | `"non_idempotent"` | `idempotent`, `non_idempotent`, `no_retry` | Retry safety. 'idempotent' is safe to repeat, 'non\_idempotent' allows only cautious retry advice, 'no\_retry' suppresses re-dispatch advice. |
 | `transitionContract.ambiguityPolicy` | `string` | No | `"signal"` | `signal`, `retry_once`, `abort` | How ambiguous postcondition matches should be labeled. 'signal' reports indeterminate, 'retry\_once' prefers one safe retry when retryPolicy allows it, 'abort' reports do\_not\_retry. |
-| `transitionContract.stabilityWindowMs` | `integer` | No | — | — | Optional stability observation window in milliseconds. Runtime clamps extreme values to guarded-safe bounds. |
+| `transitionContract.stabilityWindowMs` | `integer` | No | — | — | How long to wait for the postconditions after the action, in ms (500-30000; a submit waits 8000 by itself, and longer while the page's own request still runs). Raise it for a slow page. |
 | `transitionContract.stabilityMs` | `integer` | No | — | — | Optional stability hold duration in milliseconds. Success must remain true for this long before verification passes. |
 
 Capability bundles: `browser_automation`, `form_submission`.

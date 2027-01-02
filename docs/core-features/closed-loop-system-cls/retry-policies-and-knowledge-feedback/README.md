@@ -150,7 +150,7 @@ flowchart TD
 The `OutcomeCandidateStore` monitors interactions locally:
 1. When an unguarded click occurs, Nova records candidate postconditions in shadow evaluation mode.
 2. An assertion must be observed at least **10 times** with an agreement rate $\ge 90\%$ before being promoted to an active learned contract.
-3. Once promoted, subsequent unguarded clicks on that selector automatically inherit the learned verification contract.
+3. Once promoted, subsequent unguarded clicks on the same control (selector plus `expectText`) automatically inherit the learned verification contract.
 
 ### 4.2 The Success-Only Safety Invariant
 To prevent learned contracts from breaking existing agent workflows:
