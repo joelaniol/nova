@@ -21,6 +21,10 @@ You find it in Nova's explorer under **Index**.
 
 While Nova reads, the overview shows the progress, the last file with its place and how busy the processor is. You can already find what is done.
 
+The overview is the place to look first: a search box, how many documents there are and how many of them can be searched, and bars that show them by folder and by kind. Click a bar to see that folder or the newest documents of that kind.
+
+An added folder always includes everything below it. In the list you can unfold its subfolders, each with the number of its documents. A subfolder has a page of its own, with a search box that looks only there, and with **Leave out** if it should not be in the index.
+
 Type words into the search box, or ask your agent:
 
 ```text
@@ -60,6 +64,8 @@ If a PDF or an Office file is protected, Nova says **Password required** on the 
 ## 5. Scans and pictures
 
 Nova recognises the text in scanned PDFs and pictures, on your computer and without sending anything anywhere. That is a lot of work for the processor, so Nova does it while you are not using the computer and it is not running on battery. Letters and invoices come first, photos last. If you do not want to wait, click **Read now** on the overview: Nova then reads the scans while you work, which can slow the computer down, and **Only in breaks** takes it back. To have one document read right away, open it and choose **Read again**, or ask your agent.
+
+Some PDF pages hold a little text and show more than that: a payslip whose form is a picture behind the numbers, or a letterhead. Nova finds the text at once and recognises the rest like a scan.
 
 Every page is read by two engines. Where they read an amount, a date or a bank account differently, Nova shows both, and you find the page with either of them. Check such figures in the original. Small things such as a point instead of a comma are not reported.
 
