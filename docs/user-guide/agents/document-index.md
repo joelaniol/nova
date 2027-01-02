@@ -38,7 +38,7 @@ Only you add folders. An agent can suggest one and give its reason; nothing of i
 * You can keep a folder to yourself: right-click it and choose **Who finds it**, then **Only you**. You still find everything in it. Your agents get neither its documents nor their names through Nova's index; they only learn that there are folders you keep to yourself. While such a folder or document is on screen in the explorer, agents cannot read the explorer.
 * This switch is about the index and the explorer. An agent that may read your files in another way, for example with its own tools, is not stopped by it.
 * The text Nova reads is stored unencrypted in Nova's data on your computer.
-* Nova leaves out files with passwords and keys. A password in an ordinary document is read along.
+* Nova leaves out files whose name says that they hold passwords or keys. A password in an ordinary document is read along.
 * Nova does not read folders that hold the files of programs, such as **node_modules** or **.venv**. Under **Folders left out** you see these names, add your own or remove one. Your agents can do that too: *Leave folders named Backup out of the index.*
 * You can leave out subfolders, pause a folder or remove it. Removing deletes the text Nova read from it; your files stay as they are.
 
@@ -46,13 +46,22 @@ Only you add folders. An agent can suggest one and give its reason; nothing of i
 
 ## 4. What the search does not see
 
-Under **Not readable** Nova lists the documents it cannot search, with the reason: scans it has not read yet or can hardly read, files with a password, damaged files, old Office formats.
+Under **Not readable** Nova lists the documents it cannot search, with the reason: scans it has not read yet or can hardly read, documents with a password, damaged files, old Excel and PowerPoint files (.xls, .ppt).
+
+### Documents with a password
+
+If a PDF or an Office file is protected, Nova says **Password required** on the overview, in the list under **Needs you** and on the document itself. Click **Enter password …** in one of these places. Nova tries the password on every document that needs one, so one entry is enough for a whole year of payslips.
+
+* Nova keeps the password encrypted for your Windows user on this computer, and only if it opened a document. It also opens documents that come later. Under **Passwords Nova keeps** you can make Nova forget it.
+* Your agents learn that a document needs a password, never the password itself. Only you can enter one, in Nova's window.
+* The text read from such a document lies unencrypted in the index, like that of your other documents, and whoever may search the folder finds it. If your agents should not, set **Who finds it** to **Only you** first.
+* Nova cannot use the password of Word files from before 2007 (.doc); they are listed with that reason.
 
 ## 5. Scans and pictures
 
 Nova recognises the text in scanned PDFs and pictures, on your computer and without sending anything anywhere. That is a lot of work for the processor, so Nova does it while you are not using the computer and it is not running on battery. Letters and invoices come first, photos last. If you do not want to wait, click **Read now** on the overview: Nova then reads the scans while you work, which can slow the computer down, and **Only in breaks** takes it back. To have one document read right away, open it and choose **Read again**, or ask your agent.
 
-Every page is read by two engines. Where they read a number differently, Nova shows both, and you find the page with either of them. Check such figures in the original.
+Every page is read by two engines. Where they read an amount, a date or a bank account differently, Nova shows both, and you find the page with either of them. Check such figures in the original. Small things such as a point instead of a comma are not reported.
 
 Your agents can do that for you. They get a list of the pages Nova could not read or is not sure about, look at the original and leave a note. From then on you find the document by the note as well, even a file that cannot be opened. Ask for it: *Go through the doubtful pages of the document index and leave notes.* Notes stay when you move a file, and you can remove them on the document's page.
 
