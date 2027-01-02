@@ -147,7 +147,7 @@ If something speaks against one item, nothing is printed, and the message names 
 3. **Label on an A4 page:** cut it out with `region`, or drop the white borders with `trimBorders`. Several labels on one page: list them in `regions`, and each comes out on a label of its own.
 4. **Print on what is loaded.** `loadedPaper` is what the printer itself reports; many network printers and label printers do. When it is `null`, ask the user which roll is in.
 5. **Take `maxSheets=1` for a label.** One line too much would otherwise use a second one.
-6. **Look at `codes`.** `moduleMm` is the size of one square or of the thinnest bar on paper, and Nova warns when a scanner or a phone will hardly read it. An empty list means that Nova found no code it can read; `unreadCode` then shows a square that looks like one, and `codesNotCheckedOn` names the pages where Nova did not look.
+6. **Look at `codes`.** `moduleMm` is the size of one square or of the thinnest bar on paper, and Nova warns when a scanner or a phone will hardly read it. `area` says where the code lies on the sheet, in millimetres. An empty list means that Nova found no code it can read; `unreadCode` then shows a square that looks like one, and `codesNotCheckedOn` names the pages where Nova did not look.
 7. **Say how many codes belong on the label** with `expectCodes`. A code that is missing, blurred or too small stops the job before a label is used.
 8. **Turn a label with `rotate=180`** when the wrong end comes out first. 90 and 270 lay it across the label, where it often has less room.
 9. **Take `blankSheets` for empty labels.** It needs no file and no `printAnyway`.
