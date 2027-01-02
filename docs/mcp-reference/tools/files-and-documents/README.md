@@ -14,9 +14,9 @@ Reading and reshaping files that already lie on disk: PDF, Word, Excel, PowerPoi
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (29 Tools)
+## Tool Inventory (34 Tools)
 
-Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
+Capability bundles of these tools: `document_index`, `page_read_debug`, `visual_evidence`.
 
 | Tool | What it does |
 | :--- | :--- |
@@ -36,6 +36,11 @@ Capability bundles of these tools: `page_read_debug`, `visual_evidence`.
 | **[`nova.image_transform`](nova-image-transform.md)** | Writes a changed copy of a local image: crop, rotate, flip, resize, convert or remove metadata. The original stays untouched. |
 | **[`nova.image_transform_status`](nova-image-transform-status.md)** | Follows a folder job of nova.image_transform: progress while it runs, the summary once it is done. |
 | **[`nova.image_transform_stop`](nova-image-transform-stop.md)** | Stops a folder job of nova.image_transform and keeps every copy already written. |
+| **[`nova.index_folders`](nova-index-folders.md)** | Lists the folders in the document index or suggests one to the user. |
+| **[`nova.index_read`](nova-index-read.md)** | Reads the text of a document in the index, page by page. |
+| **[`nova.index_search`](nova-index-search.md)** | Finds the user's documents by words in them, in the folders the user approved. |
+| **[`nova.index_status`](nova-index-status.md)** | Shows what the document index is doing, the state of each folder and what cannot be searched. |
+| **[`nova.index_update`](nova-index-update.md)** | Tells the document index that a document or folder is out of date. |
 | **[`nova.ocr_read`](nova-ocr-read.md)** | Reads the text of a scanned PDF or an image by text recognition, locally and offline, and says per page how far it can be trusted. |
 | **[`nova.ocr_status`](nova-ocr-status.md)** | Reads an OCR job: its progress while it runs, the finished result once it is done. |
 | **[`nova.ocr_stop`](nova-ocr-stop.md)** | Stops a running OCR job and keeps the pages read so far. |

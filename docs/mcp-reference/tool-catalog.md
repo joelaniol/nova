@@ -13,7 +13,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [4. Input & Interaction](#4-input--interaction) (21)
 - [5. Guarded Actions & Blocker Clearance](#5-guarded-actions--blocker-clearance) (8)
 - [6. Visual Evidence & Screenshots](#6-visual-evidence--screenshots) (17)
-- [7. Local Files, Documents & Archives](#7-local-files-documents--archives) (29)
+- [7. Local Files, Documents & Archives](#7-local-files-documents--archives) (34)
 - [8. Knowledge & Phenomenological Store (PKS)](#8-knowledge--phenomenological-store-pks) (21)
 - [9. Credentials & Secure Vault](#9-credentials--secure-vault) (15)
 - [10. Terminal Workspaces & Headless CLI](#10-terminal-workspaces--headless-cli) (12)
@@ -214,6 +214,11 @@ Reading and reshaping files on disk: documents as Markdown, CSV/Excel tables wit
 | **[`nova.image_transform`](tools/files-and-documents/nova-image-transform.md)** | `path?`, `folder?`, `recursive?`, `wait?`, `outputPath?`, `format?`, `crop?`, `annotate?`, `caption?`, `rotate?`, `flip?`, `resize?`, `quality?`, `stripMetadata?`, `removeMetadata?` | Writes a changed copy of a local image: crop, rotate, flip, resize, convert or remove metadata. The original stays untouched. |
 | **[`nova.image_transform_status`](tools/files-and-documents/nova-image-transform-status.md)** | `jobId`, `wait?` | Follows a folder job of nova.image_transform: progress while it runs, the summary once it is done. |
 | **[`nova.image_transform_stop`](tools/files-and-documents/nova-image-transform-stop.md)** | `jobId` | Stops a folder job of nova.image_transform and keeps every copy already written. |
+| **[`nova.index_folders`](tools/files-and-documents/nova-index-folders.md)** | `action?`, `path?`, `why?`, `maxMbPerSecond?` | Lists the folders in the document index or suggests one to the user. |
+| **[`nova.index_read`](tools/files-and-documents/nova-index-read.md)** | `documentId`, `page?`, `cursor?`, `maxChars?` | Reads the text of a document in the index, page by page. |
+| **[`nova.index_search`](tools/files-and-documents/nova-index-search.md)** | `query`, `folder?`, `extension?`, `modifiedFrom?`, `modifiedTo?`, `maxEntries?` | Finds the user's documents by words in them, in the folders the user approved. |
+| **[`nova.index_status`](tools/files-and-documents/nova-index-status.md)** | `folder?`, `gaps?` | Shows what the document index is doing, the state of each folder and what cannot be searched. |
+| **[`nova.index_update`](tools/files-and-documents/nova-index-update.md)** | `documentId?`, `path?`, `folder?`, `why?`, `notBefore?`, `maxMbPerSecond?` | Tells the document index that a document or folder is out of date. |
 | **[`nova.ocr_read`](tools/files-and-documents/nova-ocr-read.md)** | `path`, `pages?`, `engine?`, `maxChars?`, `timeoutSeconds?`, `wait?`, `region?`, `script?`, `boxes?` | Reads the text of a scanned PDF or an image by text recognition, locally and offline, and says per page how far it can be trusted. |
 | **[`nova.ocr_status`](tools/files-and-documents/nova-ocr-status.md)** | `jobId`, `wait?` | Reads an OCR job: its progress while it runs, the finished result once it is done. |
 | **[`nova.ocr_stop`](tools/files-and-documents/nova-ocr-stop.md)** | `jobId` | Stops a running OCR job and keeps the pages read so far. |
