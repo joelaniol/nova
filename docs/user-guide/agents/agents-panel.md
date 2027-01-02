@@ -40,7 +40,7 @@ Click a row for details: times, tokens, folder, and the command that continues t
 
 * **Open session** continues a closed conversation in Nova's terminal, in the folder it ran in.
 * **Block Nova access** lets the agent keep running, but Nova refuses its calls until you allow them again.
-* **Stop all** is the [emergency stop](taking-over-and-emergency-stop.md#3-global-emergency-stop).
+* **To stop all agents at once,** use the [emergency stop](taking-over-and-emergency-stop.md#3-global-emergency-stop) in Nova's menu. While it is on, the panel shows it, and **Release** ends it.
 
 To end only one running action, use **Cancel** in the activity list instead. See [Cancelling one action](taking-over-and-emergency-stop.md#23-cancelling-one-action).
 

@@ -84,7 +84,7 @@ When an agent enters an unexpected loop, navigates to an unintended domain, atte
 
 ### 3.1 Triggering the Emergency Stop
 * **Menu:** Click **Menu** and select **Emergency stop**.
-* **Agents panel:** Click the agents button in the toolbar and choose **Stop all**.
+* **Up to 1.0.0-alpha.25** the agents panel also had a **Stop all** button. It did the same.
 
 There is no keyboard shortcut for it, so nobody sets it off by accident.
 
