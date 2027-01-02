@@ -18,6 +18,8 @@ Codes are drawn the way scanners like them. Every module is a whole number of pi
 
 Retail numbers are checked, not repaired. If the last digit (the check digit) is wrong, Nova refuses and names the right one, because a quietly "fixed" number would label the wrong product. If you leave the check digit out, Nova adds it and says so.
 
+**Trade and logistics, upcoming in 1.0.0-alpha.26:** the types `gs1_128`, `gs1_datamatrix` and `gs1_qr` take `fields` instead of text, for example SSCC, article number, batch and best-before date. Nova writes the GS1 mark, the separators and a missing check digit. `datamatrix`, `pdf417`, `code39` and `itf` are new as well; with `fields`, `datamatrix` and `pdf417` carry data identifiers as on VDA and Odette labels. `deviations` names where a code leaves its standard, and the code is made all the same. With `moduleMm`, `barHeightMm` and `dpi` the file has its real size on paper. A complete label: [`nova.label_create`](nova-label-create.md).
+
 QR codes can carry a design. `style` gives the data modules rounded corners or turns them into dots, `foreground` and `background` set the colours, `gradientTo` lets the modules fade into a second colour (diagonal, horizontal, vertical or from the centre outwards), `finderColor` gives the three large corner squares their own colour, `logoPath` puts your logo in the centre, and `caption` prints a call to action such as "Scan me" under or above the code, in any font installed on the computer, in its own colour, bold or regular, in capitals or small letters and in three sizes; a line too wide for the image is set smaller, and the answer says so. The three large corner squares and the other structure patterns always stay plain, because that is what a phone camera looks for first. Nova refuses designs that scan badly and says why: colours with too little contrast (for a gradient, every shade along the way counts), light modules on a dark background, a logo on a code too long to leave room for it, or a print size with modules smaller than a quarter of a millimetre. With a logo the code switches to the strongest error correction (H) by itself.
 
 Every QR code is then checked the way a camera would see it: smaller, compressed, blurred, turned, tilted and unevenly lit. `quality` sums it up: `robust` when all eight checks pass, `verified` when at most two fail, `experimental` when more fail. Then test it with a real phone before printing. The checks are a simulation, not a guarantee for every phone.
@@ -45,10 +47,14 @@ Before the file is written, Nova reads the drawn code back and compares it with 
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `content` | `string` | No | — | — | Text, link or number to encode. For a QR code, data can build it instead. |
+| `content` | `string` | No | — | — | Text, link or number to encode. For a QR code, data can build it instead; for GS1 and data identifiers, fields. |
 | `data` | `object` | No | — | — | QR only, instead of content: kind plus its fields (see the description) - wifi, vcard, mecard, epc, event, email, tel, sms or geo. |
 | `data.kind` | `string` | Yes | — | `wifi`, `vcard`, `mecard`, `epc`, `email`, `tel`, `sms`, `geo`, `event` | Payload format: wifi, vcard, mecard, epc, event, email, tel, sms, or geo. |
-| `type` | `string` | No | `"qr"` | `qr`, `code128`, `ean13`, `ean8`, `upca` | Barcode type: qr (default), code128, ean13, ean8, or upca. |
+| `fields` | `array` of `object` | No | — | 1–40 items | **Upcoming release, not published yet.** Instead of content: what the code says, field by field, for gs1\_128, gs1\_datamatrix, gs1\_qr (GS1 identifiers) or datamatrix, pdf417, qr (data identifiers). |
+| `type` | `string` | No | `"qr"` | `qr`, `code128`, `ean13`, `ean8`, `upca`, `datamatrix`, `pdf417`, `code39`, `itf`, `gs1_128`, `gs1_datamatrix`, `gs1_qr` | qr (default), code128, ean13, ean8, upca, datamatrix, pdf417, code39, itf; gs1\_128, gs1\_datamatrix and gs1\_qr are the GS1 kinds for trade and logistics. |
+| `moduleMm` | `number` | No | — | 0.1–5 | **Upcoming release, not published yet.** Width of the thinnest bar or of one square on paper; the file then has a real size. Instead of width. |
+| `barHeightMm` | `number` | No | — | 2–200 | **Upcoming release, not published yet.** Height of the bars on paper. |
+| `dpi` | `integer` | No | — | 100–1200 | **Upcoming release, not published yet.** With sizes in millimetres: resolution of the printer (nova.printers\_list), so that every bar is a whole number of dots. Default 300; an SVG needs none. |
 | `format` | `string` | No | — | `png`, `svg` | Default: from outputPath, else png. |
 | `outputPath` | `string` | No | — | — | Absolute path of the new file (.png or .svg). Default: Exports/Codes. |
 | `width` | `integer` | No | — | 20–4000 | Target width in pixels (default 400). |

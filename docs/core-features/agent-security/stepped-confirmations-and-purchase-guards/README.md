@@ -158,7 +158,7 @@ Upon navigating to a shopping, cart, or checkout page, the agent receives an man
 ### 5.2 Mandatory Purchase Dialogs
 Any button click that places an order, initiates payment, or activates a recurring subscription triggers Nova's native confirmation dialog:
 * Prompts the user **every time**, even if the agent is operating in fully automatic mode.
-* Operators can configure site-level exemptions via *"Allow, and never ask about purchases on this site"*, managed under **Settings → AI & agents → Confirmations & audit → Sites where Nova does not ask about purchases**.
+* Two exceptions exist, and only you can set them: a [purchase budget](../../../user-guide/identity-and-security/purchase-budget.md), and **For this session** in the dialog, which releases one agent's purchases on one site up to an amount *([from alpha.26](../../../user-guide/agents/questions-and-approvals.md))*.
 * If a prompt injection risk state is active, purchase confirmations are enforced unconditionally.
 
 ### 5.3 Amount Discrepancy Verification

@@ -61,6 +61,11 @@ Nova enforces strict separation between generation capabilities and comprehensiv
   * `ean13` — 13-digit European Article Number for global retail packaging.
   * `ean8` — 8-digit compact European Article Number for small retail items.
   * `upca` — 12-digit Universal Product Code standard across North American retail.
+* **Trade and logistics (upcoming in 1.0.0-alpha.26):**
+  * `gs1_128`, `gs1_datamatrix`, `gs1_qr` — GS1 codes built from fields such as SSCC, article number, batch and date.
+  * `datamatrix`, `pdf417` — text, or data identifiers in the ISO/IEC 15434 envelope of goods labels.
+  * `code39`, `itf` — older industrial codes and carton numbers.
+  * Whole labels: [`nova.label_create`](../../../mcp-reference/tools/files-and-documents/nova-label-create.md).
 
 #### 2. Decoding Symbologies (`nova.barcode_decode`)
 When decoding images from parcel labels, screenshots, or invoices, Nova's reading engine supports **12 distinct symbologies**:

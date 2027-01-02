@@ -802,6 +802,18 @@ Copyright Michael Jahn and the ZXing authors (port of ZXing, Copyright ZXing aut
 (Same Apache License 2.0 text as above.)
 
 ----------------------------------------------------------------------
+GS1 Barcode Syntax Dictionary (fields of GS1 codes for nova.barcode_generate, nova.barcode_decode, nova.label_create and nova.print)
+License: Apache 2.0
+Source:  https://github.com/gs1/gs1-syntax-dictionary
+----------------------------------------------------------------------
+
+Copyright (c) 2020-2021 BWIPP project, https://bwipp.terryburton.co.uk/
+Copyright (c) 2020-2021 Zint Project, https://zint.org.uk/
+Copyright (c) 2021-2026 GS1 AISBL
+
+(Same Apache License 2.0 text as above.)
+
+----------------------------------------------------------------------
 ScottPlot (chart drawing for nova.chart_create)
 License: MIT
 Source:  https://github.com/ScottPlot/ScottPlot

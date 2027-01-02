@@ -64,7 +64,27 @@ You find both in [Nova's explorer](../tools/explorer.md) under **Printing**, sor
 
 ---
 
-## 5. What Nova checks before it uses paper
+## 5. Standard labels for pallets, parcels and goods
+
+Trading partners often ask for a label that follows a standard. Your agent can make one:
+
+```text
+Make a GS1 pallet label in A5 for this delivery. The SSCC is 340123450000000017.
+Make the goods label our customer describes in this PDF.
+Check this photo of a label: is everything on it right?
+```
+
+* **GS1 logistic label:** Nova knows the layout, the sizes and all GS1 fields. It adds a missing check digit and says so.
+* **Labels of a customer, for example by VDA or Odette:** give your agent the customer's specification. It takes sizes and fields from there.
+* **You may leave the standard.** If your customer wants it otherwise, Nova prints it that way. Your agent hears where the label differs, so that it does not happen by mistake.
+
+**Check it without paper:** in the preview Nova measures the bars in the picture for your printer, reads every code back and compares the fields with the standard. That finds wrong check digits, bars that are too narrow or too low, and fields that are missing. It does not replace a certificate if your customer demands one.
+
+Numbers such as an SSCC begin with the company prefix your company gets from GS1. Nova cannot invent one.
+
+---
+
+## 6. What Nova checks before it uses paper
 
 Nova prints nothing and tells your agent why when:
 
@@ -81,7 +101,7 @@ Nova also tells your agent when a code would come out so small that a scanner or
 
 ---
 
-## 6. The queue: see what waits and clear it
+## 7. The queue: see what waits and clear it
 
 When a printer is stuck, ask your agent:
 
@@ -99,7 +119,7 @@ When a job waits because the printer is off or out of paper, Nova notifies you. 
 
 ---
 
-## 7. What was already printed
+## 8. What was already printed
 
 Nova remembers what your agents printed, also after a restart:
 
@@ -111,7 +131,7 @@ Agents find a print by its title, its file name or the file itself. Nova keeps t
 
 ---
 
-## 8. When nothing comes out
+## 9. When nothing comes out
 
 Nova asks a USB or network printer directly whether it answers. Windows sometimes shows a printer as ready although its USB socket hangs. Then:
 

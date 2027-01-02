@@ -129,6 +129,7 @@ Nova synthesizes crisp, verified raster (`format: "png"`) and scalable vector (`
 1. **QR Code (`type: "qr"`):** Supports 1 to 2,000 characters of full Unicode (UTF-8, umlauts, kanji, emoji), error correction levels `L` (7%), `M` (15%), `Q` (25%), and `H` (30%), custom styling, gradients, and logo plates.
 2. **Code 128 (`type: "code128"`):** High-density alphanumeric barcode supporting 1 to 80 printable ASCII characters (codes 32 to 126).
 3. **Retail GS1 Codes (`type: "ean13"`, `"ean8"`, `"upca"`):** Retail barcodes with mandatory GS1 Modulo-10 check digits.
+4. **Trade and logistics codes (upcoming in 1.0.0-alpha.26):** GS1-128, GS1 DataMatrix, GS1 QR Code, Data Matrix, PDF417, Code 39 and ITF in exact millimetres; see [standard labels](../agents/printing.md#5-standard-labels-for-pallets-parcels-and-goods).
 
 > [!IMPORTANT]
 > **GS1 Modulo-10 Check Digit Integrity:**
