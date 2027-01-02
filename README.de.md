@@ -8,9 +8,9 @@ Auch wer klein ist, kann riesig sein.
 
 **[Für Windows herunterladen](https://github.com/joelaniol/nova-ai-workspace/releases)** · **[Changelog](docs/changelog/README.md)** · **[Website](https://nova-cognitive.com)** · **[English](README.md)**
 
-<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md#deutsch"><img src="assets/clips/agents-at-work-de.webp" width="400" alt="Animierte Zeichnung: ein Bürohaus bei Nacht. Hinter den Fenstern arbeiten KI-Agenten in Kundenservice, Buchhaltung, Verkauf, Einkauf und Technik. Die Chefin geht zu ihrer Familie, und das Licht brennt weiter."></a>
+<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/vision/README.md#deutsch"><img src="assets/clips/agents-at-work-de.webp" width="400" alt="Animierte Zeichnung: ein Bürohaus bei Nacht. Hinter den Fenstern arbeiten KI-Agenten in Kundenservice, Buchhaltung, Verkauf, Einkauf und Technik. Die Chefin geht zu ihrer Familie, und das Licht brennt weiter."></a>
 
-Wohin die Reise mit Nova geht, in 20 Sekunden. [Mit Musik ansehen](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md#deutsch)
+Wohin die Reise mit Nova geht, in 20 Sekunden. [Mit Musik ansehen](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/vision/README.md#deutsch)
 
 </div>
 

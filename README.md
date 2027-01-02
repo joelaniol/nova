@@ -8,9 +8,9 @@ You may be small, but you can be huge.
 
 **[Download for Windows](https://github.com/joelaniol/nova-ai-workspace/releases)** · **[Changelog](docs/changelog/README.md)** · **[Website](https://nova-cognitive.com/en)** · **[Deutsch](README.de.md)**
 
-<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md"><img src="assets/clips/agents-at-work-en.webp" width="400" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
+<a href="https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/vision/README.md"><img src="assets/clips/agents-at-work-en.webp" width="400" alt="Animated drawing: an office building at night. Behind the windows AI agents work in support, accounting, sales, purchasing and IT. The owner goes home to her family, and the lights stay on."></a>
 
-Where Nova is heading, in 20 seconds. [Watch it with music](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/README.md)
+Where Nova is heading, in 20 seconds. [Watch it with music](https://github.com/joelaniol/nova-ai-workspace/blob/main/videos/vision/README.md)
 
 </div>
 

@@ -260,7 +260,7 @@ Beyond screen recordings, `nova.video_render` supports several additional input 
 
 * **Image Sequences (`images`):** Builds a clip directly from screenshots or other local images, returning each image's `startMs` and `endMs` in `pictures`.
 * **Chat Clips (`chat`):** Renders a structured dialogue (`template='nova-chat'`) with automatic reading-speed pacing, typing animation, and `calm` or `lively` camera styles.
-* **Animated Web Pages (`page`):** Opens a URL or local HTML scene in a hidden private tab and steps its clock frame-by-frame up to 60 fps (`setup`, `frame`, `scale`), with `checkMotion` enabled by default to detect `render.motion_jolt` and `render.motion_turn`.
+* **Animated Web Pages (`page`):** Opens a URL or local HTML scene privately in a window nobody sees, also while Nova is minimized, and steps its clock frame-by-frame up to 60 fps (`setup`, `frame`, `scale`), with `checkMotion` enabled by default to detect `render.motion_jolt` and `render.motion_turn`.
 * **Free Camera (`camera`):** Moves directly between shots (`ride`, `whip`, `punch`, `sweep`, `cut` with `tilt`, `drift`, and `heading`) and `transition='swipe'`.
 * **Overlays & Chroma Keying (`layers`, `chroma`):** Composites transparent PNG/WebP images, text, or video layers (pinned to screen positions or to recording coordinates via `on`), with optional green/blue/custom background removal (`chroma`).
 * **Multi-Track Audio & Lossless Replacement (`audioTracks`, `music`, `recordedSound`, `fade`):** Mixes up to eight audio tracks with `crossfadeMs`, `duckDb`, `volumePoints`, `fit`, and `anchor`. With `lossless=true`, new audio can be placed under an existing MP4 without re-encoding video frames.
