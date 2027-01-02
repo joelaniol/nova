@@ -45,15 +45,27 @@ Only you approve folders. An agent can suggest one and give its reason; nothing 
 
 ## 4. What the search does not see
 
-Under **Not readable** Nova lists the documents it cannot search, with the reason: scans without text, files with a password, damaged files, old Office formats.
+Under **Not readable** Nova lists the documents it cannot search, with the reason: scans it has not read yet or can hardly read, files with a password, damaged files, old Office formats.
 
-Scans are not recognised for the index yet. Your agent can still read a single scan with text recognition.
+## 5. Scans and pictures
+
+Nova recognises the text in scanned PDFs and pictures, on your computer and without sending anything anywhere. That is a lot of work for the processor, so Nova does it while you are not using the computer and it is not running on battery. Letters and invoices come first, photos last. To have one document read right away, open it and choose **Read again**, or ask your agent.
+
+Every page is read by two engines. Where they read a number differently, Nova shows both, and you find the page with either of them. Check such figures in the original.
+
+Your agents can do that for you. They get a list of the pages Nova could not read or is not sure about, look at the original and leave a note. From then on you find the document by the note as well, even a file that cannot be opened. Ask for it: *Go through the doubtful pages of the document index and leave notes.* Notes stay when you move a file, and you can remove them on the document's page.
+
+Not read: scans attached to a saved mail, and pictures inside Word, Excel or PowerPoint files.
+
+## 6. Numbers and spreadsheets
+
+Type an amount or a date the way you know it. **1.234,50** also finds 1234,50 and 1234.5 in a spreadsheet, **09.03.2026** also finds 2026-03-09. In a workbook Nova reads every sheet, hidden ones too, and the comments.
 
 Files that are only in the cloud are left out, so that Nova does not download them.
 
 ---
 
-## 5. Staying up to date
+## 7. Staying up to date
 
 Nova looks for changes every six hours. You can change this for each folder, or click **Check now**. Some network drives and NAS devices fail when much is loaded at once. Nova then loads more slowly if you set a **Speed** for the folder, before or after you approve it. Without your choice there is no limit. Your agent can set one too, for example when you say "index the NAS, but at most 5 MB per second". If both of you set one, the lower one counts.
 

@@ -22,7 +22,8 @@
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `folder` | `string` | No | — | ≤ 1024 characters | Only this approved folder: its path or its name. |
-| `gaps` | `boolean` | No | `false` | — | true also lists documents without searchable text, the first ones for each reason. |
+| `gaps` | `boolean` | No | `false` | — | true also lists documents and pages without reliable text, the first ones for each reason. |
+| `reason` | `string` | No | — | ≤ 60 characters | Only this reasonCode of the gaps, and up to 200 of its documents instead of 20. |
 
 Capability bundle: `document_index` (load it with `nova.tools_bundle(bundle='document_index')`).
 Tool category: `safe` (lowest risk class in Nova's agent permission settings).

@@ -25,6 +25,9 @@
 | `path` | `string` | No | — | ≤ 1024 characters | Full path of the file to read again, also one the index does not know yet or one that is gone. |
 | `folder` | `string` | No | — | ≤ 1024 characters | Approved folder (path or name) to look through now. |
 | `why` | `string` | No | — | ≤ 300 characters | What was wrong, in a few words; the user sees it beside the planned reading. |
+| `note` | `string` | No | — | ≤ 2000 characters | With documentId: what you saw in the original, with the words someone would search for, e.g. 'Rechnung Möbelhaus 20.11.2020, Kleiderschrank, 289,00 EUR; the 8 is a stain'. Only what is there, no guesses, never a password. |
+| `page` | `integer` | No | — | ≥ 1 | With note: the page it is about. Leave out for the whole document, e.g. a file that cannot be opened. |
+| `removeNote` | `integer` | No | — | ≥ 1 | With documentId: noteId of a note that is wrong; together with note it is replaced. |
 | `notBefore` | `string` | No | — | ≤ 40 characters | For a document: earliest time, e.g. 2027-03-14T20:00 (local time). Leave out for now. |
 | `maxMbPerSecond` | `integer` | No | — | 0–1000 | With folder: load at most this many MB per second from it, now and in later rounds, e.g. 5 for a NAS or network that fails under load. 0 ends the limit. Without it nothing changes; by default there is no limit. A lower limit of the user stays. |
 
