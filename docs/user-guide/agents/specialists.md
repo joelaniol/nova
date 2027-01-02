@@ -54,6 +54,7 @@ Its page shows what is open, what you can give it, what it keeps an eye on and w
 
 * **Give it a task** writes to it right away. The answer comes in Nova's chat.
 * **Show the agent** opens it in the agents panel.
+* **In the agents panel** and in notifications it also goes by its name. A fastlane that wakes it says so on its page.
 * **Description** is the text that you and your agents read about it. You can change it like a note. Your other agents find it by these words.
 
 ---

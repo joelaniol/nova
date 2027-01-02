@@ -45,6 +45,7 @@ All times are on your clock and carry its offset (from 1.0.0-alpha.23). Up to 1.
 | :--- | :--- |
 | `nickname` | The one or two words the agent chose for itself in Nova's chat ([`nova.agent_messages`](nova-agent-messages.md)). Missing until it has chosen one. |
 | `reachable` | `always`: the user keeps this agent reachable at any time, so Nova opens its closed session again when something waits for it. `normal`: events wake it only while its session is open. |
+| `specialist` | The name of your [specialist](../../../user-guide/agents/specialists.md) this agent is, or `null` (from 1.0.0-alpha.26). |
 | `wakeable` | Whether an event can wake the session right now, which needs its background waiter. `null` when the session is closed. |
 
 An agent that is always reachable stays in the list after its session ended, also after a Nova restart.
