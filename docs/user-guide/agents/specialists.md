@@ -54,7 +54,7 @@ Click **Specialists** in the explorer and you see **The team**: everyone with th
 
 In the list beside it each one has a line that says how it stands: is working, ready, is waiting for you, usage limit until a certain time, paused or cannot be reached.
 
-Its page shows what is open, what you can give it, what it keeps an eye on and what it finished last.
+Its page shows what is open, which fastlanes wake it and how each of them stands, what you can give it and what it finished last. A click on a fastlane opens it.
 
 * **Give it a task** writes to it right away. The answer comes in Nova's chat.
 * **Show the agent** opens it in the agents panel.
@@ -63,7 +63,33 @@ Its page shows what is open, what you can give it, what it keeps an eye on and w
 
 ---
 
-## 4. How your agents work together
+## 4. What it knows, and what you agree with it
+
+**The playbook** says how your specialist works and what it has learned: which account it uses, how you like things done, what went wrong once. It writes this down itself. A conversation may get long, be tidied up or end, and the playbook stays.
+
+**The handover** says what is going on right now: what it is working on, what it promised and to whom, what is unclear. Whoever continues for it reads this first.
+
+You find both on its page under **What it knows**. Click one to read it, and change it like a note. Every earlier version stays, and you can bring it back. Your specialist hears when you have changed something. Your other agents cannot read these two texts with Nova's tools.
+
+> [!IMPORTANT]
+> Do not write passwords there. They belong in [Nova's vault](../identity-and-security/passwords-and-vault.md).
+
+**Agreed with you** is for what should hold for good, one sentence each:
+
+```text
+Up to 15 % discount is fine.
+Always ask me before a refund.
+```
+
+Click **Agree something** on its page. Your specialist can also suggest something; you then get a notification with **Yes** and **No**, and nothing holds before you say yes. **Take back** ends an agreement.
+
+Your specialist is meant to keep to what you agreed, but Nova cannot check that it does. Nova's own questions, for example before a purchase, still come.
+
+**Waits for your answer** appears at the top of the page when it has asked you something in Nova's notifications.
+
+---
+
+## 5. How your agents work together
 
 You do not have to do anything for this. An agent sees your specialists when it starts and can search them by what it needs. It gives the task to the right one and hears once how it ended.
 
@@ -75,17 +101,17 @@ You can read along in the chat. Behind the name of a specialist it says **Specia
 
 ---
 
-## 5. Pause, rename, end
+## 6. Pause, rename, end
 
 Right-click a specialist in the explorer, or click **…** on its page:
 
 * **Pause:** it finishes what it is doing. After that nothing starts it until you let it go on. Tasks wait.
 * **Rename**, or the pen beside its name on its page: your agents find it under the new name, and it learns what it is called now. It can also choose another name itself; Nova tells you when it does.
-* **No longer a specialist:** it is a normal agent again. Its conversation stays; its description is deleted.
+* **No longer a specialist:** it is a normal agent again. Its conversation stays. Its description and what you agreed with it are deleted. Its playbook moves to [your notes](../tools/notes.md), where every agent can read it.
 
 ---
 
-## 6. When another agent continues
+## 7. When another agent continues
 
 A conversation can be lost, or become so long that you would like to start afresh. Start an agent and tell it:
 
@@ -93,6 +119,6 @@ A conversation can be lost, or become so long that you would like to start afres
 Take over as my specialist for selling.
 ```
 
-It gets the name, the open tasks, the messages and the fastlanes. What only the earlier conversation knew, it does not know.
+It gets the name, the playbook, the handover, what you agreed, the open tasks, the messages and the fastlanes. What only the earlier conversation knew and nobody wrote down, it does not know.
 
 If the earlier agent is still there, Nova asks you, and waits until it has finished what it is doing. So that nothing happens twice, the earlier agent is stopped once the next time it uses Nova and told that somebody else does this now. Nova can only stop what goes through Nova, not what an agent does in its own window.
