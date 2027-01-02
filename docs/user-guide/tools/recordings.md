@@ -105,6 +105,10 @@ flowchart LR
 
 *(since 1.0.0-alpha.26)* A clip does not need a recording: your agent can also make it from pictures, for example screenshots of Nova, with fades, captions, and a ring where it clicked.
 
+*(since 1.0.0-alpha.26)* Your agent can also put several videos together into one clip, for example two recordings and a video from your phone. Size, speed and sound may differ. Each one follows with a hard cut or a fade, and captions and music run across all of them.
+
+*(since 1.0.0-alpha.26)* To know what is in a video, your agent does not have to play it: it gets many moments on one picture, each with its time. This works with a video file and with a video in a tab, which then stands where it stood before. In a file it also finds the cuts.
+
 *(since 1.0.0-alpha.26)* A clip can also move like a film: your agent sends a camera through the picture, with calm rides, fast pans, hard hits onto a single word, a sweep to the side, leaning pictures, and cuts. Between two parts, the next one can swipe in. Just say what you like, for example "make it livelier and zoom in on the button".
 
 *(since 1.0.0-alpha.26)* A conversation becomes a clip without any recording: give your agent the lines and who says them, for example "make a video of this dialogue". Nova draws the chat, types the messages at reading speed, and films it calmly or, for fast banter, with a lively camera from line to line. Pictures and emojis work too.

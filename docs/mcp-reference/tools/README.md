@@ -31,8 +31,8 @@ Looking for a tool by what it does rather than by area? The [tool catalog](../to
 | [Session Tracing & DOM Event Recording](session-recording/README.md) | 14 | Network HAR capture, user interaction timelines, DOM change snapshots, and replay verification. |
 | [Site Crawler & URL Discovery Index](crawler-and-discovery/README.md) | 13 | Broad-surface website crawling, URL indexing, sitemap verification, and exploration of UI states no URL reaches. |
 | [Site Data, Fingerprinting & Sandboxes](site-data-and-identity/README.md) | 22 | Cookie jars, localStorage/sessionStorage, cache purging, browser fingerprint spoofing, and sandbox isolation. |
-| [Video Editing](video-editing/README.md) | 5 | Nova's video editor: screen recordings turned into GIF, WebM and MP4 clips or stills, with cuts, speed, captions, end cards, zoom, framing for feeds and reusable templates. |
+| [Video Editing](video-editing/README.md) | 6 | Nova's video editor: screen recordings turned into GIF, WebM and MP4 clips or stills, with cuts, speed, captions, end cards, zoom, framing for feeds and reusable templates. |
 | [Visual Evidence, Screenshots & Archiving](visual-evidence/README.md) | 12 | Lossless cropped screenshots, pixel-by-pixel diffing, persistent baselines, and print-to-PDF generation. |
 
-**554 tools in total.**
+**555 tools in total.**
 <!-- /generated:area-list -->

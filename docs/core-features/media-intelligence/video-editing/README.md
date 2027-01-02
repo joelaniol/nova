@@ -259,6 +259,7 @@ When an agent needs an excerpt of a recorded MP4 without re-encoding frames or a
 Beyond screen recordings, `nova.video_render` supports several additional input and compositing modes:
 
 * **Image Sequences (`images`):** Builds a clip directly from screenshots or other local images, returning each image's `startMs` and `endMs` in `pictures`.
+* **Several Videos (`videos`):** Joins up to 50 videos of any size, frame rate and sound, each with its own part (`startMs`, `endMs`) and an optional fade (`fadeMs`). Captions, chapters and music run across all of them.
 * **Chat Clips (`chat`):** Renders a structured dialogue (`template='nova-chat'`) with automatic reading-speed pacing, typing animation, and `calm` or `lively` camera styles.
 * **Animated Web Pages (`page`):** Opens a URL or local HTML scene privately in a window nobody sees, also while Nova is minimized, and steps its clock frame-by-frame up to 60 fps (`setup`, `frame`, `scale`), with `checkMotion` enabled by default to detect `render.motion_jolt` and `render.motion_turn`.
 * **Free Camera (`camera`):** Moves directly between shots (`ride`, `whip`, `punch`, `sweep`, `cut` with `tilt`, `drift`, and `heading`) and `transition='swipe'`.
@@ -285,6 +286,7 @@ Beyond screen recordings, `nova.video_render` supports several additional input 
 
 ### Custom Agent Templates
 * [`nova.beat_create`](../../../mcp-reference/tools/video-editing/nova-beat-create.md): Sketches music for a clip as WAV and MIDI, as a template for a music model.
+* [`nova.video_contact_sheet`](../../../mcp-reference/tools/video-editing/nova-video-contact-sheet.md): *Upcoming in 1.0.0-alpha.26, not published yet.* Shows many moments of a video on one picture and finds the cuts in a file.
 * [`nova.video_template_save`](../../../mcp-reference/tools/video-editing/nova-video-template-save.md): Saves named presets (e.g. `team-release-clip`, `bug-repro-720p`). Built-in `nova-*` names are protected.
 * [`nova.video_template_list`](../../../mcp-reference/tools/video-editing/nova-video-template-list.md): Lists all available templates.
 * [`nova.video_template_delete`](../../../mcp-reference/tools/video-editing/nova-video-template-delete.md): Deletes obsolete custom presets.
