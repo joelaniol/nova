@@ -10,7 +10,7 @@ WinUI window controls, native OS dialog handling, DevTools panels, setup wizard,
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (68 Tools)
+## Tool Inventory (69 Tools)
 
 Capability bundles of these tools: `app_shell_recovery`, `onboarding`, `page_read_debug`, `system_tools`, `visual_evidence`.
 
@@ -57,6 +57,7 @@ Capability bundles of these tools: `app_shell_recovery`, `onboarding`, `page_rea
 | **[`nova.reference_docs_list`](nova-reference-docs-list.md)** | Lists all internal Nova reference documents available for in-session reading. |
 | **[`nova.setup_status`](nova-setup-status.md)** | Reports the connection and configuration health of AI agent runtimes on the host machine. |
 | **[`nova.setup_wizard_open`](nova-setup-wizard-open.md)** | Opens Nova's guided connection setup wizard dialog in the graphical user interface. |
+| **[`nova.specialist`](nova-specialist.md)** | Says which agent of the user is responsible for something, and makes an agent a specialist. |
 | **[`nova.tools_bundle`](nova-tools-bundle.md)** | Discovers, searches, and activates curated MCP tool capability bundles or queries tools by natural language. |
 | **[`nova.ui_auth_prompt_resolve`](nova-ui-auth-prompt-resolve.md)** | Answers Nova's HTTP sign-in dialog with a stored vault entry, or cancels it. |
 | **[`nova.ui_certificate_prompt_resolve`](nova-ui-certificate-prompt-resolve.md)** | Answers Nova's dialog for a server certificate it could not verify: refuse the connection or proceed for this session. |

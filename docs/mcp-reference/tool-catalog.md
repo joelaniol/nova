@@ -28,7 +28,7 @@ Every tool exposed by **Nova AI Workspace**, grouped by operational domain. Clic
 - [19. Media Intelligence & Whisper Speech-to-Text](#19-media-intelligence--whisper-speech-to-text) (25)
 - [20. Site Data, Fingerprinting & Sandboxes](#20-site-data-fingerprinting--sandboxes) (22)
 - [21. Episodic Task Memory & Guidance](#21-episodic-task-memory--guidance) (37)
-- [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (68)
+- [22. App Shell, Dialogs & DevTools](#22-app-shell-dialogs--devtools) (69)
 - [23. Agent-Authored Plugins](#23-agent-authored-plugins) (22)
 - [24. Fastlanes: Events, Conditions & Actions](#24-fastlanes-events-conditions--actions) (17)
 <!-- /generated:catalog-toc -->
@@ -676,7 +676,6 @@ WinUI window controls, native OS dialog handling, DevTools panels, setup wizard,
 | Tool Name | Parameters | Description |
 | :--- | :--- | :--- |
 | **[`nova.agent_activity_summary`](tools/app-shell-and-ui/nova-agent-activity-summary.md)** | `agentId?`, `sinceMinutes?` | Returns a per-agent summary of this session's MCP tool calls: call counts, tab targets, and failure reason codes. |
-| **[`nova.agent_messages`](tools/app-shell-and-ui/nova-agent-messages.md)** | | |
 | **[`nova.agent_messages`](tools/app-shell-and-ui/nova-agent-messages.md)** | `action`, `avatar?` *(upcoming, not published yet)*, `nickname?`, `to?`, `text?`, `options?` *(upcoming, not published yet)*, `choice?` *(upcoming, not published yet)*, `condition?` *(upcoming, not published yet)*, `note?` *(upcoming, not published yet)*, `images?` *(upcoming, not published yet)*, `needsAnswer?`, `task?` *(upcoming, not published yet)*, `userAsked?`, `messageId?`, `taskState?` *(upcoming, not published yet)*, `number?` *(upcoming, not published yet)*, `with?`, `since?`, `until?`, `query?`, `limit?`, `beforeMessageId?` | Lets the user's agents write to each other: ask a question, answer one, read what came. |
 | **[`nova.agent_sessions`](tools/app-shell-and-ui/nova-agent-sessions.md)** | `action?`, `sessionId?`, `range?`, `scope?`, `series?` | Lists the agent sessions connected to Nova, what each one is doing and whether it is still connected. |
 | **[`nova.app_info`](tools/app-shell-and-ui/nova-app-info.md)** | *(none)* | Returns runtime environment metadata: app version, WebView2/OS runtime info, MCP endpoint, and storage paths. |
@@ -717,6 +716,7 @@ WinUI window controls, native OS dialog handling, DevTools panels, setup wizard,
 | **[`nova.reference_docs_list`](tools/app-shell-and-ui/nova-reference-docs-list.md)** | *(none)* | Lists all internal Nova reference documents available for in-session reading. |
 | **[`nova.setup_status`](tools/app-shell-and-ui/nova-setup-status.md)** | *(none)* | Reports the connection and configuration health of AI agent runtimes on the host machine. |
 | **[`nova.setup_wizard_open`](tools/app-shell-and-ui/nova-setup-wizard-open.md)** | *(none)* | Opens Nova's guided connection setup wizard dialog in the graphical user interface. |
+| **[`nova.specialist`](tools/app-shell-and-ui/nova-specialist.md)** | `action?`, `query?`, `name?`, `agent?`, `summary?`, `special?`, `tasks?`, `notTasks?`, `places?`, `words?` | Says which agent of the user is responsible for something, and makes an agent a specialist. |
 | **[`nova.tools_bundle`](tools/app-shell-and-ui/nova-tools-bundle.md)** | `bundle?`, `toolName?`, `query?`, `maxResults?`, `includeDescriptions?`, `includeInputSchema?`, `schemaOffset?`, `maxSchemas?`, `includeUnavailable?`, `includeCatalog?` | Discovers, searches, and activates curated MCP tool capability bundles or queries tools by natural language. |
 | **[`nova.ui_auth_prompt_resolve`](tools/app-shell-and-ui/nova-ui-auth-prompt-resolve.md)** | `decision`, `username?` | Answers Nova's HTTP sign-in dialog with a stored vault entry, or cancels it. |
 | **[`nova.ui_certificate_prompt_resolve`](tools/app-shell-and-ui/nova-ui-certificate-prompt-resolve.md)** | `decision` | Answers Nova's dialog for a server certificate it could not verify: refuse the connection or proceed for this session. |
