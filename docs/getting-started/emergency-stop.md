@@ -23,6 +23,7 @@ Since v1.0.0-alpha.21 the stop also stays on when you close and reopen Nova. Nov
 | Running crawls | Active crawls are cancelled. |
 | Fastlanes and their runs | Running runs are cancelled; fastlanes do not react while the stop is active, and what fell due meanwhile is not caught up (fastlanes replace scheduled tasks). |
 | Nova terminal sessions and scripts | Sessions managed by Nova's terminal service are terminated, including your own dock terminals. |
+| Jobs on a server (since 1.0.0-alpha.26) | Nova asks each server to end the jobs agents started there. One on a server that does not answer keeps running and stays listed under **Active**. |
 | Connections from Nova to external MCP servers | Nova stops its external MCP sessions. |
 | Agent claims on browser tabs | Every claim is released; the tabs are yours again and stay unclaimed after you release the stop. |
 

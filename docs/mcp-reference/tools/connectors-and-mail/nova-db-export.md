@@ -16,6 +16,7 @@ Exports (backs up) a MySQL or MariaDB database that the user set up on an SSH/SF
 * **Honest about what is missing.** `objectsOmitted` lists routines and events when they were not requested, and triggers when the database user lacks the TRIGGER privilege (the dump client then leaves them out without any error). `consistency` says whether all tables shared one snapshot (`innodb_snapshot`) or not (`mixed_engines`). `warnings` names collations another server may not know.
 * **Its own permission.** Capability `db.export`, separate from `db.read`: the file is a full copy of the data.
 * **Some tables only.** `tables=["orders","customers"]` exports just those tables or views (`scope='tables'`, file name `<db>-tables-...`); their triggers come along. A name that does not exist stops the start before anything runs (`db_export.table_not_found`). A view whose tables are not in the selection fails on import.
+* **Every database at once.** `allDatabases=true` (available from 1.0.0-alpha.26) exports all databases the login can read, one checked file each in one folder, together with a `SHA256SUMS` file. `databases[]` lists file, size, checksum and number of tables, and marks empty ones. A database that cannot be exported does not stop the others: it stands in `failed[]` with the reason, and `complete` stays `false`. The export runs as a job that you see under **Active** and can cancel; the agent is told when it ends. `action='stop'` ends it too, and the finished files stay. Here routines, events and definers are kept unless the agent asks otherwise. Each database is a snapshot of its own moment.
 * **Tidy up.** `action='list'` shows every export on the server with state, database, size and age; `action='delete'` with `exportId` removes one export folder. A running export is left alone.
 
 * **Subsystem Overview:** [Database Management (MySQL & MariaDB over SSH)](../../../core-features/connectors/database/README.md)
@@ -28,9 +29,10 @@ Exports (backs up) a MySQL or MariaDB database that the user set up on an SSH/SF
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `profileId` | `string` | Yes | — | — | SSH/SFTP connector id from nova.connector\_list. |
-| `databaseId` | `string` | No | — | — | Database entry id from nova.connector\_list (connectors\[\].databases\[\].id); required to start. The entry must name its database (defaultDatabase). |
+| `databaseId` | `string` | No | — | — | Database entry id from nova.connector\_list (connectors\[\].databases\[\].id); required to start. The entry must name its database (defaultDatabase) unless allDatabases=true. |
 | `exportId` | `string` | No | — | — | Id a previous call returned (dbx\_...): read that export's state instead of starting a new one (or the export to delete). |
-| `action` | `string` | No | — | `start`, `status`, `list`, `delete` | start (default without exportId), status (default with exportId), list (all exports on the server) or delete (one export folder, needs exportId). |
+| `action` | `string` | No | — | `start`, `status`, `stop`, `list`, `delete` | start (default without exportId), status (default with exportId), stop (ends a running export of all databases), list (all exports on the server) or delete (one export folder, needs exportId). |
+| `allDatabases` | `boolean` | No | `false` | — | **Upcoming release, not published yet.** Export every database of the server instead of the entry's own, without information\_schema, performance\_schema and sys. Needs a login that can read them all. Then portable is false and includeRoutines and includeEvents are true unless you say otherwise. |
 | `tables` | `array` of `string` | No | — | 1–200 items | Export only these tables/views of the database (names of letters, digits, \_ and -). Omit for the whole database. |
 | `format` | `string` | No | `"sql.gz"` | `sql.gz`, `sql` | sql.gz (gzip, much smaller) or sql (plain text). phpMyAdmin imports both. |
 | `portable` | `boolean` | No | `true` | — | Drop DEFINER clauses and MariaDB's sandbox line so the dump imports on another server and for a user without SUPER. false keeps the dump exactly as the client wrote it. |
@@ -88,6 +90,7 @@ Tool category: `normal` (standard risk class in Nova's agent permission settings
 * **Fetch with a checksum.** `nova.sftp_get(remotePath, verifySha256=true)` compares the copy with the server's file.
 * **Read `complete` and `warnings` before calling it a backup.** A dump without triggers or with a collation the target server lacks still imports partly or stops halfway.
 * **Grant TRIGGER for complete exports.** A read-only user with `SELECT, SHOW VIEW, TRIGGER` is enough for tables, views and triggers.
+* **Back up a whole server.** Use a login that can read every database, start with `allDatabases=true`, and fetch the folder with `nova.sftp_get(remotePath, recursive=true)`. Databases the login cannot see are not in the list.
 * **Large databases.** The dump holds one long read transaction; run it outside peak hours and keep polling with `exportId` instead of starting again.
 * **Old exports stay on the server.** List them with `action='list'` and remove the ones you fetched with `action='delete'`.
 

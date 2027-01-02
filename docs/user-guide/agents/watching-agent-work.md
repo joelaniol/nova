@@ -91,6 +91,15 @@ Clicking the agent icon in the top toolbar opens the **Activity Flyout**. It pro
 * All tabs and sandboxes currently claimed by agents.
 * The connected client identity (Claude Code, OpenAI Codex, Antigravity).
 * Elapsed lease durations and active tool names.
+
+### 4.4 Long jobs on a server
+
+**Available since 1.0.0-alpha.26.** Through an SSH connection your agent can start a job that runs on the server by itself, for example a backup. It goes on when the connection drops, when the agent's session ends and while Nova is closed.
+
+* As long as it runs it stands under **Active** with the server, the agent, its runtime and the step it is at. You also find it behind the server icon in the toolbar.
+* **Cancel** ends it on the server with everything it started. If parts of it keep running or the server does not answer, Nova says so.
+* When it has ended, Nova sends you a notification and wakes the agent. A job whose end nobody saw, for example because the server restarted, counts as not finished.
+* After a restart Nova finds the jobs again.
 * One-click **Release agent** buttons for surgical, tab-by-tab intervention.
 * A **Cancel** button beside each running action (*since 1.0.0-alpha.23*).
 
