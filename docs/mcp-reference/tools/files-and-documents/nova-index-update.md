@@ -28,6 +28,7 @@
 | `note` | `string` | No | — | ≤ 2000 characters | With documentId: what you saw in the original, with the words someone would search for, e.g. 'Rechnung Möbelhaus 20.11.2020, Kleiderschrank, 289,00 EUR; the 8 is a stain'. Only what is there, no guesses, never a password. |
 | `page` | `integer` | No | — | ≥ 1 | With note: the page it is about. Leave out for the whole document, e.g. a file that cannot be opened. |
 | `removeNote` | `integer` | No | — | ≥ 1 | With documentId: noteId of a note that is wrong; together with note it is replaced. |
+| `scansNow` | `boolean` | No | — | — | Alone. true: read all waiting scans now, although the user is at the computer, which can slow it down; about ten seconds a page, so first look at scans.pagesWaiting in nova.index\_status. One document is faster with documentId. false: only in breaks again. |
 | `notBefore` | `string` | No | — | ≤ 40 characters | For a document: earliest time, e.g. 2027-03-14T20:00 (local time). Leave out for now. |
 | `maxMbPerSecond` | `integer` | No | — | 0–1000 | With folder: load at most this many MB per second from it, now and in later rounds, e.g. 5 for a NAS or network that fails under load. 0 ends the limit. Without it nothing changes; by default there is no limit. A lower limit of the user stays. |
 

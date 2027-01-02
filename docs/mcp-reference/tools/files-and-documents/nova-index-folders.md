@@ -21,7 +21,9 @@
 <!-- generated:parameters (from the live tool catalog; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
 | Parameter | Type | Required | Default | Allowed | Description |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| `action` | `string` | No | `"list"` | `list`, `propose` | 'list' shows the folders, 'propose' suggests one to the user. |
+| `action` | `string` | No | `"list"` | `list`, `propose`, `leave_out` | 'list' shows the folders, 'propose' suggests one to the user, 'leave\_out' changes the folder names the index does not enter. |
+| `add` | `array` of `string` | No | — | ≤ 50 items | For leave\_out: folder names to leave out, names only, no paths. Text already read from such folders leaves the index, so never a name the user's documents lie under. |
+| `remove` | `array` of `string` | No | — | ≤ 50 items | For leave\_out: names to take off the list, so that such folders are read. |
 | `path` | `string` | No | — | ≤ 1024 characters | For propose: full path of the folder. |
 | `why` | `string` | No | — | ≤ 300 characters | For propose: what the folder is needed for, in the user's language; the user reads it. |
 | `maxMbPerSecond` | `integer` | No | — | 0–1000 | For propose: load at most this many MB per second from the folder, for a NAS or network that fails under load. Set it here, because the first reading is the largest. Leave out for no limit. |
