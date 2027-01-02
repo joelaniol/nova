@@ -8,7 +8,7 @@ IMAP/SMTP email client automation, EML exports, SFTP/FTP server operations, and 
 ---
 
 <!-- generated:tool-list (from the tool pages in this folder; do not edit by hand, regenerate with NOVA_UPDATE_PUBLIC_TOOL_DOCS=1) -->
-## Tool Inventory (63 Tools)
+## Tool Inventory (64 Tools)
 
 Capability bundles of these tools: `connector_ops`.
 
@@ -49,6 +49,7 @@ Capability bundles of these tools: `connector_ops`.
 | **[`nova.mail_read`](nova-mail-read.md)** | Reads the sanitized body and attachment inventory of a specific email. |
 | **[`nova.mail_search`](nova-mail-search.md)** | Searches mail metadata across the IMAP server and local encrypted search archives. |
 | **[`nova.mail_send`](nova-mail-send.md)** | Sends an email with optional HTML body, CC/BCC, priority, and attachments via SMTP. |
+| **[`nova.server_backup`](nova-server-backup.md)** | Backs up a whole Linux server into a folder on the user's computer, an external disk or a network drive: every file system, all databases as SQL files and their raw files. |
 | **[`nova.server_snapshot`](nova-server-snapshot.md)** | Records the state of a server over an SSH/SFTP connection - services, listening ports, mounts, fail2ban jails and firewall rules - so it can be compared after a change. |
 | **[`nova.server_snapshot_diff`](nova-server-snapshot-diff.md)** | Compares two stored snapshots of one connection and lists, per part, what was added and what was removed. |
 | **[`nova.sftp_chmod`](nova-sftp-chmod.md)** | Changes the POSIX permissions of a remote file or directory over an SFTP connection. |
