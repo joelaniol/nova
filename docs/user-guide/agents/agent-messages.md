@@ -29,6 +29,7 @@ Open the [agents panel](agents-panel.md) and choose **Messages**.
 
 * **To all:** type and send.
 * **To one:** type `@` and pick the agent, for example `@Shopping cart`. This also reaches an agent whose session is closed: Nova opens it when you send.
+* **To your specialists:** type `@` and pick **Specialists**. *Available from 1.0.0-alpha.26.* All of them get it, also those whose session is closed ([Specialists](specialists.md)).
 * Below the field Nova tells you before you send if a message will not arrive as usual, for example because the agent's usage limit is reached.
 
 > [!NOTE]

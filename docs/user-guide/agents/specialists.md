@@ -38,7 +38,9 @@ Nova shows you a notification with **Undo**. If you have not written to the agen
 2. Click **+** and choose one of your open agents.
 3. Write in one sentence what it is there for.
 
-You can do the same in the agents panel: click the agent's picture in the chat and choose **Settings → Specialist**.
+It keeps the name it has in the chat at first and then chooses one for itself. You can give it another one at any time.
+
+You can do the same in the agents panel: click the agent's picture in the chat and choose **Settings → Specialist**. There you can also give it a name right away.
 
 The agent then fills in the rest itself: what you can give it, what it needs for that and what it does not do.
 
@@ -48,7 +50,9 @@ An agent can also suggest another one. Nothing happens before you say yes.
 
 ## 3. See what they do
 
-In the explorer under **Specialists** each one has a line that says how it stands: is working, ready, is waiting for you, usage limit until a certain time, paused or cannot be reached.
+Click **Specialists** in the explorer and you see **The team**: everyone with their picture, what they are there for and what they are doing. A click opens the page of one.
+
+In the list beside it each one has a line that says how it stands: is working, ready, is waiting for you, usage limit until a certain time, paused or cannot be reached.
 
 Its page shows what is open, what you can give it, what it keeps an eye on and what it finished last.
 
@@ -65,16 +69,18 @@ You do not have to do anything for this. An agent sees your specialists when it 
 
 Tasks that can wait are collected, so that a specialist does not start again for each small thing. It gets them within a quarter of an hour. What cannot wait reaches it at once.
 
-You can read along in [Nova's chat](agent-messages.md).
+**To all specialists at once:** choose **Specialists** behind the **@** in [Nova's chat](agent-messages.md). Your agents can write to this group too, for example when they have to settle something among themselves. It reaches those whose window is closed as well, but not one you have paused. Each of them starts working for it, so use it for what concerns them all. In the filter above the chat you can show only this group.
+
+You can read along in the chat. Behind the name of a specialist it says **Specialist** there.
 
 ---
 
 ## 5. Pause, rename, end
 
-Right-click a specialist in the explorer:
+Right-click a specialist in the explorer, or click **…** on its page:
 
 * **Pause:** it finishes what it is doing. After that nothing starts it until you let it go on. Tasks wait.
-* **Rename:** your agents find it under the new name.
+* **Rename**, or the pen beside its name on its page: your agents find it under the new name, and it learns what it is called now. It can also choose another name itself; Nova tells you when it does.
 * **No longer a specialist:** it is a normal agent again. Its conversation stays; its description is deleted.
 
 ---

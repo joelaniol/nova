@@ -47,7 +47,7 @@ Being a specialist allows an agent nothing new.
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | `action` | `string` | No | `"find"` | `find`, `get`, `become`, `propose`, `update`, `take_over`, `step_down` | find: who is responsible for something. get: one of them, or yourself. become: you are one from now on. propose: another agent should be one. update: change what stands about you. take\_over: continue for another one. step\_down: stop being one. |
 | `query` | `string` | No | — | ≤ 300 characters | For find: what has to be done, in your own words, or the address of a page. Left out: all of them. |
-| `name` | `string` | No | — | ≤ 20 characters | For get and take\_over: the specialist. For become and propose: what the user and everyone else call it, 1 or 2 words for the field ('Technik', 'Sales'). For update: a new name, only when the user wants one. |
+| `name` | `string` | No | — | ≤ 20 characters | For get and take\_over: the specialist. For become and propose: what the user and everyone else call it, 1 or 2 words for the field ('Technik', 'Sales'). For update: a name you would rather have or the user wants for you; one the user gave you stays unless they agree. The user is told. |
 | `agent` | `string` | No | — | ≤ 300 characters | For propose: the agent, as nova.agent\_messages(action='agents') gives it in 'to', or its session id. |
 | `summary` | `string` | No | — | ≤ 200 characters | What it is there for, in one sentence and in words the user would use: 'Looks after the web pages and repairs what does not work.' Everyone reads this first. |
 | `special` | `string` | No | — | ≤ 400 characters | What it knows or can do that no other agent does. |
